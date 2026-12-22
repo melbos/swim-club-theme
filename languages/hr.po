@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Swim Club 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/swim-club\n"
-"POT-Creation-Date: 2026-12-22T18:14:34+00:00\n"
+"POT-Creation-Date: 2026-12-22T18:38:06+00:00\n"
 "PO-Revision-Date: 2026-12-22 12:00+0100\n"
 "Last-Translator: Melita Poropat\n"
 "Language-Team: Croatian\n"
@@ -404,7 +404,7 @@ msgstr "Upisi su otvoreni."
 msgid "Fill in the online form and a coach will contact you to arrange a free first training session."
 msgstr "Ispunite online obrazac i trener će vam se javiti da dogovorite besplatan prvi trening."
 
-#: patterns/call-to-join.php:33 patterns/footer.php:80 patterns/header.php:28
+#: patterns/call-to-join.php:33 patterns/footer.php:86 patterns/header.php:28
 #: patterns/hero-slider.php:58 patterns/hero.php:31 patterns/quick-links.php:64
 msgid "Join the club"
 msgstr "Upiši se u klub"
@@ -646,7 +646,7 @@ msgctxt "Pattern description"
 msgid "Address, office hours, email and phone next to a photo."
 msgstr "Adresa, uredovno vrijeme, e-pošta i telefon uz fotografiju."
 
-#: patterns/contact.php:19 patterns/footer.php:29 patterns/page-about.php:222
+#: patterns/contact.php:19 patterns/footer.php:35 patterns/page-about.php:222
 #: patterns/page-contact.php:19 patterns/page-contact.php:23
 #: patterns/page-text.php:102 plugin-patterns/page-about.php:222
 #: plugin-patterns/page-contact.php:19 plugin-patterns/page-contact.php:23
@@ -701,7 +701,7 @@ msgctxt "Pattern description"
 msgid "A list of documents with file type and size."
 msgstr "Popis dokumenata s vrstom i veličinom datoteke."
 
-#: patterns/documents.php:19 patterns/footer.php:48
+#: patterns/documents.php:19 patterns/footer.php:54
 #: patterns/page-documents.php:19 patterns/page-documents.php:23
 #: patterns/page-links.php:19 patterns/page-text.php:98
 msgid "Documents"
@@ -977,24 +977,24 @@ msgctxt "Pattern description"
 msgid "Club name, contact, links for the club, swimmers and parents."
 msgstr "Ime kluba, kontakt, poveznice za klub, plivače i roditelje."
 
-#: patterns/footer.php:33
+#: patterns/footer.php:39
 msgid "club@example.com"
 msgstr "klub@example.com"
 
-#: patterns/footer.php:33
+#: patterns/footer.php:39
 msgid "+00 00 000 0000"
 msgstr "+385 00 000 0000"
 
-#: patterns/footer.php:33
+#: patterns/footer.php:39
 msgid "Office: Mon–Fri, 17:00–19:00"
 msgstr "Ured: pon–pet, 17:00–19:00"
 
-#: patterns/footer.php:39 patterns/page-documents.php:38
+#: patterns/footer.php:45 patterns/page-documents.php:38
 #: patterns/page-header.php:18
 msgid "Club"
 msgstr "Klub"
 
-#: patterns/footer.php:44 patterns/page-about.php:19 patterns/page-about.php:23
+#: patterns/footer.php:50 patterns/page-about.php:19 patterns/page-about.php:23
 #: patterns/page-contact.php:19 patterns/page-sponsors.php:19
 #: patterns/page-text.php:19 patterns/page-text.php:81
 #: plugin-patterns/page-about.php:19 plugin-patterns/page-about.php:23
@@ -1002,35 +1002,35 @@ msgstr "Klub"
 msgid "About the club"
 msgstr "O klubu"
 
-#: patterns/footer.php:52 patterns/page-sponsors.php:19
+#: patterns/footer.php:58 patterns/page-sponsors.php:19
 #: patterns/page-sponsors.php:23 patterns/page-text.php:94
 msgid "Sponsors and donations"
 msgstr "Pokrovitelji i donacije"
 
-#: patterns/footer.php:56 patterns/page-links.php:19 patterns/page-links.php:23
+#: patterns/footer.php:62 patterns/page-links.php:19 patterns/page-links.php:23
 #: patterns/useful-links.php:23
 msgid "Useful links"
 msgstr "Korisne poveznice"
 
-#: patterns/footer.php:63
+#: patterns/footer.php:69
 msgid "Swimmers and parents"
 msgstr "Plivači i roditelji"
 
-#: patterns/footer.php:68 patterns/hero-slider.php:32
+#: patterns/footer.php:74 patterns/hero-slider.php:32
 #: patterns/page-programme.php:19 patterns/page-programmes.php:19
 #: patterns/page-programmes.php:23 patterns/programmes.php:19
 #: patterns/quick-links.php:36
 msgid "Programmes"
 msgstr "Programi"
 
-#: patterns/footer.php:72 patterns/hero-slider.php:36 patterns/hero.php:35
+#: patterns/footer.php:78 patterns/hero-slider.php:36 patterns/hero.php:35
 #: patterns/page-schedule.php:23 patterns/quick-links.php:22
 #: patterns/schedule.php:23 plugin-patterns/page-schedule.php:23
 #: plugin-patterns/schedule.php:19
 msgid "Training schedule"
 msgstr "Raspored treninga"
 
-#: patterns/footer.php:76 patterns/for-parents.php:25
+#: patterns/footer.php:82 patterns/for-parents.php:25
 #: patterns/for-parents.php:60 patterns/page-documents.php:66
 #: patterns/page-links.php:76 patterns/page-parents.php:19
 #: patterns/page-parents.php:23 patterns/useful-links.php:71
@@ -1038,13 +1038,13 @@ msgid "For parents"
 msgstr "Za roditelje"
 
 #. translators: %s: WordPress
-#: patterns/footer.php:96
+#: patterns/footer.php:102
 #, php-format
 msgid "Built with %s"
 msgstr "Izrađeno uz %s"
 
 #. translators: %s: WordPress
-#: patterns/footer.php:96
+#: patterns/footer.php:102
 msgid "https://wordpress.org/"
 msgstr "https://hr.wordpress.org/"
 
@@ -1378,6 +1378,10 @@ msgstr "Najnovije iz kluba"
 #: patterns/latest-news.php:28
 msgid "All news"
 msgstr "Sve novosti"
+
+#: patterns/latest-news.php:52
+msgid "News, photos from competitions and notices are also on our social networks."
+msgstr "Novosti, fotografije s natjecanja i obavijesti su i na našim društvenim mrežama."
 
 #: patterns/page-about.php
 msgctxt "Pattern title"
