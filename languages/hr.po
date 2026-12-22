@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Swim Club 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/swim-club\n"
-"POT-Creation-Date: 2026-12-22T17:00:52+00:00\n"
+"POT-Creation-Date: 2026-12-22T18:14:34+00:00\n"
 "PO-Revision-Date: 2026-12-22 12:00+0100\n"
 "Last-Translator: Melita Poropat\n"
 "Language-Team: Croatian\n"
@@ -184,7 +184,7 @@ msgstr "Pronađi dodatak"
 msgid "Six steps to make the theme your club’s own. Everything is set in the Site Editor, so you can change it any time."
 msgstr "Šest koraka da tema postane tema vašeg kluba. Sve se postavlja u Uređivaču stranice, pa to možete promijeniti kad god želite."
 
-#: app/Languages.php:103
+#: app/Languages.php:132
 msgid "Language"
 msgstr "Jezik"
 
@@ -325,10 +325,26 @@ msgid "Contact details and the Swim Club Manager contact form."
 msgstr "Kontakt podaci i kontakt obrazac iz Swim Club Managera."
 
 #: app/PluginSupport.php:62
+msgid "Competitors page (Swim Club Manager)"
+msgstr "Stranica natjecatelja (Swim Club Manager)"
+
+#: app/PluginSupport.php:62
+msgid "The club's competitors by group from Swim Club Manager, each linking to their own page with results and norms."
+msgstr "Natjecatelji kluba po grupama iz Swim Club Managera, svaki s poveznicom na svoju stranicu s rezultatima i normama."
+
+#: app/PluginSupport.php:63
+msgid "Swimmer page (Swim Club Manager)"
+msgstr "Stranica plivača (Swim Club Manager)"
+
+#: app/PluginSupport.php:63
+msgid "One competitor from Swim Club Manager: figures, personal bests with World Aquatics points and the gap to the norms, progress and recent competitions."
+msgstr "Jedan natjecatelj iz Swim Club Managera: brojke, osobni rekordi s World Aquatics bodovima i razlikom do normi, napredak i nedavna natjecanja."
+
+#: app/PluginSupport.php:64
 msgid "Event page (Swim Club Manager)"
 msgstr "Stranica događanja (Swim Club Manager)"
 
-#: app/PluginSupport.php:62
+#: app/PluginSupport.php:64
 msgid "The event page with the Swim Club Manager entry form."
 msgstr "Stranica događanja s obrascem za prijavu iz Swim Club Managera."
 
@@ -518,6 +534,7 @@ msgstr "Kalendar natjecanja u sezoni s mjestom i grupama."
 #: patterns/page-swimmer.php:18 patterns/quick-links.php:50
 #: plugin-patterns/page-competitions.php:19
 #: plugin-patterns/page-competitions.php:23
+#: plugin-patterns/page-competitors.php:19 plugin-patterns/page-swimmer.php:18
 msgid "Competitions"
 msgstr "Natjecanja"
 
@@ -1960,10 +1977,12 @@ msgstr "Plivači natjecateljskih grupa po kategorijama, s filtrom i pretragom."
 
 #: patterns/page-competitors.php:19 patterns/page-competitors.php:23
 #: patterns/page-results.php:199 patterns/page-swimmer.php:18
+#: plugin-patterns/page-competitors.php:19
+#: plugin-patterns/page-competitors.php:23 plugin-patterns/page-swimmer.php:18
 msgid "Our competitors"
 msgstr "Naši natjecatelji"
 
-#: patterns/page-competitors.php:27
+#: patterns/page-competitors.php:27 plugin-patterns/page-competitors.php:27
 msgid "Swimmers of the competitive groups by category. Personal bests come from the national federation's database."
 msgstr "Plivači natjecateljskih grupa po kategorijama. Osobni rekordi stižu iz baze saveza."
 

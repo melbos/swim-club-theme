@@ -181,6 +181,48 @@ foreach ( $children as $i => $c ) {
 	$kids[] = $add( 'swimclma_member', $c[4], array( 'first_name' => $c[0] . ( $i ? ' ' . ( $i + 1 ) : '' ), 'last_name' => $c[1], 'date_of_birth' => $c[3], 'email' => 'roditelj@example.com', 'guardian_name' => $t( 'Ime Prezime', 'Name Surname' ), 'phone' => '+385 00 000 0000', 'street' => $t( 'Ulica i broj', 'Street and number' ), 'city' => $t( '00000 Grad', '00000 Town' ), 'group_id' => $g ? $g[0]->ID : 0, 'status' => 'active', 'linked_user_id' => $parent->ID, 'is_contestant' => $i ? 1 : 0 ), $title );
 }
 
+// Competitors with results from several seasons, for the competitors list and
+// the swimmer pages: invented names, times typical for their age.
+$y        = (int) substr( $season, 0, 4 );
+$squad    = array(
+	// key, gender, born, group, events with a starting time in seconds (25 m pool)
+	array( 'Ime Prezime 2', 'f', '2012-02-10', 'Kadeti', array( '100m_back' => 82.4, '50m_free' => 33.9, '200m_medley' => 186.0 ) ),
+	array( 'Ime Prezime 3', 'm', '2011-06-21', 'Kadeti', array( '100m_free' => 66.8, '200m_free' => 145.2, '100m_fly' => 78.0 ) ),
+	array( 'Ime Prezime 4', 'f', '2011-09-02', 'Kadeti', array( '100m_breast' => 92.5, '50m_breast' => 42.0, '200m_breast' => 199.0 ) ),
+	array( 'Ime Prezime 5', 'm', '2013-03-14', 'Kadeti', array( '50m_free' => 33.0, '100m_back' => 84.0, '50m_fly' => 38.5 ) ),
+	array( 'Ime Prezime 6', 'f', '2009-11-30', 'Usavršavanje A', array( '100m_free' => 64.2, '400m_free' => 296.0, '200m_back' => 160.0 ) ),
+	array( 'Ime Prezime 7', 'm', '2008-04-18', 'Usavršavanje A', array( '100m_breast' => 72.4, '200m_medley' => 146.5, '50m_free' => 26.9 ) ),
+);
+$meets_by_season = array( array( '-11-16', $t( 'Zimski kup', 'Winter cup' ) ), array( '-03-08', $t( 'Prvenstvo regije', 'Regional championships' ) ), array( '-05-24', $t( 'Miting rekorda', 'Records gala' ) ) );
+foreach ( $squad as $n => $c ) {
+	$g  = $by_key( 'swimclma_group', $c[3] );
+	$id = 0 === $n ? $kids[1] : $add( 'swimclma_member', $c[0], array( 'first_name' => $t( 'Ime', 'Name' ) . ' ' . ( $n + 2 ), 'last_name' => $t( 'Prezime', 'Surname' ), 'date_of_birth' => $c[2], 'group_id' => $g ? $g[0]->ID : 0, 'status' => 'active', 'is_contestant' => 1 ), $t( 'Ime', 'Name' ) . ' ' . ( $n + 2 ) . ' ' . $t( 'Prezime', 'Surname' ) );
+	update_post_meta( $id, '_swimclma_gender', $c[1] );
+	update_post_meta( $id, '_swimclma_hide_public', 0 );
+	delete_post_meta( $id, \SwimClub\ResultsFile::META_RESULTS );
+	// Three seasons back to this one, each a little faster.
+	for ( $back = 3; $back >= 0; $back-- ) {
+		foreach ( $meets_by_season as $k => $meet ) {
+			$date = ( '-11-16' === $meet[0] ? $y - $back : $y - $back + 1 ) . $meet[0];
+			if ( $date > gmdate( 'Y-m-d' ) ) {
+				continue;
+			}
+			$times = array();
+			foreach ( $c[4] as $event => $start ) {
+				$sec     = $start * ( 1 - 0.035 * ( 3 - $back ) - 0.008 * $k ) * ( 1 + 0.004 * ( ( $n + $k ) % 3 ) );
+				$times[] = array( 'discipline' => '25|' . $event, 'time' => sprintf( '%d:%05.2f', floor( $sec / 60 ), fmod( $sec, 60 ) ), 'date' => '' );
+			}
+			\SwimClub\ResultsFile::store( $id, array( 'name' => $meet[1] . ' ' . substr( $date, 0, 4 ), 'date' => $date ), $times );
+		}
+	}
+}
+// Norms: a points standard for the national cadet championships, and one time.
+update_option(
+	\SwimClub\Norms::OPTION,
+	\SwimClub\Norms::parse( $t( "DP kadeti; Ž; 2011; 2012; 25; sve; 420 bodova\nDP kadeti; M; 2010; 2011; 25; sve; 420 bodova\nPrvenstvo regije; -; 2008; 2014; 25; sve; 300 bodova", "National cadets; F; 2011; 2012; 25; all; 420 points\nNational cadets; M; 2010; 2011; 25; all; 420 points\nRegional championships; -; 2008; 2014; 25; all; 300 points" ) )['norms'],
+	false
+);
+
 // Fees from September: paid, and the current month still open.
 foreach ( $kids as $kid ) {
 	$start = new DateTime( substr( $season, 0, 4 ) . '-09-01' );
