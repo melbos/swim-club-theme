@@ -1,0 +1,90 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Pokrovitelji i donacije"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/blokovi.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "O klubu"
+              "/ Pokrovitelji i donacije"
+            <h1.h>
+              "Pokrovitelji i donacije"
+            <p.lead>
+              "Klub živi od članarina, grada i ljudi koji ga podržavaju. Hvala svima koji pomažu da djeca plivaju."
+        <section.w.sec>
+          <h2.t2.h>
+            "Glavni pokrovitelji"
+          <div.grid>
+            <div.card>
+              "[POKROVITELJ 1]"
+            <div.card>
+              "[POKROVITELJ 2]"
+            <div.card>
+              "[POKROVITELJ 3]"
+          <h2.h>
+            "Partneri i prijatelji kluba"
+          <div>
+            <span>
+              "[PARTNER 1]"
+            <span>
+              "[PARTNER 2]"
+            <span>
+              "[PARTNER 3]"
+            <span>
+              "[PARTNER 4]"
+            <span>
+              "[PARTNER 5]"
+            <span>
+              "[PARTNER 6]"
+            <span>
+              "[PARTNER 7]"
+            <span>
+              "[PARTNER 8]"
+        <section.sec.white>
+          <div.w>
+            <div.row>
+              <div.main>
+                <h2.t2.h>
+                  "Postanite pokrovitelj"
+                <p.lead>
+                  "Logo na majicama i kapama, na stranici i na mitingu kluba. Paketi se dogovaraju po sezoni."
+                <div.grid>
+                  <div.card>
+                    <p.h>
+                      "Prijatelj kluba"
+                    <p.muted>
+                      "logo na stranici i u biltenu mitinga"
+                  <div.card>
+                    <p.h>
+                      "Pokrovitelj događanja"
+                    <p.muted>
+                      "naziv i logo na mitingu ili maratonu"
+                  <div.card>
+                    <p.h>
+                      "Glavni pokrovitelj"
+                    <p.muted>
+                      "logo na opremi i svim materijalima"
+                <a.btn href="#">
+                  "Javite nam se"
+              <aside.side>
+                <div.card>
+                  <p.h>
+                    "Donacije"
+                  <p>
+                    "Uplata na račun kluba, s naznakom „Donacija“."
+                  <p>
+                    "IBAN [IBAN]"
+                    <br>
+                    "Poziv na broj HR00 [BROJ]"
+                    <br>
+                    "OIB [OIB KLUBA]"
+                  <p>
+                    "Na zahtjev šaljemo potvrdu o donaciji."

@@ -1,0 +1,390 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Baza blokova A"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section>
+          <div.w>
+            <h1.h>
+              "Baza blokova · dizajn A"
+            <p>
+              "Svaka sekcija je jedan blok s varijantama. Stranice se slažu od njih. Sekcije iz smjerova B, C i D ovdje su prebačene u izgled A. Traka iznad svakog bloka navodi klasu, varijante i odakle dolaze podaci."
+            <p>
+              "Prekidači gore mijenjaju cijelu stranicu: tako klub bira svoje boje, logo, font i oblik. U temi su to palete i stilovi u Izgled → Uređivač → Stilovi, a svaki blok uz to ima svoje varijante."
+        <section.w.sec>
+          <h2.t2.h>
+            "Popis blokova"
+          <div>
+            <table>
+              <thead>
+                <tr>
+                  <th>
+                    "Blok"
+                  <th>
+                    "Klasa"
+                  <th>
+                    "Varijante"
+                  <th>
+                    "Podaci"
+                  <th>
+                    "Gdje se vidi"
+              <tbody>
+                <sc-for>
+                  <tr>
+                    <td>
+                      "{{r.n}}"
+                    <td>
+                      "{{r.c}}"
+                    <td>
+                      "{{r.v}}"
+                    <td>
+                      "{{r.d}}"
+                    <td>
+                      "{{r.w}}"
+        <section.w.sec>
+          <h2.t2.h>
+            "Što vas zanima?"
+          <div.grid>
+            <sc-for>
+              <a.card href="#">
+                <span>
+                  <svg>
+                    <path>
+                <span>
+                  <span>
+                    "{{q.t}}"
+                  <span>
+                    "{{q.d}}"
+        <section>
+          <div.w.grid>
+            <sc-for>
+              <div>
+                <span.h>
+                  "{{k.n}}"
+                <span>
+                  <span>
+                    "{{k.t}}"
+                  <span>
+                    "{{k.d}}"
+        <section.w.sec>
+          <h2.t2.h>
+            "Koji je program za moje dijete?"
+          <div aria-label="Uzrast">
+            <span.pill>
+              "4–6 godina"
+            <span.pill>
+              "6–10 godina"
+            <span.pill>
+              "8–14 godina"
+            <span.pill>
+              "Natjecatelji"
+            <span.pill>
+              "Odrasli"
+          <div.card>
+            <img.img src="img/prsno.jpg">
+            <div>
+              <p.lbl>
+                "4–6 godina · dva tjedna"
+              <p.h>
+                "Obuka neplivača"
+              <p>
+                "Deset susreta u plitkom bazenu. Dijete se navikava na vodu i uči plutati. Zadnji dan roditelji gledaju s tribine."
+              <div.grid>
+                <div>
+                  <span>
+                    "Cijena"
+                  <span.h>
+                    "[CIJENA] €"
+                <div>
+                  <span>
+                    "Sljedeći tečaj"
+                  <span.h>
+                    "[DATUM]"
+                <div>
+                  <span>
+                    "Slobodno"
+                  <span.h>
+                    "[BROJ] mjesta"
+              <div>
+                <a.btn href="#">
+                  "Prijavi dijete"
+                <a.btn.ghost href="#">
+                  "Sve o programu"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Programi i cijene"
+            <p.lead>
+              "Cijene prema odluci o članarini za sezonu [SEZONA]. Drugo dijete u obitelji: [POPUST]."
+            <div.grid>
+              <sc-for>
+                <div>
+                  <span.lbl>
+                    "{{p.age}}"
+                  <span.h>
+                    "{{p.name}}"
+                  <span>
+                    <span.h>
+                      "[CIJENA] €"
+                    <span>
+                      "{{p.per}}"
+                  <ul>
+                    <li>
+                      "{{p.a}}"
+                    <li>
+                      "{{p.b}}"
+                    <li>
+                      "{{p.c}}"
+                  <a.btn href="#">
+                    "Grupe i upis"
+        <section>
+          <div.w.sec>
+            <h2.t2.h>
+              "Četiri tehnike, jedan put"
+            <p.lead>
+              "Što dijete uči u školi plivanja, redom kojim uči."
+            <div.grid>
+              <sc-for>
+                <div>
+                  <img.img src="{{s.img}}">
+                  <div>
+                    <span.pill>
+                      "{{s.when}}"
+                    <p.h>
+                      "{{s.name}}"
+                    <p>
+                      "{{s.d}}"
+        <section.w.sec>
+          <h2.t2.h>
+            "Put plivača"
+          <p.lead>
+            "Od prvog susreta s vodom do natjecanja. Svaki korak ima svoju stranicu s grupama, rasporedom i upisom."
+          <ol>
+            <sc-for>
+              <li>
+                <div>
+                  <span.h>
+                    "{{s.n}}"
+                  <span>
+                <a.h href="#">
+                  "{{s.name}}"
+                <p>
+                  "{{s.text}}"
+        <section.sec.white>
+          <div.w>
+            <div>
+              <div>
+                <h2.t2.h>
+                  "Natjecanja"
+                <a href="#">
+                  "Cijela sezona →"
+              <div>
+                <sc-for>
+                  <a href="#">
+                    <span>
+                      <span.h>
+                        "{{m.d}}"
+                      <span>
+                        "{{m.mo}}"
+                    <span>
+                      <span.h>
+                        "{{m.name}}"
+                      <span>
+                        "{{m.place}}"
+                    <span.pill>
+                      "{{m.status}}"
+            <div>
+              <div.card>
+                <img.img src="img/kraul.jpg" alt="Najplivač mjeseca u kraulu">
+                <div>
+                  <p.lbl>
+                    "Najplivač mjeseca · [MJESEC]"
+                  <p.h>
+                    "[IME I PREZIME]"
+                  <p>
+                    "[KATEGORIJA] · [DISCIPLINA]"
+                  <div.grid>
+                    <div>
+                      <span>
+                        "Osobni rekord"
+                      <span.h>
+                        "[VRIJEME]"
+                    <div>
+                      <span>
+                        "Dolasci"
+                      <span.h>
+                        "[POSTOTAK]"
+              <p>
+                <b>
+                  "b-swimmer-month"
+                "· SCM [member_results] · fotografija samo uz privolu roditelja"
+        <section>
+          <div.w.sec>
+            <div>
+              <h2.t2.h>
+                "Vaš roditeljski račun"
+              <p>
+                "Prijavom vidite samo svoje dijete: članarine i uplatnice, dolaske, prijave na natjecanja i rezultate. Kontakt možete sami ispraviti."
+              <a.btn href="#">
+                "Prijava u račun"
+            <div>
+              <p>
+                "Primjer prikaza · [IME DJETETA] · ŠP 2"
+              <div.grid>
+                <div>
+                  <span>
+                    "Članarina · [MJESEC]"
+                  <span.h>
+                    "Plaćeno"
+                <div>
+                  <span>
+                    "Dolasci ove sezone"
+                  <span.h>
+                    "[BROJ] / [BROJ]"
+                <div>
+                  <span>
+                    "Sljedeći trening"
+                  <span.h>
+                    "Uto 17:45"
+              <div>
+                <a href="#">
+                  "Uplatnica s barkodom"
+                <span>
+                  "·"
+                <a href="#">
+                  "Prijave na natjecanja"
+                <span>
+                  "·"
+                <a href="#">
+                  "Narudžba opreme"
+        <section.w.sec>
+          <div.grid>
+            <sc-for>
+              <a.card href="#">
+                <img.img src="{{f.img}}">
+                <span>
+                  <span.lbl>
+                    "{{f.l}}"
+                  <span.h>
+                    "{{f.t}}"
+                  <span>
+                    "{{f.d}}"
+                  <span>
+                    "{{f.cta}} →"
+        <section.sec.white>
+          <div.w>
+            <div>
+              <h2.t2.h>
+                "Novosti"
+              <div>
+                <sc-for>
+                  <a href="#">
+                    <img src="{{n.img}}">
+                    <span>
+                      <span.lbl>
+                        "{{n.cat}} · [DATUM]"
+                      <span.h>
+                        "{{n.t}}"
+            <div>
+              <div.card>
+                <p.h>
+                  "Kutak za natjecatelje"
+                <ul>
+                  <sc-for>
+                    <li>
+                      <a href="#">
+                        <span>
+                          "{{d.t}}"
+                        <span>
+                          "{{d.f}}"
+              <p>
+                <b>
+                  "b-doc-links"
+                "· WordPress mediji, samo zadnja verzija · iz smjera B"
+        <section.w.sec>
+          <div>
+            <h2.t2.h>
+              "Česta pitanja roditelja"
+            <p.lead>
+              "Ne nalazite odgovor? Pišite na [E-MAIL] ili nazovite [TELEFON]."
+          <div>
+            <details>
+              <summary>
+                "Što dijete treba ponijeti?"
+              <p>
+                "Kupaći kostim, kapicu, naočale, ručnik, papuče i bočicu vode. Klupsku kapicu možete naručiti u roditeljskom računu."
+            <details>
+              <summary>
+                "Ima li popusta za drugo dijete?"
+              <p>
+                "Da, prema odluci o članarini za tekuću sezonu."
+            <details>
+              <summary>
+                "Što ako dijete propusti trening?"
+              <p>
+                "Javite treneru. Propušteni trening može se nadoknaditi u drugoj grupi istog programa ako ima mjesta."
+            <details>
+              <summary>
+                "Kako dobivam uplatnicu?"
+              <p>
+                "Početkom mjeseca e-poštom i u roditeljskom računu, s barkodom za plaćanje mobilnim bankarstvom."
+        <section.w.sec>
+          <h2.t2.h>
+            "Isti blok, tri stila"
+          <p.lead>
+            "Svaki blok ima nekoliko varijanti. Boje i font dolaze iz palete kluba, pa svaka varijanta odmah prati klupske boje."
+          <div.grid>
+            <div>
+              <p.lbl>
+                "--outline"
+              <a.card href="#">
+                <span.lbl>
+                  "6–10 godina"
+                <span.h>
+                  "Škola plivanja"
+                <span>
+                  "Četiri tehnike kroz sezonu, u malim grupama."
+                <span>
+                  "Grupe i cijena →"
+            <div>
+              <p.lbl>
+                "--filled"
+              <a href="#">
+                <span>
+                  "6–10 godina"
+                <span.h>
+                  "Škola plivanja"
+                <span>
+                  "Četiri tehnike kroz sezonu, u malim grupama."
+                <span>
+                  "Grupe i cijena"
+            <div>
+              <p.lbl>
+                "--photo"
+              <a href="#">
+                <img src="img/kraul.jpg">
+                <span>
+                <span>
+                  <span>
+                    "6–10 godina"
+                  <span.h>
+                    "Škola plivanja"
+                  <span>
+                    "Grupe i cijena →"
+        <section>
+          <img src="img/blokovi.jpg">
+          <div>
+          <div.w>
+            <h2.h>
+              "Upisi za sezonu [SEZONA]"
+              <br>
+              "su otvoreni."
+            <p>
+              "Prijava traje dvije minute. Klub vas kontaktira kad potvrdi mjesto u grupi."
+            <a.btn.ghost href="#">
+              "Prijava za upis"

@@ -1,0 +1,182 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Profil plivača"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section>
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Natjecanja"
+              "/"
+              <a href="#">
+                "Naši natjecatelji"
+            <div>
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <div>
+                <h1.h>
+                  "[IME I PREZIME]"
+                <p>
+                  "Kadet · [GODIŠTE] · u klubu od [GODINA] · trener [TRENER]"
+            <div.grid>
+              <div.fact>
+                <span>
+                  "Natjecanja ove sezone"
+                <b>
+                  "[BROJ]"
+              <div.fact>
+                <span>
+                  "Medalje"
+                <b>
+                  "[BROJ]"
+              <div.fact>
+                <span>
+                  "Najbolja disciplina"
+                <b>
+                  "100 m leđno"
+              <div.fact>
+                <span>
+                  "FINA bodovi"
+                <b>
+                  "[BROJ]"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <h2.t2.h>
+                "Osobni rekordi"
+              <div>
+                <table.tbl>
+                  <thead>
+                    <tr>
+                      <th>
+                        "Disciplina"
+                      <th>
+                        "Vrijeme"
+                      <th>
+                        "Bazen"
+                      <th>
+                        "Datum"
+                  <tbody>
+                    <tr>
+                      <td>
+                        "50 m leđno"
+                      <td>
+                        "0:31,84"
+                      <td>
+                        "25 m"
+                      <td.muted>
+                        "[DATUM]"
+                    <tr>
+                      <td>
+                        "100 m leđno"
+                      <td>
+                        "1:09,82"
+                      <td>
+                        "50 m"
+                      <td.muted>
+                        "[DATUM]"
+                    <tr>
+                      <td>
+                        "200 m leđno"
+                      <td>
+                        "2:31,40"
+                      <td>
+                        "50 m"
+                      <td.muted>
+                        "[DATUM]"
+                    <tr>
+                      <td>
+                        "50 m slobodno"
+                      <td>
+                        "0:28,15"
+                      <td>
+                        "25 m"
+                      <td.muted>
+                        "[DATUM]"
+                    <tr>
+                      <td>
+                        "100 m slobodno"
+                      <td>
+                        "1:01,77"
+                      <td>
+                        "50 m"
+                      <td.muted>
+                        "[DATUM]"
+                    <tr>
+                      <td>
+                        "200 m mješovito"
+                      <td>
+                        "2:38,10"
+                      <td>
+                        "25 m"
+                      <td.muted>
+                        "[DATUM]"
+              <h2.t2.h>
+                "Napredak · 100 m leđno"
+              <div>
+                <div>
+                  <span.muted>
+                    "2023/24"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "1:21,40"
+                <div>
+                  <span.muted>
+                    "2024/25"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "1:14,02"
+                <div>
+                  <span.muted>
+                    "2025/26"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "1:11,10"
+                <div>
+                  <span.muted>
+                    "2026/27"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "1:09,82"
+              <p.muted>
+                "Duža traka znači brže vrijeme."
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Zadnja natjecanja"
+                <ul>
+                  <li>
+                    <b>
+                      "Prvenstvo Hrvatske za kadete"
+                    <br>
+                    <span.muted>
+                      "[DATUM] · 1. mjesto, 100 m leđno"
+                  <li>
+                    <b>
+                      "Prvenstvo regije"
+                    <br>
+                    <span.muted>
+                      "[DATUM] · 2. mjesto, 200 m leđno"
+                  <li>
+                    <b>
+                      "Miting rekorda"
+                    <br>
+                    <span.muted>
+                      "[DATUM] · 4. mjesto, 50 m slobodno"
+                <a href="#">
+                  "Svi rezultati →"
+              <div.card>
+                <p>
+                  "Profil je javan samo uz privolu obitelji. Podatke ne upisuje klub ručno, nego dolaze iz baze HPS-a preko Swim Club Managera."

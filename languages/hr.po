@@ -1,0 +1,4188 @@
+# Copyright (C) 2026 Melita Poropat
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Swim Club 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/swim-club\n"
+"POT-Creation-Date: 2026-12-22T17:00:52+00:00\n"
+"PO-Revision-Date: 2026-12-22 12:00+0100\n"
+"Last-Translator: Melita Poropat\n"
+"Language-Team: Croatian\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: swim-club\n"
+
+#. Theme Name of the theme
+#: style.css app/GettingStarted.php:30
+msgid "Swim Club"
+msgstr "Swim Club"
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://github.com/melbos/swim-club-theme"
+msgstr "https://github.com/melbos/swim-club-theme"
+
+#. Description of the theme
+#: style.css
+msgid "A block theme for swimming clubs. A photo slider, programmes for every age, training schedule, competitions and results, news, events, documents and a page for parents. Choose the club colours, fonts and corner style in Appearance → Editor → Styles and add your logo. Works on its own and shows schedules, competitions, results, the equipment catalogue and online registration when the Swim Club Manager plugin is active."
+msgstr "Blok tema za plivačke klubove. Slajder s fotografijama, programi za svaku dob, raspored treninga, natjecanja i rezultati, novosti, događanja, dokumenti i stranica za roditelje. Boje kluba, fontove i stil kutova odaberite u Izgled → Uređivač → Stilovi i dodajte svoj logo. Radi samostalno, a uz dodatak Swim Club Manager prikazuje raspored, natjecanja, rezultate, katalog opreme i online upis."
+
+#. Author of the theme
+#: style.css
+msgid "Melita Poropat"
+msgstr "Melita Poropat"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://profiles.wordpress.org/mebo/"
+msgstr "https://profiles.wordpress.org/mebo/"
+
+#: app/BlockStyles.php:27
+msgid "Slider"
+msgstr "Slajder"
+
+#: app/BlockStyles.php:28
+msgid "Card"
+msgstr "Kartica"
+
+#: app/BlockStyles.php:29
+msgid "Tinted band"
+msgstr "Svijetla traka"
+
+#: app/BlockStyles.php:30
+msgid "Dark band"
+msgstr "Tamna traka"
+
+#: app/BlockStyles.php:31
+msgid "Highlight band"
+msgstr "Svijetloplava traka"
+
+#: app/BlockStyles.php:32
+msgid "White band"
+msgstr "Bijela traka"
+
+#: app/BlockStyles.php:35
+msgid "Fade from the left"
+msgstr "Zatamnjenje slijeva"
+
+#: app/BlockStyles.php:36
+msgid "Fade from the bottom"
+msgstr "Zatamnjenje odozdo"
+
+#: app/BlockStyles.php:39
+msgid "Link list"
+msgstr "Popis poveznica"
+
+#: app/BlockStyles.php:40
+msgid "Numbered steps"
+msgstr "Numerirani koraci"
+
+#: app/BlockStyles.php:41
+msgid "Chips"
+msgstr "Čipovi"
+
+#: app/BlockStyles.php:42 patterns/page-event.php:101
+#: patterns/page-event.php:122 plugin-patterns/page-event.php:101
+#: plugin-patterns/page-event.php:122
+msgid "Timetable"
+msgstr "Satnica"
+
+#: app/BlockStyles.php:45
+msgid "Clean rows"
+msgstr "Čisti redovi"
+
+#: app/BlockStyles.php:48
+msgid "Label"
+msgstr "Oznaka"
+
+#: app/BlockStyles.php:49
+msgid "Key figure"
+msgstr "Ključni broj"
+
+#: app/BlockStyles.php:52
+msgid "Question"
+msgstr "Pitanje"
+
+#: app/BlockStyles.php:55
+msgid "Rounded photo"
+msgstr "Zaobljena fotografija"
+
+#: app/GettingStarted.php:29 app/GettingStarted.php:82
+msgid "Swim Club: getting started"
+msgstr "Swim Club: prvi koraci"
+
+#: app/GettingStarted.php:44
+msgid "Choose the corners"
+msgstr "Odaberite kutove"
+
+#: app/GettingStarted.php:45
+msgid "In Styles, open Browse styles and pick Sharp, the default or Rounded corners. Do this first: choosing a style resets the colours and fonts below."
+msgstr "U Stilovima otvorite Pregled stilova i odaberite oštre, zadane ili zaobljene kutove. Napravite to prvo jer odabir stila vraća boje i fontove iz idućih koraka na zadane."
+
+#: app/GettingStarted.php:47 app/GettingStarted.php:53
+#: app/GettingStarted.php:59
+msgid "Open Styles"
+msgstr "Otvori Stilove"
+
+#: app/GettingStarted.php:50
+msgid "Set the club colours"
+msgstr "Postavite boje kluba"
+
+#: app/GettingStarted.php:51
+msgid "In Styles → Colors, pick one of the four palettes, then change any colour to match your club. Keep the text readable: the theme pairs every colour with a text colour that has enough contrast."
+msgstr "U Stilovi → Boje odaberite jednu od četiri palete, a zatim prilagodite boje svom klubu. Pazite da tekst ostane čitljiv: tema svakoj boji pridružuje boju teksta s dovoljnim kontrastom."
+
+#: app/GettingStarted.php:56
+msgid "Choose the fonts"
+msgstr "Odaberite fontove"
+
+#: app/GettingStarted.php:57
+msgid "In Styles → Typography, pick Inter, Condensed or System fonts. You can upload your own font in the font library."
+msgstr "U Stilovi → Tipografija odaberite Inter, Uske ili Sistemske fontove. Vlastiti font možete dodati u biblioteci fontova."
+
+#: app/GettingStarted.php:62
+msgid "Add the logo"
+msgstr "Dodajte logo"
+
+#: app/GettingStarted.php:63
+msgid "Open the header in the Site Editor, select the logo and upload your club logo."
+msgstr "U Uređivaču stranice otvorite zaglavlje, označite logo i učitajte logo svog kluba."
+
+#: app/GettingStarted.php:65
+msgid "Open the Site Editor"
+msgstr "Otvori Uređivač stranice"
+
+#: app/GettingStarted.php:68
+msgid "Make the pages"
+msgstr "Izradite stranice"
+
+#: app/GettingStarted.php:69
+msgid "Add a new page and choose a starting layout: Home, Programmes, Training schedule, Competitions, About the club, For parents, Join the club and more. Use the template \"Page without title\" for pages that start with a photo header."
+msgstr "Dodajte novu stranicu i odaberite početni izgled: Naslovnica, Programi, Raspored treninga, Natjecanja, O klubu, Za roditelje, Upis u klub i drugi. Za stranice koje počinju fotografijom koristite predložak „Stranica bez naslova”."
+
+#: app/GettingStarted.php:71
+msgid "Add a page"
+msgstr "Dodaj stranicu"
+
+#: app/GettingStarted.php:74
+msgid "Show club data (optional)"
+msgstr "Prikažite podatke kluba (neobavezno)"
+
+#: app/GettingStarted.php:75
+msgid "With the Swim Club Manager plugin, the schedule, competition calendar, equipment catalogue, results and registration form come from the club database. The theme adds a pattern for each of them."
+msgstr "Uz dodatak Swim Club Manager raspored, kalendar natjecanja, katalog opreme, rezultati i obrazac za upis dolaze iz baze kluba. Tema za svaki od njih dodaje gotov uzorak."
+
+#: app/GettingStarted.php:77
+msgid "Find the plugin"
+msgstr "Pronađi dodatak"
+
+#: app/GettingStarted.php:83
+msgid "Six steps to make the theme your club’s own. Everything is set in the Site Editor, so you can change it any time."
+msgstr "Šest koraka da tema postane tema vašeg kluba. Sve se postavlja u Uređivaču stranice, pa to možete promijeniti kad god želite."
+
+#: app/Languages.php:103
+msgid "Language"
+msgstr "Jezik"
+
+#: app/Patterns.php:24
+msgid "Swim club: sections"
+msgstr "Plivački klub: sekcije"
+
+#: app/Patterns.php:24
+msgid "Parts of a page: slider, programmes, news, calls to action."
+msgstr "Dijelovi stranice: slajder, programi, novosti, pozivi na akciju."
+
+#: app/Patterns.php:25
+msgid "Swim club: pages"
+msgstr "Plivački klub: stranice"
+
+#: app/Patterns.php:25
+msgid "Whole pages to start from: programmes, schedule, competitions, about the club."
+msgstr "Cijele stranice za početak: programi, raspored, natjecanja, o klubu."
+
+#: app/PluginSupport.php:43
+msgid "Swim club: Swim Club Manager"
+msgstr "Plivački klub: Swim Club Manager"
+
+#: app/PluginSupport.php:44
+msgid "Sections that show data from the Swim Club Manager plugin."
+msgstr "Sekcije koje prikazuju podatke iz dodatka Swim Club Manager."
+
+#: app/PluginSupport.php:48
+msgid "Training schedule (Swim Club Manager)"
+msgstr "Raspored treninga (Swim Club Manager)"
+
+#: app/PluginSupport.php:48
+msgid "The groups and weekly schedule from Swim Club Manager."
+msgstr "Grupe i tjedni raspored iz Swim Club Managera."
+
+#: app/PluginSupport.php:49
+msgid "Competition calendar (Swim Club Manager)"
+msgstr "Kalendar natjecanja (Swim Club Manager)"
+
+#: app/PluginSupport.php:49
+msgid "The competition calendar from Swim Club Manager."
+msgstr "Kalendar natjecanja iz Swim Club Managera."
+
+#: app/PluginSupport.php:50
+msgid "Equipment catalogue (Swim Club Manager)"
+msgstr "Katalog opreme (Swim Club Manager)"
+
+#: app/PluginSupport.php:50
+msgid "The equipment catalogue from Swim Club Manager. Members order through their account."
+msgstr "Katalog opreme iz Swim Club Managera. Članovi naručuju preko svog računa."
+
+#: app/PluginSupport.php:51
+msgid "Registration form (Swim Club Manager)"
+msgstr "Obrazac za upis (Swim Club Manager)"
+
+#: app/PluginSupport.php:51
+msgid "The online registration form from Swim Club Manager."
+msgstr "Online obrazac za upis iz Swim Club Managera."
+
+#: app/PluginSupport.php:52
+msgid "Member results (Swim Club Manager)"
+msgstr "Rezultati članova (Swim Club Manager)"
+
+#: app/PluginSupport.php:52
+msgid "Results of club members from Swim Club Manager."
+msgstr "Rezultati članova kluba iz Swim Club Managera."
+
+#: app/PluginSupport.php:53
+msgid "Member list (Swim Club Manager)"
+msgstr "Popis članova (Swim Club Manager)"
+
+#: app/PluginSupport.php:53
+msgid "The list of members from Swim Club Manager."
+msgstr "Popis članova iz Swim Club Managera."
+
+#: app/PluginSupport.php:54
+msgid "Attendance (Swim Club Manager)"
+msgstr "Dolasci (Swim Club Manager)"
+
+#: app/PluginSupport.php:54
+msgid "Attendance statistics from Swim Club Manager."
+msgstr "Statistika dolazaka iz Swim Club Managera."
+
+#: app/PluginSupport.php:55
+msgid "Equipment page (Swim Club Manager)"
+msgstr "Stranica opreme (Swim Club Manager)"
+
+#: app/PluginSupport.php:55
+msgid "The equipment catalogue from Swim Club Manager with a page header and how to order."
+msgstr "Katalog opreme iz Swim Club Managera sa zaglavljem stranice i uputom za narudžbu."
+
+#: app/PluginSupport.php:56
+msgid "Join the club page (Swim Club Manager)"
+msgstr "Stranica za upis (Swim Club Manager)"
+
+#: app/PluginSupport.php:56
+msgid "The join page with the Swim Club Manager registration form."
+msgstr "Stranica za upis s obrascem iz Swim Club Managera."
+
+#: app/PluginSupport.php:57
+msgid "Parent account page (Swim Club Manager)"
+msgstr "Stranica roditeljskog računa (Swim Club Manager)"
+
+#: app/PluginSupport.php:57
+msgid "The parent account from Swim Club Manager: fees and payment slips, training, attendance, competition answers and consents."
+msgstr "Roditeljski račun iz Swim Club Managera: članarine i uplatnice, treninzi, dolasci, odgovori za natjecanja i privole."
+
+#: app/PluginSupport.php:58
+msgid "Training schedule page (Swim Club Manager)"
+msgstr "Stranica rasporeda treninga (Swim Club Manager)"
+
+#: app/PluginSupport.php:58
+msgid "The weekly schedule from Swim Club Manager, the list of groups and the pools."
+msgstr "Tjedni raspored iz Swim Club Managera, popis grupa i bazeni."
+
+#: app/PluginSupport.php:59
+msgid "Competitions page (Swim Club Manager)"
+msgstr "Stranica natjecanja (Swim Club Manager)"
+
+#: app/PluginSupport.php:59
+msgid "Season figures, the calendar from Swim Club Manager, the competitors' corner, latest results and reports."
+msgstr "Brojke sezone, kalendar iz Swim Club Managera, kutak za natjecatelje, zadnji rezultati i izvještaji."
+
+#: app/PluginSupport.php:60
+msgid "About the club page (Swim Club Manager)"
+msgstr "Stranica o klubu (Swim Club Manager)"
+
+#: app/PluginSupport.php:60
+msgid "The about page with the Swim Club Manager contact form."
+msgstr "Stranica o klubu s kontakt obrascem iz Swim Club Managera."
+
+#: app/PluginSupport.php:61
+msgid "Contact page (Swim Club Manager)"
+msgstr "Stranica za kontakt (Swim Club Manager)"
+
+#: app/PluginSupport.php:61
+msgid "Contact details and the Swim Club Manager contact form."
+msgstr "Kontakt podaci i kontakt obrazac iz Swim Club Managera."
+
+#: app/PluginSupport.php:62
+msgid "Event page (Swim Club Manager)"
+msgstr "Stranica događanja (Swim Club Manager)"
+
+#: app/PluginSupport.php:62
+msgid "The event page with the Swim Club Manager entry form."
+msgstr "Stranica događanja s obrascem za prijavu iz Swim Club Managera."
+
+#: app/Slider.php:38
+msgid "Previous slide"
+msgstr "Prethodni slajd"
+
+#: app/Slider.php:39
+msgid "Next slide"
+msgstr "Sljedeći slajd"
+
+#. translators: %1$d: slide number, %2$d: number of slides.
+#: app/Slider.php:41
+#, php-format
+msgid "Slide %1$d of %2$d"
+msgstr "Slajd %1$d od %2$d"
+
+#: app/Slider.php:42
+msgid "Pause the slider"
+msgstr "Zaustavi slajder"
+
+#: app/Slider.php:43
+msgid "Play the slider"
+msgstr "Pokreni slajder"
+
+#: app/Slider.php:44
+msgid "Choose a slide"
+msgstr "Odaberi slajd"
+
+#: app/Slider.php:49
+msgid "carousel"
+msgstr "vrtuljak"
+
+#: app/Slider.php:50
+msgid "Photo slider"
+msgstr "Slajder s fotografijama"
+
+#: patterns/call-to-join.php
+msgctxt "Pattern title"
+msgid "Call to join"
+msgstr "Poziv na upis"
+
+#: patterns/call-to-join.php
+msgctxt "Pattern description"
+msgid "An accent band with a headline and buttons for registration."
+msgstr "Traka u boji naglaska s naslovom i gumbima za upis."
+
+#: patterns/call-to-join.php:19
+msgid "New season"
+msgstr "Nova sezona"
+
+#: patterns/call-to-join.php:23
+msgid "Registration is open."
+msgstr "Upisi su otvoreni."
+
+#: patterns/call-to-join.php:27
+msgid "Fill in the online form and a coach will contact you to arrange a free first training session."
+msgstr "Ispunite online obrazac i trener će vam se javiti da dogovorite besplatan prvi trening."
+
+#: patterns/call-to-join.php:33 patterns/footer.php:80 patterns/header.php:28
+#: patterns/hero-slider.php:58 patterns/hero.php:31 patterns/quick-links.php:64
+msgid "Join the club"
+msgstr "Upiši se u klub"
+
+#: patterns/call-to-join.php:37
+msgid "Fees and groups"
+msgstr "Članarine i grupe"
+
+#: patterns/club-records.php
+msgctxt "Pattern title"
+msgid "Club records"
+msgstr "Klupski rekordi"
+
+#: patterns/club-records.php
+msgctxt "Pattern description"
+msgid "A table of club records by event."
+msgstr "Tablica klupskih rekorda po disciplinama."
+
+#: patterns/club-records.php:19 patterns/hero-slider.php:71
+#: patterns/hero-slider.php:84 patterns/page-event.php:113
+#: patterns/page-results.php:19 patterns/page-results.php:23
+#: plugin-patterns/page-event.php:113 plugin-patterns/results.php:19
+msgid "Results"
+msgstr "Rezultati"
+
+#: patterns/club-records.php:23 patterns/page-competitions.php:313
+#: patterns/page-results.php:208 plugin-patterns/page-competitions.php:147
+msgid "Club records"
+msgstr "Klupski rekordi"
+
+#: patterns/club-records.php:29 patterns/hero-slider.php:93
+#: patterns/page-competitions.php:304 patterns/page-results.php:230
+#: patterns/page-swimmer.php:86 plugin-patterns/page-competitions.php:138
+msgid "Event"
+msgstr "Disciplina"
+
+#: patterns/club-records.php:29 patterns/page-competitions.php:304
+#: patterns/page-results.php:230 patterns/page-schedule.php:224
+#: patterns/page-swimmer.php:86 patterns/schedule.php:33
+#: plugin-patterns/page-competitions.php:138
+#: plugin-patterns/page-schedule.php:82
+msgid "Time"
+msgstr "Vrijeme"
+
+#: patterns/club-records.php:29 patterns/page-competitions.php:304
+#: patterns/page-results.php:230 plugin-patterns/page-competitions.php:138
+msgid "Swimmer"
+msgstr "Plivač"
+
+#: patterns/club-records.php:29 patterns/page-results.php:230
+msgid "Year"
+msgstr "Godina"
+
+#: patterns/club-records.php:29 patterns/page-results.php:230
+#: patterns/page-swimmer.php:86
+msgid "50 m freestyle"
+msgstr "50 m slobodno"
+
+#: patterns/club-records.php:29 patterns/page-about.php:116
+#: patterns/page-about.php:134 patterns/page-about.php:152
+#: patterns/page-about.php:170 patterns/page-about.php:190
+#: patterns/page-competitions.php:304 patterns/page-competitors.php:68
+#: patterns/page-competitors.php:84 patterns/page-competitors.php:100
+#: patterns/page-competitors.php:116 patterns/page-competitors.php:132
+#: patterns/page-competitors.php:148 patterns/page-competitors.php:172
+#: patterns/page-competitors.php:188 patterns/page-competitors.php:204
+#: patterns/page-competitors.php:220 patterns/page-competitors.php:236
+#: patterns/page-competitors.php:252 patterns/page-competitors.php:276
+#: patterns/page-competitors.php:292 patterns/page-competitors.php:308
+#: patterns/page-competitors.php:324 patterns/page-competitors.php:340
+#: patterns/page-competitors.php:356 patterns/page-results.php:230
+#: patterns/page-schedule.php:224 patterns/page-swimmer.php:18
+#: patterns/page-swimmer.php:22 patterns/swimmer-of-the-month.php:29
+#: patterns/team.php:35 patterns/team.php:49 patterns/team.php:63
+#: patterns/team.php:77 plugin-patterns/page-about.php:116
+#: plugin-patterns/page-about.php:134 plugin-patterns/page-about.php:152
+#: plugin-patterns/page-about.php:170 plugin-patterns/page-about.php:190
+#: plugin-patterns/page-competitions.php:138
+#: plugin-patterns/page-schedule.php:82
+msgid "Name Surname"
+msgstr "Ime Prezime"
+
+#: patterns/club-records.php:29 patterns/page-swimmer.php:86
+msgid "100 m freestyle"
+msgstr "100 m slobodno"
+
+#: patterns/club-records.php:29 patterns/page-competitions.php:304
+#: patterns/page-results.php:230 patterns/page-swimmer.php:62
+#: patterns/page-swimmer.php:86 patterns/swimmer-of-the-month.php:43
+#: plugin-patterns/page-competitions.php:138
+msgid "100 m backstroke"
+msgstr "100 m leđno"
+
+#: patterns/club-records.php:29 patterns/page-competitions.php:304
+#: plugin-patterns/page-competitions.php:138
+msgid "100 m breaststroke"
+msgstr "100 m prsno"
+
+#: patterns/club-records.php:29 patterns/page-results.php:230
+msgid "100 m butterfly"
+msgstr "100 m leptir"
+
+#: patterns/club-records.php:29 patterns/page-competitions.php:304
+#: patterns/page-swimmer.php:86 plugin-patterns/page-competitions.php:138
+msgid "200 m individual medley"
+msgstr "200 m mješovito"
+
+#: patterns/club-records.php:29
+msgid "Long course (50 m pool)."
+msgstr "Veliki bazen (50 m)."
+
+#: patterns/competitions.php
+msgctxt "Pattern title"
+msgid "Competitions"
+msgstr "Natjecanja"
+
+#: patterns/competitions.php
+msgctxt "Pattern description"
+msgid "A season calendar of competitions with place and groups."
+msgstr "Kalendar natjecanja u sezoni s mjestom i grupama."
+
+#: patterns/competitions.php:19 patterns/page-competitions.php:19
+#: patterns/page-competitions.php:23 patterns/page-competitors.php:19
+#: patterns/page-documents.php:90 patterns/page-gallery.php:35
+#: patterns/page-parents.php:82 patterns/page-results.php:19
+#: patterns/page-results.php:36 patterns/page-results.php:151
+#: patterns/page-swimmer.php:18 patterns/quick-links.php:50
+#: plugin-patterns/page-competitions.php:19
+#: plugin-patterns/page-competitions.php:23
+msgid "Competitions"
+msgstr "Natjecanja"
+
+#: patterns/competitions.php:23
+msgid "Season calendar"
+msgstr "Kalendar sezone"
+
+#: patterns/competitions.php:28 patterns/page-swimmer.php:123
+msgid "All results"
+msgstr "Svi rezultati"
+
+#: patterns/competitions.php:33 patterns/page-event.php:46
+#: patterns/page-swimmer.php:86 plugin-patterns/page-event.php:46
+msgid "Date"
+msgstr "Datum"
+
+#: patterns/competitions.php:33 patterns/page-account.php:84
+msgid "Competition"
+msgstr "Natjecanje"
+
+#: patterns/competitions.php:33 patterns/page-competitions.php:304
+#: patterns/page-event.php:56 plugin-patterns/page-competitions.php:138
+#: plugin-patterns/page-event.php:56
+msgid "Place"
+msgstr "Mjesto"
+
+#: patterns/competitions.php:33 patterns/page-schedule.php:216
+#: plugin-patterns/page-schedule.php:74
+msgid "Groups"
+msgstr "Grupe"
+
+#: patterns/competitions.php:33 patterns/events.php:40
+#: patterns/page-event.php:296 patterns/page-events.php:46
+#: plugin-patterns/page-event.php:294
+msgid "12 April"
+msgstr "12. travnja"
+
+#: patterns/competitions.php:33 patterns/events.php:44
+msgid "Spring club meet"
+msgstr "Proljetni klupski miting"
+
+#: patterns/competitions.php:33
+msgid "Home pool"
+msgstr "Domaći bazen"
+
+#: patterns/competitions.php:33
+msgid "All groups"
+msgstr "Sve grupe"
+
+#: patterns/competitions.php:33 patterns/page-results.php:42
+msgid "3–4 May"
+msgstr "3.–4. svibnja"
+
+#: patterns/competitions.php:33 patterns/page-swimmer.php:114
+msgid "Regional championships"
+msgstr "Prvenstvo regije"
+
+#: patterns/competitions.php:33
+msgid "Regional pool"
+msgstr "Regionalni bazen"
+
+#: patterns/competitions.php:33
+msgid "Junior, competitive"
+msgstr "Mlađi, natjecateljska"
+
+#: patterns/competitions.php:33
+msgid "21–23 June"
+msgstr "21.–23. lipnja"
+
+#: patterns/competitions.php:33
+msgid "National championships"
+msgstr "Državno prvenstvo"
+
+#: patterns/competitions.php:33
+msgid "National pool"
+msgstr "Državni bazen"
+
+#: patterns/competitions.php:33
+msgid "Competitive"
+msgstr "Natjecateljska"
+
+#: patterns/competitions.php:33 patterns/events.php:60
+#: patterns/page-event.php:50 patterns/page-events.php:36
+#: plugin-patterns/page-event.php:50
+msgid "20 July"
+msgstr "20. srpnja"
+
+#: patterns/competitions.php:33 patterns/events.php:64
+msgid "Open water swim"
+msgstr "Plivački maraton"
+
+#: patterns/competitions.php:33 patterns/page-event.php:60
+#: patterns/page-event.php:127 plugin-patterns/page-event.php:60
+#: plugin-patterns/page-event.php:127
+msgid "Town beach"
+msgstr "Gradska plaža"
+
+#: patterns/competitions.php:33
+msgid "All ages"
+msgstr "Svi uzrasti"
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contact"
+msgstr "Kontakt"
+
+#: patterns/contact.php
+msgctxt "Pattern description"
+msgid "Address, office hours, email and phone next to a photo."
+msgstr "Adresa, uredovno vrijeme, e-pošta i telefon uz fotografiju."
+
+#: patterns/contact.php:19 patterns/footer.php:29 patterns/page-about.php:222
+#: patterns/page-contact.php:19 patterns/page-contact.php:23
+#: patterns/page-text.php:102 plugin-patterns/page-about.php:222
+#: plugin-patterns/page-contact.php:19 plugin-patterns/page-contact.php:23
+msgid "Contact"
+msgstr "Kontakt"
+
+#: patterns/contact.php:23
+msgid "Where to find us"
+msgstr "Gdje smo"
+
+#: patterns/contact.php:27 patterns/page-about.php:228
+#: plugin-patterns/page-about.php:228
+msgid "Club office"
+msgstr "Ured kluba"
+
+#: patterns/contact.php:27 patterns/footer.php:23 patterns/page-about.php:228
+#: plugin-patterns/page-about.php:228
+msgid "Pool address, street and number"
+msgstr "Adresa bazena, ulica i broj"
+
+#: patterns/contact.php:27 patterns/footer.php:23
+msgid "Postcode and town"
+msgstr "Poštanski broj i grad"
+
+#: patterns/contact.php:31
+msgid "Office hours"
+msgstr "Uredovno vrijeme"
+
+#: patterns/contact.php:31
+msgid "Monday to Friday, 17:00–19:00"
+msgstr "Od ponedjeljka do petka, 17:00–19:00"
+
+#: patterns/contact.php:35
+msgid "Email"
+msgstr "E-pošta"
+
+#: patterns/contact.php:35
+msgid "Phone"
+msgstr "Telefon"
+
+#: patterns/contact.php:41 patterns/page-programmes.php:122
+msgid "The outdoor pool where the club trains"
+msgstr "Otvoreni bazen na kojem klub trenira"
+
+#: patterns/documents.php
+msgctxt "Pattern title"
+msgid "Documents"
+msgstr "Dokumenti"
+
+#: patterns/documents.php
+msgctxt "Pattern description"
+msgid "A list of documents with file type and size."
+msgstr "Popis dokumenata s vrstom i veličinom datoteke."
+
+#: patterns/documents.php:19 patterns/footer.php:48
+#: patterns/page-documents.php:19 patterns/page-documents.php:23
+#: patterns/page-links.php:19 patterns/page-text.php:98
+msgid "Documents"
+msgstr "Dokumenti"
+
+#: patterns/documents.php:23
+msgid "Club documents"
+msgstr "Dokumenti kluba"
+
+#: patterns/documents.php:30 patterns/page-documents.php:43
+msgid "Statute of the club"
+msgstr "Statut kluba"
+
+#: patterns/documents.php:30
+msgid "PDF, 240 KB"
+msgstr "PDF, 240 KB"
+
+#: patterns/documents.php:34 patterns/page-documents.php:47
+#: patterns/page-programme.php:337
+msgid "Membership fee decision"
+msgstr "Odluka o članarini"
+
+#: patterns/documents.php:34
+msgid "PDF, 80 KB"
+msgstr "PDF, 80 KB"
+
+#: patterns/documents.php:38 patterns/page-competitions.php:280
+#: patterns/page-documents.php:99 plugin-patterns/page-competitions.php:114
+msgid "Competition rules"
+msgstr "Pravilnik o natjecanjima"
+
+#: patterns/documents.php:38
+msgid "PDF, 150 KB"
+msgstr "PDF, 150 KB"
+
+#: patterns/documents.php:42 patterns/page-documents.php:59
+msgid "Privacy policy"
+msgstr "Politika privatnosti"
+
+#: patterns/documents.php:42
+msgid "Page"
+msgstr "Stranica"
+
+#: patterns/documents.php:46 patterns/page-documents.php:51
+msgid "Annual report"
+msgstr "Godišnje izvješće"
+
+#: patterns/documents.php:46
+msgid "PDF, 1.1 MB"
+msgstr "PDF, 1,1 MB"
+
+#: patterns/events.php
+msgctxt "Pattern title"
+msgid "Events"
+msgstr "Događanja"
+
+#: patterns/events.php
+msgctxt "Pattern description"
+msgid "Three upcoming events with a photo, date and place."
+msgstr "Tri nadolazeća događanja s fotografijom, datumom i mjestom."
+
+#: patterns/events.php:19 patterns/page-event.php:19
+#: patterns/page-events.php:19 patterns/page-events.php:23
+#: patterns/page-gallery.php:39 plugin-patterns/page-event.php:19
+msgid "Events"
+msgstr "Događanja"
+
+#: patterns/events.php:23
+msgid "Coming up"
+msgstr "Uskoro"
+
+#: patterns/events.php:28
+msgid "All events"
+msgstr "Sva događanja"
+
+#: patterns/events.php:35 patterns/gallery.php:30 patterns/gallery.php:50
+#: patterns/page-about.php:94 patterns/page-programme.php:108
+#: patterns/page-programmes.php:152 plugin-patterns/page-about.php:94
+msgid "Swimmers diving in at a race start"
+msgstr "Plivači skaču sa starta"
+
+#: patterns/events.php:48
+msgid "City pool, 09:00"
+msgstr "Gradski bazen, 9:00"
+
+#: patterns/events.php:55 patterns/page-programme.php:156
+#: patterns/page-programmes.php:212
+msgid "Swimmers in open water near boats"
+msgstr "Plivači na otvorenom moru uz čamce"
+
+#: patterns/events.php:68
+msgid "Town beach, 10:00"
+msgstr "Gradska plaža, 10:00"
+
+#: patterns/events.php:75 patterns/gallery.php:46 patterns/programmes.php:39
+msgid "An outdoor pool with lanes"
+msgstr "Otvoreni bazen sa stazama"
+
+#: patterns/events.php:80
+msgid "1–12 August"
+msgstr "1.–12. kolovoza"
+
+#: patterns/events.php:84 patterns/page-event.php:310
+#: patterns/page-events.php:60 patterns/page-gallery.php:76
+#: plugin-patterns/page-event.php:308
+msgid "Summer swimming school"
+msgstr "Ljetna škola plivanja"
+
+#: patterns/events.php:88
+msgid "Outdoor pool, mornings"
+msgstr "Otvoreni bazen, prijepodne"
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "Frequently asked questions"
+msgstr "Česta pitanja"
+
+#: patterns/faq.php
+msgctxt "Pattern description"
+msgid "Questions and answers that open on click."
+msgstr "Pitanja i odgovori koji se otvaraju klikom."
+
+#: patterns/faq.php:19
+msgid "Questions"
+msgstr "Pitanja"
+
+#: patterns/faq.php:23 patterns/for-parents.php:50
+#: patterns/page-parents.php:188
+msgid "Frequently asked questions"
+msgstr "Česta pitanja"
+
+#: patterns/faq.php:29
+msgid "From what age can a child start?"
+msgstr "Od koje dobi dijete može krenuti?"
+
+#: patterns/faq.php:30
+msgid "From the age of five, in the swimming school. Children should be able to follow simple instructions in a group."
+msgstr "Od pete godine, u školi plivanja. Dijete treba moći pratiti jednostavne upute u grupi."
+
+#: patterns/faq.php:35
+msgid "What does my child need for training?"
+msgstr "Što dijete treba za trening?"
+
+#: patterns/faq.php:36
+msgid "Swimsuit, cap, goggles, towel, flip-flops and a bottle of water. Competitive swimmers also need fins and a kickboard."
+msgstr "Kupaći kostim, kapicu, naočale, ručnik, papuče i bočicu vode. Natjecatelji trebaju i peraje i dasku."
+
+#: patterns/faq.php:41
+msgid "How do I pay the membership fee?"
+msgstr "Kako se plaća članarina?"
+
+#: patterns/faq.php:42
+msgid "Monthly, by bank transfer. You will find the payment slip for each month in your parent account."
+msgstr "Mjesečno, uplatom na račun. Uplatnicu za svaki mjesec naći ćete u roditeljskom računu."
+
+#: patterns/faq.php:47
+msgid "Can my child try a training session first?"
+msgstr "Može li dijete najprije probati trening?"
+
+#: patterns/faq.php:48
+msgid "Yes. After you register, the coach will invite you to a free first session and suggest the right group."
+msgstr "Može. Nakon upisa trener će vas pozvati na besplatan prvi trening i predložiti odgovarajuću grupu."
+
+#: patterns/faq.php:53
+msgid "What happens during school holidays?"
+msgstr "Što je s treninzima za školskih praznika?"
+
+#: patterns/faq.php:54
+msgid "Training continues in a shorter schedule. Changes are announced in the news and sent to parents by email."
+msgstr "Treninzi se nastavljaju po skraćenom rasporedu. Promjene objavljujemo u novostima i šaljemo roditeljima e-poštom."
+
+#: patterns/fees.php
+msgctxt "Pattern title"
+msgid "Membership fees"
+msgstr "Članarine"
+
+#: patterns/fees.php
+msgctxt "Pattern description"
+msgid "Three price cards, with one highlighted."
+msgstr "Tri kartice s cijenama, jedna istaknuta."
+
+#: patterns/fees.php:19 patterns/hero-slider.php:62
+msgid "Fees"
+msgstr "Članarine"
+
+#: patterns/fees.php:23 patterns/page-account.php:101
+msgid "Membership fees"
+msgstr "Članarine"
+
+#: patterns/fees.php:31 patterns/page-about.php:160
+#: patterns/page-programme.php:19 patterns/page-programme.php:23
+#: patterns/page-programmes.php:101 patterns/page-schedule.php:39
+#: patterns/page-schedule.php:224 patterns/programmes.php:48
+#: patterns/swimmers-path.php:30 plugin-patterns/page-about.php:160
+#: plugin-patterns/page-schedule.php:39 plugin-patterns/page-schedule.php:82
+msgid "Swimming school"
+msgstr "Škola plivanja"
+
+#: patterns/fees.php:35 patterns/page-account.php:105
+#: patterns/page-programme.php:333
+msgid "€40"
+msgstr "40 €"
+
+#: patterns/fees.php:35 patterns/fees.php:65 patterns/fees.php:95
+msgid "per month"
+msgstr "mjesečno"
+
+#: patterns/fees.php:40 patterns/fees.php:100
+msgid "2 sessions a week"
+msgstr "2 treninga tjedno"
+
+#: patterns/fees.php:44
+msgid "Small groups"
+msgstr "Male grupe"
+
+#: patterns/fees.php:48
+msgid "Coach in the water"
+msgstr "Trener u vodi"
+
+#: patterns/fees.php:54 patterns/fees.php:84 patterns/fees.php:114
+#: patterns/page-join.php:19 plugin-patterns/page-join.php:19
+msgid "Join"
+msgstr "Upiši se"
+
+#: patterns/fees.php:61 patterns/programmes.php:96 patterns/schedule.php:33
+#: patterns/swimmers-path.php:42
+msgid "Competitive squad"
+msgstr "Natjecateljska grupa"
+
+#: patterns/fees.php:65
+msgid "€55"
+msgstr "55 €"
+
+#: patterns/fees.php:70
+msgid "Up to 10 sessions a week"
+msgstr "Do 10 treninga tjedno"
+
+#: patterns/fees.php:74 patterns/page-account.php:121
+msgid "Competition entries"
+msgstr "Prijave na natjecanja"
+
+#: patterns/fees.php:78
+msgid "Training camps"
+msgstr "Pripreme"
+
+#: patterns/fees.php:91 patterns/schedule.php:33 patterns/swimmers-path.php:46
+msgid "Masters"
+msgstr "Masters"
+
+#: patterns/fees.php:95
+msgid "€35"
+msgstr "35 €"
+
+#: patterns/fees.php:104
+msgid "Technique coaching"
+msgstr "Rad na tehnici"
+
+#: patterns/fees.php:108
+msgid "Open water season"
+msgstr "Sezona plivanja na otvorenom"
+
+#: patterns/fees.php:121
+msgid "Siblings get a 20% discount. The yearly membership and insurance are paid once, at registration."
+msgstr "Braća i sestre imaju 20 % popusta. Godišnja članarina i osiguranje plaćaju se jednom, pri upisu."
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr "Podnožje"
+
+#: patterns/footer.php
+msgctxt "Pattern description"
+msgid "Club name, contact, links for the club, swimmers and parents."
+msgstr "Ime kluba, kontakt, poveznice za klub, plivače i roditelje."
+
+#: patterns/footer.php:33
+msgid "club@example.com"
+msgstr "klub@example.com"
+
+#: patterns/footer.php:33
+msgid "+00 00 000 0000"
+msgstr "+385 00 000 0000"
+
+#: patterns/footer.php:33
+msgid "Office: Mon–Fri, 17:00–19:00"
+msgstr "Ured: pon–pet, 17:00–19:00"
+
+#: patterns/footer.php:39 patterns/page-documents.php:38
+#: patterns/page-header.php:18
+msgid "Club"
+msgstr "Klub"
+
+#: patterns/footer.php:44 patterns/page-about.php:19 patterns/page-about.php:23
+#: patterns/page-contact.php:19 patterns/page-sponsors.php:19
+#: patterns/page-text.php:19 patterns/page-text.php:81
+#: plugin-patterns/page-about.php:19 plugin-patterns/page-about.php:23
+#: plugin-patterns/page-contact.php:19
+msgid "About the club"
+msgstr "O klubu"
+
+#: patterns/footer.php:52 patterns/page-sponsors.php:19
+#: patterns/page-sponsors.php:23 patterns/page-text.php:94
+msgid "Sponsors and donations"
+msgstr "Pokrovitelji i donacije"
+
+#: patterns/footer.php:56 patterns/page-links.php:19 patterns/page-links.php:23
+#: patterns/useful-links.php:23
+msgid "Useful links"
+msgstr "Korisne poveznice"
+
+#: patterns/footer.php:63
+msgid "Swimmers and parents"
+msgstr "Plivači i roditelji"
+
+#: patterns/footer.php:68 patterns/hero-slider.php:32
+#: patterns/page-programme.php:19 patterns/page-programmes.php:19
+#: patterns/page-programmes.php:23 patterns/programmes.php:19
+#: patterns/quick-links.php:36
+msgid "Programmes"
+msgstr "Programi"
+
+#: patterns/footer.php:72 patterns/hero-slider.php:36 patterns/hero.php:35
+#: patterns/page-schedule.php:23 patterns/quick-links.php:22
+#: patterns/schedule.php:23 plugin-patterns/page-schedule.php:23
+#: plugin-patterns/schedule.php:19
+msgid "Training schedule"
+msgstr "Raspored treninga"
+
+#: patterns/footer.php:76 patterns/for-parents.php:25
+#: patterns/for-parents.php:60 patterns/page-documents.php:66
+#: patterns/page-links.php:76 patterns/page-parents.php:19
+#: patterns/page-parents.php:23 patterns/useful-links.php:71
+msgid "For parents"
+msgstr "Za roditelje"
+
+#. translators: %s: WordPress
+#: patterns/footer.php:96
+#, php-format
+msgid "Built with %s"
+msgstr "Izrađeno uz %s"
+
+#. translators: %s: WordPress
+#: patterns/footer.php:96
+msgid "https://wordpress.org/"
+msgstr "https://hr.wordpress.org/"
+
+#: patterns/for-parents.php
+msgctxt "Pattern title"
+msgid "For parents"
+msgstr "Za roditelje"
+
+#: patterns/for-parents.php
+msgctxt "Pattern description"
+msgid "A photo and a list of the most useful links for parents."
+msgstr "Fotografija i popis najkorisnijih poveznica za roditelje."
+
+#: patterns/for-parents.php:19 patterns/gallery.php:34
+#: patterns/page-programme.php:140 patterns/page-programmes.php:62
+msgid "An indoor pool with lane ropes"
+msgstr "Zatvoreni bazen s plutajućim stazama"
+
+#: patterns/for-parents.php:29
+msgid "Everything in one place."
+msgstr "Sve na jednom mjestu."
+
+#: patterns/for-parents.php:33
+msgid "Fees, attendance, payment slips and competition entries for your child are in your parent account."
+msgstr "Članarina, dolasci, uplatnice i prijave na natjecanja za vaše dijete nalaze se u roditeljskom računu."
+
+#: patterns/for-parents.php:38
+msgid "What to bring to training"
+msgstr "Što ponijeti na trening"
+
+#: patterns/for-parents.php:42
+msgid "Fees and payment"
+msgstr "Članarina i plaćanje"
+
+#: patterns/for-parents.php:46
+msgid "Competitions and travel"
+msgstr "Natjecanja i putovanja"
+
+#: patterns/for-parents.php:56 patterns/page-account.php:18
+#: patterns/page-login.php:21 patterns/page-parents.php:160
+#: patterns/useful-links.php:76 plugin-patterns/page-account.php:18
+msgid "Parent account"
+msgstr "Roditeljski račun"
+
+#: patterns/gallery.php
+msgctxt "Pattern title"
+msgid "Photo gallery"
+msgstr "Fotogalerija"
+
+#: patterns/gallery.php
+msgctxt "Pattern description"
+msgid "A gallery of six photos."
+msgstr "Galerija sa šest fotografija."
+
+#: patterns/gallery.php:19 patterns/page-event.php:117
+#: patterns/page-event.php:232 patterns/page-programme.php:93
+#: patterns/page-programme.php:372 plugin-patterns/page-event.php:117
+#: plugin-patterns/page-event.php:230
+msgid "Gallery"
+msgstr "Galerija"
+
+#: patterns/gallery.php:23
+msgid "Photos from the season"
+msgstr "Fotografije iz sezone"
+
+#: patterns/gallery.php:38 patterns/page-album.php:53
+#: patterns/programmes.php:111
+msgid "Swimmers in open water"
+msgstr "Plivači na otvorenom moru"
+
+#: patterns/gallery.php:42 patterns/page-parents.php:180
+#: patterns/page-programme.php:124 patterns/page-programmes.php:92
+#: patterns/page-programmes.php:268 patterns/programmes.php:63
+#: patterns/swimmer-of-the-month.php:19
+msgid "A swimmer swimming backstroke"
+msgstr "Plivač pliva leđno"
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr "Zaglavlje"
+
+#: patterns/header.php
+msgctxt "Pattern description"
+msgid "Logo, club name, menu and a call to join."
+msgstr "Logo, ime kluba, izbornik i poziv na upis."
+
+#: patterns/hero-slider.php
+msgctxt "Pattern title"
+msgid "Photo slider"
+msgstr "Slajder s fotografijama"
+
+#: patterns/hero-slider.php
+msgctxt "Pattern description"
+msgid "Full-width photo slider with four slides. Add, remove or reorder the cover blocks inside it."
+msgstr "Slajder s fotografijama preko cijele širine, s četiri slajda. Blokove naslovne slike unutar njega možete dodavati, brisati i premještati."
+
+#: patterns/hero-slider.php:19 patterns/hero.php:18
+msgid "Swimming club"
+msgstr "Plivački klub"
+
+#: patterns/hero-slider.php:23 patterns/hero.php:22
+msgid "From the first stroke to the podium."
+msgstr "Od prvog zaveslaja do pobjedničkog postolja."
+
+#: patterns/hero-slider.php:27 patterns/hero.php:26
+msgid "Swimming school, recreation and competition for children, young people and adults, all year round."
+msgstr "Škola plivanja, rekreacija i natjecanja za djecu, mlade i odrasle, cijele godine."
+
+#: patterns/hero-slider.php:45 patterns/page-event.php:199
+#: plugin-patterns/page-event.php:199
+msgid "Registration"
+msgstr "Upisi"
+
+#: patterns/hero-slider.php:49
+msgid "Registration for the new season is open."
+msgstr "Upisi za novu sezonu su otvoreni."
+
+#: patterns/hero-slider.php:53
+msgid "Choose a group by age and level. A coach will contact you within a few days."
+msgstr "Odaberite grupu prema dobi i znanju. Trener će vam se javiti za nekoliko dana."
+
+#: patterns/hero-slider.php:75
+msgid "Our swimmers at the national championships."
+msgstr "Naši plivači na državnom prvenstvu."
+
+#: patterns/hero-slider.php:79
+msgid "Results, personal bests and club records, updated after every competition."
+msgstr "Rezultati, osobni rekordi i klupski rekordi, osvježeni nakon svakog natjecanja."
+
+#: patterns/hero-slider.php:97
+msgid "Open water swim, this summer."
+msgstr "Plivački maraton, ovog ljeta."
+
+#: patterns/hero-slider.php:101
+msgid "A swim for all ages, open to everyone. Join as a swimmer or a volunteer."
+msgstr "Plivanje za sve uzraste, otvoreno svima. Pridružite se kao plivač ili volonter."
+
+#: patterns/hero-slider.php:106
+msgid "Read more"
+msgstr "Saznaj više"
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero with photo"
+msgstr "Velika fotografija s naslovom"
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "A large photo with a headline and two buttons."
+msgstr "Velika fotografija s naslovom i dva gumba."
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Stranica nije pronađena"
+
+#: patterns/hidden-404.php
+msgctxt "Pattern description"
+msgid "Shown when a page does not exist."
+msgstr "Prikazuje se kad stranica ne postoji."
+
+#: patterns/hidden-404.php:17
+msgid "Error 404"
+msgstr "Greška 404"
+
+#: patterns/hidden-404.php:21
+msgid "This lane is empty."
+msgstr "Ova staza je prazna."
+
+#: patterns/hidden-404.php:25
+msgid "The page you are looking for does not exist or has moved. The old schedule PDFs have been replaced by the Schedule page."
+msgstr "Stranica koju tražite ne postoji ili je premještena. Stari PDF-ovi rasporeda zamijenjeni su stranicom Raspored."
+
+#: patterns/hidden-404.php:30 patterns/hidden-news-title.php:15
+#: patterns/page-about.php:19 patterns/page-competitions.php:19
+#: patterns/page-documents.php:19 patterns/page-event.php:19
+#: patterns/page-events.php:19 patterns/page-gallery.php:18
+#: patterns/page-join.php:19 patterns/page-parents.php:19
+#: patterns/page-programmes.php:19 patterns/page-schedule.php:19
+#: plugin-patterns/page-about.php:19 plugin-patterns/page-competitions.php:19
+#: plugin-patterns/page-equipment.php:19 plugin-patterns/page-event.php:19
+#: plugin-patterns/page-join.php:19 plugin-patterns/page-schedule.php:19
+msgid "Home"
+msgstr "Na početnu"
+
+#: patterns/hidden-404.php:34 patterns/page-documents.php:141
+#: patterns/page-schedule.php:19 plugin-patterns/page-schedule.php:19
+msgid "Schedule"
+msgstr "Raspored"
+
+#: patterns/hidden-404.php:38 patterns/hidden-news-title.php:15
+#: patterns/hidden-news-title.php:20 patterns/hidden-post-header.php:16
+#: patterns/latest-news.php:19
+msgid "News"
+msgstr "Novosti"
+
+#: patterns/hidden-404.php:45 patterns/hidden-search-header.php:19
+msgid "Search the site"
+msgstr "Pretraži stranicu"
+
+#: patterns/hidden-404.php:45 patterns/hidden-news-title.php:23
+#: patterns/hidden-no-results.php:19 patterns/hidden-search-header.php:19
+#: patterns/page-competitors.php:52 patterns/page-documents.php:30
+#: patterns/page-results.php:196
+msgid "Search"
+msgstr "Pretraži"
+
+#: patterns/hidden-more-news.php
+msgctxt "Pattern title"
+msgid "More news"
+msgstr "Još novosti"
+
+#: patterns/hidden-more-news.php
+msgctxt "Pattern description"
+msgid "Three more posts below a post."
+msgstr "Još tri objave ispod objave."
+
+#: patterns/hidden-more-news.php:16
+msgid "More news"
+msgstr "Još novosti"
+
+#: patterns/hidden-news-title.php
+msgctxt "Pattern title"
+msgid "News header"
+msgstr "Zaglavlje novosti"
+
+#: patterns/hidden-news-title.php
+msgctxt "Pattern description"
+msgid "Breadcrumb, title, search and categories above the news list."
+msgstr "Putanja, naslov, pretraga i kategorije iznad popisa novosti."
+
+#: patterns/hidden-news-title.php:23
+msgid "Search the news"
+msgstr "Pretraži novosti"
+
+#: patterns/hidden-news-title.php:23
+msgid "e.g. marathon"
+msgstr "npr. maraton"
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern title"
+msgid "No results"
+msgstr "Nema rezultata"
+
+#: patterns/hidden-no-results.php
+msgctxt "Pattern description"
+msgid "Shown when a search or archive is empty."
+msgstr "Prikazuje se kad su pretraga ili arhiva prazni."
+
+#: patterns/hidden-no-results.php:16
+msgid "Nothing found. Try other words or browse the latest news."
+msgstr "Ništa nije pronađeno. Pokušajte s drugim riječima ili pogledajte najnovije vijesti."
+
+#: patterns/hidden-post-header.php
+msgctxt "Pattern title"
+msgid "Post header"
+msgstr "Zaglavlje objave"
+
+#: patterns/hidden-post-header.php
+msgctxt "Pattern description"
+msgid "Breadcrumb with the category, title and post details."
+msgstr "Putanja s kategorijom, naslov i podaci o objavi."
+
+#: patterns/hidden-post-meta.php
+msgctxt "Pattern title"
+msgid "Post meta"
+msgstr "Podaci o objavi"
+
+#: patterns/hidden-post-meta.php
+msgctxt "Pattern description"
+msgid "Date and categories of a post."
+msgstr "Datum i kategorije objave."
+
+#: patterns/hidden-search-header.php
+msgctxt "Pattern title"
+msgid "Search header"
+msgstr "Zaglavlje pretrage"
+
+#: patterns/hidden-search-header.php
+msgctxt "Pattern description"
+msgid "Title, search field and number of results."
+msgstr "Naslov, polje za pretragu i broj rezultata."
+
+#: patterns/hidden-search-header.php:16
+msgid "Search results"
+msgstr "Rezultati pretrage"
+
+#: patterns/key-figures.php
+msgctxt "Pattern title"
+msgid "Key figures"
+msgstr "Ključni brojevi"
+
+#: patterns/key-figures.php
+msgctxt "Pattern description"
+msgid "Four large numbers on a dark band."
+msgstr "Četiri velika broja na tamnoj traci."
+
+#: patterns/key-figures.php:23
+msgid "years of the club"
+msgstr "godina kluba"
+
+#: patterns/key-figures.php:33
+msgid "swimmers in all groups"
+msgstr "plivača u svim grupama"
+
+#: patterns/key-figures.php:43 patterns/page-about.php:50
+#: plugin-patterns/page-about.php:50
+msgid "licensed coaches"
+msgstr "licenciranih trenera"
+
+#: patterns/key-figures.php:53 patterns/page-about.php:60
+#: plugin-patterns/page-about.php:60
+msgid "medals last season"
+msgstr "medalja prošle sezone"
+
+#: patterns/latest-news.php
+msgctxt "Pattern title"
+msgid "Latest news"
+msgstr "Najnovije vijesti"
+
+#: patterns/latest-news.php
+msgctxt "Pattern description"
+msgid "The three latest posts as cards with a photo."
+msgstr "Tri najnovije objave kao kartice s fotografijom."
+
+#: patterns/latest-news.php:23
+msgid "Latest from the club"
+msgstr "Najnovije iz kluba"
+
+#: patterns/latest-news.php:28
+msgid "All news"
+msgstr "Sve novosti"
+
+#: patterns/page-about.php
+msgctxt "Pattern title"
+msgid "About the club page"
+msgstr "Stranica O klubu"
+
+#: patterns/page-about.php
+msgctxt "Pattern description"
+msgid "Key figures, the club story, coaches, the board, pools, contact details and sponsors."
+msgstr "Osnovni podaci, priča kluba, treneri, uprava, bazeni, kontakt i pokrovitelji."
+
+#: patterns/page-about.php:27 plugin-patterns/page-about.php:27
+msgid "A swimming club since 1965. We teach children to swim, take them to competitions and bring together adults who love the sea and the pool."
+msgstr "Plivački klub od 1965. Učimo djecu plivati, vodimo ih do natjecanja i okupljamo odrasle koji vole more i bazen."
+
+#: patterns/page-about.php:40 plugin-patterns/page-about.php:40
+msgid "members"
+msgstr "članova"
+
+#: patterns/page-about.php:70 plugin-patterns/page-about.php:70
+msgid "year founded"
+msgstr "godina osnutka"
+
+#: patterns/page-about.php:80 plugin-patterns/page-about.php:80
+msgid "Our story"
+msgstr "Naša priča"
+
+#: patterns/page-about.php:84 plugin-patterns/page-about.php:84
+msgid "A short history of the club goes here: who founded it, the first pool, the first medals and the people who built it. The club writes the text; the theme gives it room."
+msgstr "Ovdje ide kratka povijest kluba: tko ga je osnovao, prvi bazen, prve medalje i ljudi koji su ga gradili. Tekst piše klub, tema daje prostor."
+
+#: patterns/page-about.php:88 plugin-patterns/page-about.php:88
+msgid "From the club history"
+msgstr "Iz povijesti kluba"
+
+#: patterns/page-about.php:102 plugin-patterns/page-about.php:102
+msgid "Coaches"
+msgstr "Treneri"
+
+#: patterns/page-about.php:106 plugin-patterns/page-about.php:106
+msgid "The club adds photos of the coaches. Until then the theme shows this outline."
+msgstr "Fotografije trenera dodaje klub. Dok ih nema, tema prikazuje ovaj oblik."
+
+#: patterns/page-about.php:120 patterns/team.php:39
+#: plugin-patterns/page-about.php:120
+msgid "Head coach"
+msgstr "Glavni trener"
+
+#: patterns/page-about.php:124 plugin-patterns/page-about.php:124
+msgid "Competitors, cadets"
+msgstr "Natjecatelji, kadeti"
+
+#: patterns/page-about.php:138 patterns/page-about.php:156
+#: patterns/page-about.php:174 patterns/page-schedule.php:224
+#: plugin-patterns/page-about.php:138 plugin-patterns/page-about.php:156
+#: plugin-patterns/page-about.php:174 plugin-patterns/page-schedule.php:82
+msgid "Coach"
+msgstr "Trener"
+
+#: patterns/page-about.php:142 patterns/page-programmes.php:131
+#: patterns/page-schedule.php:43 patterns/page-schedule.php:224
+#: patterns/programmes.php:72 patterns/schedule.php:33
+#: patterns/swimmers-path.php:34 plugin-patterns/page-about.php:142
+#: plugin-patterns/page-schedule.php:43 plugin-patterns/page-schedule.php:82
+msgid "Advanced school"
+msgstr "Napredna škola"
+
+#: patterns/page-about.php:178 plugin-patterns/page-about.php:178
+msgid "Beginners, adults"
+msgstr "Obuka neplivača, odrasli"
+
+#: patterns/page-about.php:186 plugin-patterns/page-about.php:186
+msgid "Board"
+msgstr "Uprava"
+
+#: patterns/page-about.php:190 plugin-patterns/page-about.php:190
+msgid "President"
+msgstr "Predsjednik"
+
+#: patterns/page-about.php:190 plugin-patterns/page-about.php:190
+msgid "Vice president"
+msgstr "Dopredsjednica"
+
+#: patterns/page-about.php:190 plugin-patterns/page-about.php:190
+msgid "Secretary"
+msgstr "Tajnica"
+
+#: patterns/page-about.php:190 plugin-patterns/page-about.php:190
+msgid "Treasurer"
+msgstr "Blagajnik"
+
+#: patterns/page-about.php:197 plugin-patterns/page-about.php:197
+msgid "Pools"
+msgstr "Bazeni"
+
+#: patterns/page-about.php:202 patterns/page-schedule.php:224
+#: patterns/page-schedule.php:230 patterns/schedule.php:33
+#: plugin-patterns/page-about.php:202 plugin-patterns/page-schedule.php:82
+#: plugin-patterns/page-schedule.php:88
+msgid "Small pool"
+msgstr "Mali bazen"
+
+#: patterns/page-about.php:202 patterns/page-about.php:206
+#: plugin-patterns/page-about.php:202 plugin-patterns/page-about.php:206
+msgid "Pool address"
+msgstr "Adresa bazena"
+
+#: patterns/page-about.php:206 patterns/page-results.php:213
+#: patterns/page-schedule.php:224 patterns/page-schedule.php:240
+#: plugin-patterns/page-about.php:206 plugin-patterns/page-schedule.php:82
+#: plugin-patterns/page-schedule.php:98
+msgid "50 m pool"
+msgstr "Bazen 50 m"
+
+#: patterns/page-about.php:211 plugin-patterns/page-about.php:211
+msgid "Open in maps"
+msgstr "Otvori u kartama"
+
+#: patterns/page-about.php:228 plugin-patterns/page-about.php:228
+msgid "Mon–Fri, 17:00–19:00"
+msgstr "pon–pet, 17:00–19:00"
+
+#: patterns/page-about.php:234 plugin-patterns/page-about.php:234
+msgid "Email and phone"
+msgstr "E-pošta i telefon"
+
+#: patterns/page-about.php:240 plugin-patterns/page-about.php:240
+msgid "Club details"
+msgstr "Podaci"
+
+#: patterns/page-about.php:240 patterns/page-sponsors.php:173
+#: plugin-patterns/page-about.php:240
+msgid "Tax number of the club"
+msgstr "OIB kluba"
+
+#: patterns/page-about.php:240 patterns/page-sponsors.php:173
+#: plugin-patterns/page-about.php:240
+msgid "IBAN of the club"
+msgstr "IBAN kluba"
+
+#: patterns/page-about.php:249 plugin-patterns/page-about.php:249
+#: plugin-patterns/page-contact.php:37
+msgid "Write to us"
+msgstr "Pišite nam"
+
+#: patterns/page-about.php:253 plugin-patterns/page-about.php:253
+#: plugin-patterns/page-contact.php:41
+msgid "Questions about registration, groups or competitions: we answer within two working days."
+msgstr "Pitanja o upisu, grupama ili natjecanjima: odgovaramo u dva radna dana."
+
+#: patterns/page-about.php:258
+msgid "Send an email"
+msgstr "Pošalji e-poštu"
+
+#: patterns/page-about.php:267 plugin-patterns/page-about.php:265
+msgid "Sponsors and partners"
+msgstr "Pokrovitelji i partneri"
+
+#: patterns/page-about.php:272 patterns/page-about.php:278
+#: patterns/page-about.php:284 patterns/page-about.php:290
+#: patterns/page-about.php:296 patterns/page-about.php:302
+#: patterns/page-event.php:264 patterns/page-event.php:270
+#: patterns/page-event.php:276 patterns/page-event.php:282
+#: patterns/page-sponsors.php:40 patterns/page-sponsors.php:46
+#: patterns/page-sponsors.php:52 patterns/sponsors.php:31
+#: patterns/sponsors.php:37 patterns/sponsors.php:43 patterns/sponsors.php:49
+#: patterns/sponsors.php:55 patterns/sponsors.php:61
+#: plugin-patterns/page-about.php:270 plugin-patterns/page-about.php:276
+#: plugin-patterns/page-about.php:282 plugin-patterns/page-about.php:288
+#: plugin-patterns/page-about.php:294 plugin-patterns/page-about.php:300
+#: plugin-patterns/page-event.php:262 plugin-patterns/page-event.php:268
+#: plugin-patterns/page-event.php:274 plugin-patterns/page-event.php:280
+msgid "Sponsor logo"
+msgstr "Logo pokrovitelja"
+
+#: patterns/page-account.php
+msgctxt "Pattern title"
+msgid "Parent account page"
+msgstr "Stranica roditeljskog računa"
+
+#: patterns/page-account.php
+msgctxt "Pattern description"
+msgid "What a parent sees after signing in: fees, the next session, attendance, competition entries, equipment and consent. The data comes from Swim Club Manager."
+msgstr "Što roditelj vidi nakon prijave: članarine, sljedeći trening, dolasci, prijave na natjecanja, oprema i privole. Podaci dolaze iz Swim Club Managera."
+
+#: patterns/page-account.php:22
+msgid "Hello, Parent Name"
+msgstr "Dobar dan, Ime Roditelja"
+
+#: patterns/page-account.php:27
+msgid "Child One · SS 2"
+msgstr "Dijete Jedan · ŠP 2"
+
+#: patterns/page-account.php:31
+msgid "Child Two · Cadets"
+msgstr "Dijete Dva · Kadeti"
+
+#: patterns/page-account.php:40
+msgid "Fee · December"
+msgstr "Članarina · prosinac"
+
+#: patterns/page-account.php:44 patterns/page-account.php:105
+msgid "Not paid"
+msgstr "Nije plaćeno"
+
+#: patterns/page-account.php:49 patterns/page-account.php:105
+msgid "Payment slip"
+msgstr "Uplatnica"
+
+#: patterns/page-account.php:56
+msgid "Next session"
+msgstr "Sljedeći trening"
+
+#: patterns/page-account.php:60
+msgid "Tue 17:45"
+msgstr "Uto 17:45"
+
+#: patterns/page-account.php:64
+msgid "Small pool · Name Surname"
+msgstr "Mali bazen · Ime Prezime"
+
+#: patterns/page-account.php:70
+msgid "Attendance this season"
+msgstr "Dolasci ove sezone"
+
+#: patterns/page-account.php:88 patterns/page-competitions.php:105
+#: patterns/page-results.php:87 patterns/page-swimmer.php:118
+msgid "Records gala"
+msgstr "Miting rekorda"
+
+#: patterns/page-account.php:92
+msgid "Confirm by 10 Feb"
+msgstr "Potvrdite do 10. 2."
+
+#: patterns/page-account.php:105 patterns/page-account.php:113
+#: patterns/page-event.php:316 patterns/page-events.php:66
+#: plugin-patterns/page-event.php:314
+msgid "December"
+msgstr "Prosinac"
+
+#: patterns/page-account.php:105 patterns/page-account.php:113
+msgid "November"
+msgstr "Studeni"
+
+#: patterns/page-account.php:105
+msgid "Paid"
+msgstr "Plaćeno"
+
+#: patterns/page-account.php:105
+msgid "Receipt"
+msgstr "Potvrda"
+
+#: patterns/page-account.php:105 patterns/page-account.php:113
+msgid "October"
+msgstr "Listopad"
+
+#: patterns/page-account.php:105 patterns/page-account.php:113
+msgid "September"
+msgstr "Rujan"
+
+#: patterns/page-account.php:105
+msgid "€40 + registration"
+msgstr "40 € + upisnina"
+
+#: patterns/page-account.php:109
+msgid "Attendance by month"
+msgstr "Dolasci po mjesecima"
+
+#: patterns/page-account.php:125
+msgid "Records gala · 15 February"
+msgstr "Miting rekorda · 15. veljače"
+
+#: patterns/page-account.php:129
+msgid "The coach suggests: 50 m backstroke, 50 m freestyle"
+msgstr "Trener je predložio: 50 m leđno, 50 m slobodno"
+
+#: patterns/page-account.php:134
+msgid "Coming"
+msgstr "Dolazi"
+
+#: patterns/page-account.php:138
+msgid "Not coming"
+msgstr "Ne dolazi"
+
+#: patterns/page-account.php:145
+msgid "Club equipment"
+msgstr "Klupska oprema"
+
+#: patterns/page-account.php:149
+msgid "Cap, T-shirt, backpack. The order goes in the child's name."
+msgstr "Kapica, majica, ruksak. Narudžba ide na ime djeteta."
+
+#: patterns/page-account.php:153 plugin-patterns/equipment.php:19
+#: plugin-patterns/page-equipment.php:19 plugin-patterns/page-equipment.php:23
+msgid "Equipment catalogue"
+msgstr "Katalog opreme"
+
+#: patterns/page-account.php:159
+msgid "Details and consent"
+msgstr "Podaci i privole"
+
+#: patterns/page-account.php:164
+msgid "The child may be shown on the public group list"
+msgstr "Dijete se smije prikazati na javnom popisu grupe"
+
+#: patterns/page-account.php:168
+msgid "Competition photos may be published"
+msgstr "Fotografije s natjecanja smiju se objaviti"
+
+#: patterns/page-account.php:173
+msgid "Edit contact details"
+msgstr "Uredi kontakt"
+
+#: patterns/page-account.php:180
+msgid "Everything on this page comes from Swim Club Manager; the theme only gives it its look."
+msgstr "Sve na ovoj stranici dolazi iz Swim Club Managera; tema daje samo izgled."
+
+#: patterns/page-album.php
+msgctxt "Pattern title"
+msgid "Album page"
+msgstr "Stranica albuma"
+
+#: patterns/page-album.php
+msgctxt "Pattern description"
+msgid "One photo album: date, photographer, photos that open full screen, and links to other albums."
+msgstr "Jedan foto album: datum, autor, fotografije koje se otvaraju preko cijelog zaslona i poveznice na druge albume."
+
+#: patterns/page-album.php:18 patterns/page-gallery.php:18
+#: patterns/page-gallery.php:22
+msgid "Photo gallery"
+msgstr "Fotogalerija"
+
+#: patterns/page-album.php:18 patterns/page-album.php:22
+#: patterns/page-event.php:19 patterns/page-event.php:23
+#: patterns/page-events.php:40 patterns/page-gallery.php:56
+#: plugin-patterns/page-event.php:19 plugin-patterns/page-event.php:23
+msgid "Mini marathon"
+msgstr "Mini maraton"
+
+#: patterns/page-album.php:26
+msgid "20 July · 48 photos · photos by Name Surname"
+msgstr "20. srpnja · 48 fotografija · foto Ime Prezime"
+
+#: patterns/page-album.php:26
+msgid "About the event"
+msgstr "O događanju"
+
+#: patterns/page-album.php:33 patterns/page-event.php:237
+#: plugin-patterns/page-event.php:235
+msgid "Swimmers at the marathon start"
+msgstr "Plivači na startu maratona"
+
+#: patterns/page-album.php:37 patterns/page-event.php:241
+#: plugin-patterns/page-event.php:239
+msgid "Swimmers diving in"
+msgstr "Plivači skaču u vodu"
+
+#: patterns/page-album.php:41 patterns/page-event.php:245
+#: patterns/page-programme.php:377 patterns/strokes.php:41
+#: plugin-patterns/page-event.php:243
+msgid "Backstroke"
+msgstr "Leđno"
+
+#: patterns/page-album.php:45 patterns/page-event.php:249
+#: patterns/page-programme.php:393 plugin-patterns/page-event.php:247
+msgid "The outdoor pool"
+msgstr "Otvoreni bazen"
+
+#: patterns/page-album.php:49 patterns/page-event.php:253
+#: patterns/page-programme.php:389 plugin-patterns/page-event.php:251
+msgid "The indoor pool"
+msgstr "Zatvoreni bazen"
+
+#: patterns/page-album.php:57 patterns/page-programme.php:381
+msgid "A race start"
+msgstr "Start utrke"
+
+#: patterns/page-album.php:61
+msgid "A swimmer on the back"
+msgstr "Plivač na leđima"
+
+#: patterns/page-album.php:65
+msgid "Lanes of the pool"
+msgstr "Staze bazena"
+
+#: patterns/page-album.php:72
+msgid "Previous album"
+msgstr "Prethodni album"
+
+#: patterns/page-album.php:78
+msgid "Next album"
+msgstr "Sljedeći album"
+
+#: patterns/page-album.php:84
+msgid "Click a photo to open it full screen; use the arrows or the keyboard to move between photos."
+msgstr "Klikom se fotografija otvara preko cijelog zaslona, s listanjem strelicama i tipkovnicom."
+
+#: patterns/page-competitions.php
+msgctxt "Pattern title"
+msgid "Competitions page"
+msgstr "Stranica Natjecanja"
+
+#: patterns/page-competitions.php
+msgctxt "Pattern description"
+msgid "Season figures, the competition calendar with entry status, the competitors' corner, latest results and competition reports."
+msgstr "Brojke sezone, kalendar natjecanja sa stanjem prijava, kutak za natjecatelje, zadnji rezultati i izvještaji s natjecanja."
+
+#: patterns/page-competitions.php:27 plugin-patterns/page-competitions.php:27
+msgid "The season calendar, entries and results. Parents enter their child in the parent account, and results come from the federation's database."
+msgstr "Kalendar sezone, prijave i rezultati. Roditelji prijavljuju dijete u roditeljskom računu, a rezultati stižu iz baze saveza."
+
+#: patterns/page-competitions.php:33 patterns/page-swimmer.php:38
+#: plugin-patterns/page-competitions.php:33
+msgid "Competitions this season"
+msgstr "Natjecanja ove sezone"
+
+#: patterns/page-competitions.php:43 patterns/page-results.php:161
+#: patterns/page-swimmer.php:48 plugin-patterns/page-competitions.php:43
+msgid "Medals"
+msgstr "Medalje"
+
+#: patterns/page-competitions.php:53 patterns/page-results.php:171
+#: patterns/page-swimmer.php:82 plugin-patterns/page-competitions.php:53
+msgid "Personal bests"
+msgstr "Osobni rekordi"
+
+#: patterns/page-competitions.php:69 plugin-patterns/page-competitions.php:69
+msgid "Calendar"
+msgstr "Kalendar"
+
+#: patterns/page-competitions.php:74 patterns/page-competitors.php:36
+#: patterns/page-gallery.php:31 patterns/page-programmes.php:35
+msgid "All"
+msgstr "Sve"
+
+#: patterns/page-competitions.php:78
+msgid "Entries open"
+msgstr "Otvorene prijave"
+
+#: patterns/page-competitions.php:99 patterns/page-competitions.php:129
+msgid "Dec"
+msgstr "pro"
+
+#: patterns/page-competitions.php:109
+msgid "City pool · 25 m · younger cadets to seniors"
+msgstr "Gradski bazen · 25 m · mlađi kadeti – seniori"
+
+#: patterns/page-competitions.php:114
+msgid "18 entered"
+msgstr "18 prijavljenih"
+
+#: patterns/page-competitions.php:118
+msgid "Entries until 7 Dec"
+msgstr "Prijave do 7. 12."
+
+#: patterns/page-competitions.php:135 patterns/page-results.php:47
+msgid "Regional age group championships"
+msgstr "Prvenstvo regije za dobne kategorije"
+
+#: patterns/page-competitions.php:139 patterns/page-results.php:51
+msgid "Regional pool · 50 m"
+msgstr "Regionalni bazen · 50 m"
+
+#: patterns/page-competitions.php:144
+msgid "12 entered"
+msgstr "12 prijavljenih"
+
+#: patterns/page-competitions.php:148
+msgid "Entries until 10 Dec"
+msgstr "Prijave do 10. 12."
+
+#: patterns/page-competitions.php:159 patterns/page-competitions.php:189
+msgid "Jan"
+msgstr "sij"
+
+#: patterns/page-competitions.php:165
+msgid "National winter championships"
+msgstr "Zimsko državno prvenstvo"
+
+#: patterns/page-competitions.php:169
+msgid "National pool · 25 m · qualifying times"
+msgstr "Državni bazen · 25 m · po normama"
+
+#: patterns/page-competitions.php:174
+msgid "qualifying times"
+msgstr "norme"
+
+#: patterns/page-competitions.php:178 patterns/page-competitions.php:208
+#: patterns/page-competitions.php:238
+msgid "Soon"
+msgstr "Uskoro"
+
+#: patterns/page-competitions.php:195 patterns/page-results.php:127
+msgid "Club gala"
+msgstr "Miting kluba"
+
+#: patterns/page-competitions.php:199
+msgid "Home pool · all ages"
+msgstr "Domaći bazen · svi uzrasti"
+
+#: patterns/page-competitions.php:204
+msgid "host"
+msgstr "domaćin"
+
+#: patterns/page-competitions.php:219
+msgid "Feb"
+msgstr "velj"
+
+#: patterns/page-competitions.php:225 patterns/page-results.php:107
+msgid "Winter cup"
+msgstr "Zimski kup"
+
+#: patterns/page-competitions.php:229
+msgid "Town pool · 25 m · younger cadets"
+msgstr "Gradski bazen · 25 m · mlađi kadeti"
+
+#: patterns/page-competitions.php:234
+msgid "–"
+msgstr "–"
+
+#: patterns/page-competitions.php:244
+msgid "Add the calendar to your phone (iCal)"
+msgstr "Dodaj kalendar u mobitel (iCal)"
+
+#: patterns/page-competitions.php:251 plugin-patterns/page-competitions.php:85
+msgid "Entering a competition"
+msgstr "Prijava na natjecanje"
+
+#: patterns/page-competitions.php:255 plugin-patterns/page-competitions.php:89
+msgid "The parent confirms in the parent account by the deadline. The coach sees the list and sends the entry to the federation."
+msgstr "Roditelj potvrđuje dolazak u roditeljskom računu do roka. Trener vidi popis i šalje prijavu savezu."
+
+#: patterns/page-competitions.php:260 plugin-patterns/page-competitions.php:94
+msgid "Open the account"
+msgstr "Otvori račun"
+
+#: patterns/page-competitions.php:267 plugin-patterns/page-competitions.php:101
+msgid "Competitors' corner"
+msgstr "Kutak za natjecatelje"
+
+#: patterns/page-competitions.php:272 patterns/page-documents.php:95
+#: patterns/page-results.php:181 plugin-patterns/page-competitions.php:106
+msgid "National qualifying times"
+msgstr "Norme za državno"
+
+#: patterns/page-competitions.php:276 patterns/page-documents.php:103
+#: patterns/page-swimmer.php:68 plugin-patterns/page-competitions.php:110
+msgid "World Aquatics points"
+msgstr "World Aquatics bodovi"
+
+#: patterns/page-competitions.php:284 patterns/page-documents.php:107
+#: plugin-patterns/page-competitions.php:118
+msgid "Support for training camps"
+msgstr "Sufinanciranje priprema"
+
+#: patterns/page-competitions.php:295 plugin-patterns/page-competitions.php:129
+msgid "Latest results"
+msgstr "Zadnji rezultati"
+
+#: patterns/page-competitions.php:299 plugin-patterns/page-competitions.php:133
+msgid "Regional championships · 3 May · from the federation's database"
+msgstr "Prvenstvo regije · 3. svibnja · iz baze saveza"
+
+#: patterns/page-competitions.php:304 plugin-patterns/page-competitions.php:138
+msgid "Born"
+msgstr "Godište"
+
+#: patterns/page-competitions.php:304 plugin-patterns/page-competitions.php:138
+msgid "personal best"
+msgstr "osobni rekord"
+
+#: patterns/page-competitions.php:304 plugin-patterns/page-competitions.php:138
+msgid "50 m butterfly"
+msgstr "50 m leptir"
+
+#: patterns/page-competitions.php:304 plugin-patterns/page-competitions.php:138
+msgid "400 m freestyle"
+msgstr "400 m slobodno"
+
+#: patterns/page-competitions.php:309 plugin-patterns/page-competitions.php:143
+msgid "All results of the season"
+msgstr "Svi rezultati sezone"
+
+#: patterns/page-competitions.php:320 plugin-patterns/page-competitions.php:154
+msgid "Competition reports"
+msgstr "Izvještaji s natjecanja"
+
+#: patterns/page-competitors.php
+msgctxt "Pattern title"
+msgid "Competitors page"
+msgstr "Stranica natjecatelja"
+
+#: patterns/page-competitors.php
+msgctxt "Pattern description"
+msgid "Swimmers of the competitive groups by age category, with a filter and search."
+msgstr "Plivači natjecateljskih grupa po kategorijama, s filtrom i pretragom."
+
+#: patterns/page-competitors.php:19 patterns/page-competitors.php:23
+#: patterns/page-results.php:199 patterns/page-swimmer.php:18
+msgid "Our competitors"
+msgstr "Naši natjecatelji"
+
+#: patterns/page-competitors.php:27
+msgid "Swimmers of the competitive groups by category. Personal bests come from the national federation's database."
+msgstr "Plivači natjecateljskih grupa po kategorijama. Osobni rekordi stižu iz baze saveza."
+
+#: patterns/page-competitors.php:40 patterns/page-competitors.php:57
+msgid "Seniors and juniors"
+msgstr "Seniori i juniori"
+
+#: patterns/page-competitors.php:44 patterns/page-competitors.php:161
+#: patterns/page-results.php:225 patterns/page-schedule.php:74
+#: patterns/page-schedule.php:102 patterns/page-schedule.php:126
+#: patterns/page-schedule.php:154 patterns/page-schedule.php:178
+#: patterns/page-schedule.php:198 patterns/page-schedule.php:224
+#: plugin-patterns/page-schedule.php:82
+msgid "Cadets"
+msgstr "Kadeti"
+
+#: patterns/page-competitors.php:48 patterns/page-competitors.php:265
+msgid "Younger cadets"
+msgstr "Mlađi kadeti"
+
+#: patterns/page-competitors.php:52 patterns/page-results.php:193
+msgid "Find a swimmer"
+msgstr "Pretraži plivača"
+
+#: patterns/page-competitors.php:52
+msgid "name or surname"
+msgstr "ime ili prezime"
+
+#: patterns/page-competitors.php:57 patterns/page-competitors.php:161
+#: patterns/page-competitors.php:265
+msgid "6 swimmers"
+msgstr "6 plivača"
+
+#: patterns/page-competitors.php:72 patterns/page-competitors.php:176
+#: patterns/page-competitors.php:280
+msgid "backstroke, freestyle"
+msgstr "leđno, slobodno"
+
+#: patterns/page-competitors.php:88 patterns/page-competitors.php:192
+#: patterns/page-competitors.php:296
+msgid "breaststroke"
+msgstr "prsno"
+
+#: patterns/page-competitors.php:104 patterns/page-competitors.php:208
+#: patterns/page-competitors.php:312
+msgid "medley"
+msgstr "mješovito"
+
+#: patterns/page-competitors.php:120 patterns/page-competitors.php:224
+#: patterns/page-competitors.php:328
+msgid "butterfly"
+msgstr "leptir"
+
+#: patterns/page-competitors.php:136 patterns/page-competitors.php:240
+#: patterns/page-competitors.php:344
+msgid "freestyle"
+msgstr "slobodno"
+
+#: patterns/page-competitors.php:152 patterns/page-competitors.php:360
+msgid "backstroke"
+msgstr "leđno"
+
+#: patterns/page-competitors.php:256
+msgid "breaststroke, medley"
+msgstr "prsno, mješovito"
+
+#: patterns/page-competitors.php:368
+msgid "Only swimmers whose family has agreed are shown. A photo is shown only with separate consent; without it the page shows an outline."
+msgstr "Prikazuju se samo plivači za koje je obitelj dala privolu. Fotografija se prikazuje samo uz posebnu privolu; bez nje stranica pokazuje obris."
+
+#: patterns/page-contact.php
+msgctxt "Pattern title"
+msgid "Contact page"
+msgstr "Stranica Kontakt"
+
+#: patterns/page-contact.php
+msgctxt "Pattern description"
+msgid "Address, office hours, email and phone, pools and a way to write to the club."
+msgstr "Adresa, radno vrijeme ureda, e-pošta i telefon, bazeni i način da pišete klubu."
+
+#: patterns/page-contact.php:27 plugin-patterns/page-contact.php:27
+msgid "Write, call or visit us at the pool."
+msgstr "Pišite nam, nazovite ili nas posjetite na bazenu."
+
+#: patterns/page-documents.php
+msgctxt "Pattern title"
+msgid "Documents page"
+msgstr "Stranica Dokumenti"
+
+#: patterns/page-documents.php
+msgctxt "Pattern description"
+msgid "Club documents in four groups, with a search and a note about online forms."
+msgstr "Dokumenti kluba u četiri skupine, s pretragom i napomenom o online obrascima."
+
+#: patterns/page-documents.php:27
+msgid "Only the latest version. Older versions stay in the archive, and forms that can be filled in online are no longer PDFs."
+msgstr "Uvijek samo zadnja verzija. Starije verzije ostaju u arhivi, a obrasci koji se mogu ispuniti online više nisu PDF."
+
+#: patterns/page-documents.php:30
+msgid "Search documents"
+msgstr "Pretraži dokumente"
+
+#: patterns/page-documents.php:30
+msgid "e.g. membership fee"
+msgstr "npr. članarina"
+
+#: patterns/page-documents.php:43
+msgid "PDF · 2024"
+msgstr "PDF · 2024."
+
+#: patterns/page-documents.php:47
+msgid "PDF · 1 Sep"
+msgstr "PDF · 1. 9."
+
+#: patterns/page-documents.php:55
+msgid "Financial report"
+msgstr "Financijsko izvješće"
+
+#: patterns/page-documents.php:59
+msgid "page"
+msgstr "stranica"
+
+#: patterns/page-documents.php:71
+msgid "FORM"
+msgstr "OBR"
+
+#: patterns/page-documents.php:71
+msgid "Registration form (online)"
+msgstr "Pristupnica (online)"
+
+#: patterns/page-documents.php:71
+msgid "form"
+msgstr "obrazac"
+
+#: patterns/page-documents.php:75
+msgid "Photo consent"
+msgstr "Privola za fotografiranje"
+
+#: patterns/page-documents.php:79
+msgid "Medical certificate – instructions"
+msgstr "Liječnička potvrda – upute"
+
+#: patterns/page-documents.php:83
+msgid "Pool rules"
+msgstr "Kućni red bazena"
+
+#: patterns/page-documents.php:95
+msgid "PDF · federation"
+msgstr "PDF · savez"
+
+#: patterns/page-documents.php:114 patterns/page-text.php:90
+msgid "Coaches and board"
+msgstr "Treneri i uprava"
+
+#: patterns/page-documents.php:119
+msgid "Work plan and programme"
+msgstr "Plan i program rada"
+
+#: patterns/page-documents.php:123
+msgid "Assembly minutes"
+msgstr "Zapisnici skupštine"
+
+#: patterns/page-documents.php:123
+msgid "PDF · archive"
+msgstr "PDF · arhiva"
+
+#: patterns/page-documents.php:127
+msgid "Volunteer agreement"
+msgstr "Ugovor o volontiranju"
+
+#: patterns/page-documents.php:136
+msgid "Where are the group lists and the schedule?"
+msgstr "Gdje su popisi grupa i raspored?"
+
+#: patterns/page-documents.php:136
+msgid "They are no longer PDFs: the"
+msgstr "Više nisu PDF:"
+
+#: patterns/page-documents.php:136
+msgid "schedule"
+msgstr "raspored"
+
+#: patterns/page-documents.php:136
+msgid "and the group lists are on the website and always up to date."
+msgstr "i popisi grupa su na stranici i uvijek aktualni."
+
+#: patterns/page-event.php
+msgctxt "Pattern title"
+msgid "Event page"
+msgstr "Stranica događanja"
+
+#: patterns/page-event.php
+msgctxt "Pattern description"
+msgid "One event: key facts, timetable, courses, registration, photos, sponsors and other events."
+msgstr "Jedno događanje: osnovni podaci, satnica, staze, prijava, fotografije, pokrovitelji i ostala događanja."
+
+#: patterns/page-event.php:27 plugin-patterns/page-event.php:27
+msgid "An open water swim for children and adults. Three courses, safety boats along the whole course and lunch for everyone who takes part."
+msgstr "Plivački maraton na otvorenom za djecu i odrasle. Tri staze, sigurnosni čamci duž cijele staze i ručak za sve sudionike."
+
+#: patterns/page-event.php:32 plugin-patterns/page-event.php:32
+msgid "Register for the marathon"
+msgstr "Prijava na maraton"
+
+#: patterns/page-event.php:36 plugin-patterns/page-event.php:36
+msgid "Rules (PDF)"
+msgstr "Propozicije (PDF)"
+
+#: patterns/page-event.php:66 patterns/page-event.php:105
+#: patterns/page-event.php:148 plugin-patterns/page-event.php:66
+#: plugin-patterns/page-event.php:105 plugin-patterns/page-event.php:148
+msgid "Courses"
+msgstr "Staze"
+
+#: patterns/page-event.php:70 plugin-patterns/page-event.php:70
+msgid "400 m · 1.5 · 3 km"
+msgstr "400 m · 1,5 · 3 km"
+
+#: patterns/page-event.php:76 plugin-patterns/page-event.php:76
+msgid "Entry fee"
+msgstr "Kotizacija"
+
+#: patterns/page-event.php:80 plugin-patterns/page-event.php:80
+msgid "€15"
+msgstr "15 €"
+
+#: patterns/page-event.php:86 plugin-patterns/page-event.php:86
+msgid "Entries until"
+msgstr "Prijave do"
+
+#: patterns/page-event.php:90 plugin-patterns/page-event.php:90
+msgid "15 July"
+msgstr "15. srpnja"
+
+#: patterns/page-event.php:109 plugin-patterns/page-event.php:109
+msgid "Rules"
+msgstr "Propozicije"
+
+#: patterns/page-event.php:127 plugin-patterns/page-event.php:127
+msgid "Registration and caps"
+msgstr "Prijave i podjela kapica"
+
+#: patterns/page-event.php:131 plugin-patterns/page-event.php:131
+msgid "Children's race, 400 m"
+msgstr "Utrka djece, 400 m"
+
+#: patterns/page-event.php:131 plugin-patterns/page-event.php:131
+msgid "up to 12 years"
+msgstr "do 12 godina"
+
+#: patterns/page-event.php:135 plugin-patterns/page-event.php:135
+msgid "1.5 km race"
+msgstr "Utrka 1,5 km"
+
+#: patterns/page-event.php:135 plugin-patterns/page-event.php:135
+msgid "recreational swimmers"
+msgstr "rekreativci"
+
+#: patterns/page-event.php:139 plugin-patterns/page-event.php:139
+msgid "3 km race"
+msgstr "Utrka 3 km"
+
+#: patterns/page-event.php:139 plugin-patterns/page-event.php:139
+msgid "all ages from 14"
+msgstr "svi uzrasti od 14 godina"
+
+#: patterns/page-event.php:143 plugin-patterns/page-event.php:143
+msgid "Prizes and lunch"
+msgstr "Proglašenje i ručak"
+
+#: patterns/page-event.php:143 plugin-patterns/page-event.php:143
+msgid "Club terrace"
+msgstr "Klupska terasa"
+
+#: patterns/page-event.php:158 plugin-patterns/page-event.php:158
+msgid "Children's race"
+msgstr "Dječja utrka"
+
+#: patterns/page-event.php:162 plugin-patterns/page-event.php:162
+msgid "along the shore, up to 2 m deep"
+msgstr "uz obalu, dubina do 2 m"
+
+#: patterns/page-event.php:168 plugin-patterns/page-event.php:168
+msgid "1.5 km"
+msgstr "1,5 km"
+
+#: patterns/page-event.php:172 plugin-patterns/page-event.php:172
+msgid "Recreational"
+msgstr "Rekreativna"
+
+#: patterns/page-event.php:176 plugin-patterns/page-event.php:176
+msgid "one lap round the buoys"
+msgstr "jedan krug oko bova"
+
+#: patterns/page-event.php:186 plugin-patterns/page-event.php:186
+msgid "Marathon"
+msgstr "Maraton"
+
+#: patterns/page-event.php:190 plugin-patterns/page-event.php:190
+msgid "two laps, 90 minute time limit"
+msgstr "dva kruga, vremensko ograničenje 90 min"
+
+#: patterns/page-event.php:203 plugin-patterns/page-event.php:203
+msgid "Register online in two minutes. For a participant under 18, a parent sends the registration and accepts the rules."
+msgstr "Prijava traje dvije minute. Za maloljetnog sudionika prijavu šalje roditelj i prihvaća propozicije."
+
+#: patterns/page-event.php:208
+msgid "Register"
+msgstr "Prijavi se"
+
+#: patterns/page-event.php:215 plugin-patterns/page-event.php:213
+msgid "Last year"
+msgstr "Prošle godine"
+
+#: patterns/page-event.php:219 plugin-patterns/page-event.php:217
+msgid "120 swimmers · results and photos"
+msgstr "120 sudionika · rezultati i fotografije"
+
+#: patterns/page-event.php:223 plugin-patterns/page-event.php:221
+msgid "Last year's results"
+msgstr "Prošlogodišnji rezultati"
+
+#: patterns/page-event.php:259 plugin-patterns/page-event.php:257
+msgid "Marathon sponsors"
+msgstr "Pokrovitelji maratona"
+
+#: patterns/page-event.php:290 plugin-patterns/page-event.php:288
+msgid "Other events"
+msgstr "Ostala događanja"
+
+#: patterns/page-event.php:300 patterns/page-events.php:50
+#: patterns/page-gallery.php:86 plugin-patterns/page-event.php:298
+msgid "Club swimming gala"
+msgstr "Miting kluba"
+
+#: patterns/page-event.php:306 patterns/page-events.php:56
+#: plugin-patterns/page-event.php:304
+msgid "July – August"
+msgstr "Srpanj – kolovoz"
+
+#: patterns/page-event.php:320 patterns/page-events.php:70
+#: patterns/page-gallery.php:106 plugin-patterns/page-event.php:318
+msgid "Christmas swim"
+msgstr "Božićno plivanje"
+
+#: patterns/page-events.php
+msgctxt "Pattern title"
+msgid "Events page"
+msgstr "Stranica događanja kluba"
+
+#: patterns/page-events.php
+msgctxt "Pattern description"
+msgid "All club events: photo cards and the list of upcoming events."
+msgstr "Sva događanja kluba: kartice s fotografijama i popis nadolazećih događanja."
+
+#: patterns/page-events.php:27
+msgid "Galas, open water swims, summer school and the Christmas swim. Everyone is welcome."
+msgstr "Mitinzi, plivanje na otvorenom, ljetna škola i božićno plivanje. Svi su dobrodošli."
+
+#: patterns/page-gallery.php
+msgctxt "Pattern title"
+msgid "Gallery page"
+msgstr "Stranica Galerija"
+
+#: patterns/page-gallery.php
+msgctxt "Pattern description"
+msgid "Photo albums from competitions and events, with filters."
+msgstr "Foto albumi s natjecanja i događanja, s filtrima."
+
+#: patterns/page-gallery.php:26
+msgid "Albums from competitions and events. Children are shown only with their family's consent."
+msgstr "Albumi s natjecanja i događanja. Djeca se prikazuju samo uz privolu obitelji."
+
+#: patterns/page-gallery.php:43 patterns/page-programmes.php:55
+msgid "Summer"
+msgstr "Ljeto"
+
+#: patterns/page-gallery.php:52
+msgid "20 July · 48 photos"
+msgstr "20. srpnja · 48 fotografija"
+
+#: patterns/page-gallery.php:62
+msgid "22 March · 36 photos"
+msgstr "22. ožujka · 36 fotografija"
+
+#: patterns/page-gallery.php:66 patterns/page-results.php:67
+#: patterns/page-swimmer.php:110
+msgid "National championships for cadets"
+msgstr "Prvenstvo države za kadete"
+
+#: patterns/page-gallery.php:72
+msgid "August · 60 photos"
+msgstr "Kolovoz · 60 fotografija"
+
+#: patterns/page-gallery.php:82
+msgid "12 April · 52 photos"
+msgstr "12. travnja · 52 fotografije"
+
+#: patterns/page-gallery.php:92
+msgid "July · 40 photos"
+msgstr "Srpanj · 40 fotografija"
+
+#: patterns/page-gallery.php:96
+msgid "Children's summer camp"
+msgstr "Dječji ljetni kamp"
+
+#: patterns/page-gallery.php:102
+msgid "December · 24 photos"
+msgstr "Prosinac · 24 fotografije"
+
+#: patterns/page-header.php
+msgctxt "Pattern title"
+msgid "Page header"
+msgstr "Zaglavlje stranice"
+
+#: patterns/page-header.php
+msgctxt "Pattern description"
+msgid "A photo header with a label, page title and a short introduction."
+msgstr "Zaglavlje s fotografijom, oznakom, naslovom stranice i kratkim uvodom."
+
+#: patterns/page-header.php:22
+msgid "Page title"
+msgstr "Naslov stranice"
+
+#: patterns/page-header.php:26
+msgid "A short introduction to the page, one or two sentences."
+msgstr "Kratak uvod u stranicu, jedna ili dvije rečenice."
+
+#: patterns/page-home.php
+msgctxt "Pattern title"
+msgid "Home page"
+msgstr "Naslovnica"
+
+#: patterns/page-home.php
+msgctxt "Pattern description"
+msgid "Photo slider, quick links, programmes, call to join, news, events and a section for parents."
+msgstr "Slajder s fotografijama, brze poveznice, programi, poziv na upis, novosti, događanja i sekcija za roditelje."
+
+#: patterns/page-join.php
+msgctxt "Pattern title"
+msgid "Join the club page"
+msgstr "Stranica Upis u klub"
+
+#: patterns/page-join.php
+msgctxt "Pattern description"
+msgid "Registration in steps next to what happens next, free places and prices. Add your form in the card; with Swim Club Manager use the page “Join the club (Swim Club Manager)”."
+msgstr "Upis u koracima, uz ono što slijedi, slobodna mjesta i cijene. Obrazac dodajte u karticu; sa Swim Club Managerom koristite stranicu „Stranica za upis (Swim Club Manager)”."
+
+#: patterns/page-join.php:23 plugin-patterns/page-join.php:23
+msgid "Joining the club"
+msgstr "Upis u klub"
+
+#: patterns/page-join.php:27 plugin-patterns/page-join.php:27
+msgid "Registration takes two minutes. The coach calls you within a few days and suggests a group."
+msgstr "Prijava traje dvije minute. Trener vas zove u roku od nekoliko dana i predlaže grupu."
+
+#: patterns/page-join.php:38
+msgid "1. Child"
+msgstr "1. Dijete"
+
+#: patterns/page-join.php:42
+msgid "2. Parent"
+msgstr "2. Roditelj"
+
+#: patterns/page-join.php:46
+msgid "3. Programme"
+msgstr "3. Program"
+
+#: patterns/page-join.php:50
+msgid "4. Consent"
+msgstr "4. Privole"
+
+#: patterns/page-join.php:56 plugin-patterns/registration.php:19
+msgid "Registration form"
+msgstr "Obrazac za upis"
+
+#: patterns/page-join.php:60
+msgid "Add your registration form here, for example with a form plugin."
+msgstr "Ovdje dodajte obrazac za upis, na primjer pomoću dodatka za obrasce."
+
+#: patterns/page-join.php:69 plugin-patterns/page-join.php:47
+msgid "What happens next"
+msgstr "Što slijedi"
+
+#: patterns/page-join.php:74 patterns/page-programme.php:353
+#: plugin-patterns/page-join.php:52
+msgid "The coach calls you and suggests a group."
+msgstr "Trener vas zove i predlaže grupu."
+
+#: patterns/page-join.php:78 plugin-patterns/page-join.php:56
+msgid "You get access to the parent account."
+msgstr "Dobivate pristup roditeljskom računu."
+
+#: patterns/page-join.php:82 plugin-patterns/page-join.php:60
+msgid "The first payment slip arrives by email."
+msgstr "Prva uplatnica stiže e-poštom."
+
+#: patterns/page-join.php:89 plugin-patterns/page-join.php:67
+msgid "Registration is open"
+msgstr "Upisi su otvoreni"
+
+#: patterns/page-join.php:93 plugin-patterns/page-join.php:71
+msgid "Free places: SS 1, SS 3 and Advanced A. Beginners: the next course starts on 1 October."
+msgstr "Slobodna mjesta: ŠP 1, ŠP 3 i Usavršavanje A. Obuka neplivača: sljedeći tečaj počinje 1. listopada."
+
+#: patterns/page-join.php:99 plugin-patterns/page-join.php:77
+msgid "Prices"
+msgstr "Cijene"
+
+#: patterns/page-join.php:103 plugin-patterns/page-join.php:81
+msgid "Registration fee €30, membership from €35 a month."
+msgstr "Upisnina 30 €, članarina od 35 € mjesečno."
+
+#: patterns/page-join.php:107 plugin-patterns/page-join.php:85
+msgid "All programmes and prices"
+msgstr "Svi programi i cijene"
+
+#: patterns/page-links.php
+msgctxt "Pattern title"
+msgid "Useful links page"
+msgstr "Stranica Korisne poveznice"
+
+#: patterns/page-links.php
+msgctxt "Pattern description"
+msgid "Links to federations, the town and pools, and resources for parents."
+msgstr "Poveznice na saveze, grad i bazene te korisne stranice za roditelje."
+
+#: patterns/page-links.php:27
+msgid "Federations, pools and the pages parents and swimmers need most often."
+msgstr "Savezi, bazeni i stranice koje roditelji i plivači najčešće trebaju."
+
+#: patterns/page-links.php:36 patterns/useful-links.php:31
+msgid "Federations"
+msgstr "Savezi"
+
+#: patterns/page-links.php:41 patterns/useful-links.php:36
+msgid "National swimming federation"
+msgstr "Nacionalni plivački savez"
+
+#: patterns/page-links.php:41
+msgid "your federation"
+msgstr "vaš savez"
+
+#: patterns/page-links.php:56 patterns/useful-links.php:51
+msgid "Town and pools"
+msgstr "Grad i bazeni"
+
+#: patterns/page-links.php:61 patterns/useful-links.php:56
+msgid "City pool"
+msgstr "Gradski bazen"
+
+#: patterns/page-links.php:65 patterns/useful-links.php:60
+msgid "Town sports association"
+msgstr "Gradska zajednica sportova"
+
+#: patterns/page-links.php:69
+msgid "Public swimming times"
+msgstr "Raspored javnog kupanja"
+
+#: patterns/page-links.php:81
+msgid "Medical check-ups for athletes"
+msgstr "Liječnički pregled sportaša"
+
+#: patterns/page-links.php:85
+msgid "Children's safety in water"
+msgstr "Sigurnost djece u vodi"
+
+#: patterns/page-links.php:89 patterns/useful-links.php:84
+msgid "Nutrition for young athletes"
+msgstr "Prehrana mladih sportaša"
+
+#: patterns/page-login.php
+msgctxt "Pattern title"
+msgid "Sign in page"
+msgstr "Stranica za prijavu"
+
+#: patterns/page-login.php
+msgctxt "Pattern description"
+msgid "Sign in to the parent account, with a note for parents who have no access yet."
+msgstr "Prijava u roditeljski račun, s napomenom za roditelje koji još nemaju pristup."
+
+#: patterns/page-login.php:25
+msgid "Fees, attendance, competitions and equipment for your child."
+msgstr "Članarine, dolasci, natjecanja i oprema vašeg djeteta."
+
+#: patterns/page-login.php:32
+msgid "Forgotten password?"
+msgstr "Zaboravljena lozinka?"
+
+#: patterns/page-login.php:36 patterns/page-parents.php:173
+msgid "No access yet"
+msgstr "Nemam pristup"
+
+#: patterns/page-login.php:45
+msgid "No access yet?"
+msgstr "Nemate pristup?"
+
+#: patterns/page-login.php:49
+msgid "You get access by email when the coach confirms the registration. If the message has not arrived, write to club@example.com with your child's name."
+msgstr "Pristup dobivate e-poštom kad trener potvrdi upis. Ako poruka nije stigla, pišite na club@example.com s imenom djeteta."
+
+#: patterns/page-parents.php
+msgctxt "Pattern title"
+msgid "For parents page"
+msgstr "Stranica Za roditelje"
+
+#: patterns/page-parents.php
+msgctxt "Pattern description"
+msgid "Quick links for parents, the first day at the pool, the parent account and frequently asked questions."
+msgstr "Brze poveznice za roditelje, prvi dan na bazenu, roditeljski račun i česta pitanja."
+
+#: patterns/page-parents.php:27
+msgid "Everything in one place: when training is, how to pay the fee, what to bring and how to enter your child for a competition."
+msgstr "Sve na jednom mjestu: kada je trening, kako platiti članarinu, što ponijeti i kako prijaviti dijete na natjecanje."
+
+#: patterns/page-parents.php:40
+msgid "When is training?"
+msgstr "Kada je trening?"
+
+#: patterns/page-parents.php:44
+msgid "The schedule of all groups"
+msgstr "Raspored svih grupa"
+
+#: patterns/page-parents.php:54
+msgid "Registering your child"
+msgstr "Upis djeteta"
+
+#: patterns/page-parents.php:58
+msgid "Programmes by age"
+msgstr "Programi po uzrastu"
+
+#: patterns/page-parents.php:68
+msgid "Fees and payment slip"
+msgstr "Članarina i uplatnica"
+
+#: patterns/page-parents.php:72
+msgid "Pay with a barcode"
+msgstr "Plaćanje barkodom"
+
+#: patterns/page-parents.php:86
+msgid "Calendar and entries"
+msgstr "Kalendar i prijave"
+
+#: patterns/page-parents.php:94
+msgid "The first day at the pool"
+msgstr "Prvi dan na bazenu"
+
+#: patterns/page-parents.php:104
+msgid "Come 15 minutes early"
+msgstr "Dođite 15 minuta ranije"
+
+#: patterns/page-parents.php:108
+msgid "The club entrance is on the south side, changing rooms on the left."
+msgstr "Ulaz za klub je s južne strane, svlačionice lijevo."
+
+#: patterns/page-parents.php:118
+msgid "The coach meets your child"
+msgstr "Trener preuzima dijete"
+
+#: patterns/page-parents.php:122
+msgid "At the pool side, with the group list on a tablet."
+msgstr "Na rubu bazena, uz popis grupe na tabletu."
+
+#: patterns/page-parents.php:132
+msgid "Parents on the stand"
+msgstr "Roditelji na tribini"
+
+#: patterns/page-parents.php:136
+msgid "The session lasts 45 minutes; the stand is open."
+msgstr "Trening traje 45 minuta, tribina je otvorena."
+
+#: patterns/page-parents.php:146
+msgid "After the session"
+msgstr "Nakon treninga"
+
+#: patterns/page-parents.php:150
+msgid "A shower and dry hair before going out, especially in winter."
+msgstr "Tuširanje i sušenje kose prije izlaska, osobito zimi."
+
+#: patterns/page-parents.php:164
+msgid "Fees and payment slips, attendance, competition entries, equipment orders and consent. You get access by email after registration."
+msgstr "Članarine i uplatnice, dolasci, prijave na natjecanja, narudžba opreme i privole. Pristup dobivate e-poštom nakon upisa."
+
+#: patterns/page-parents.php:169 plugin-patterns/page-equipment.php:45
+msgid "Sign in to the account"
+msgstr "Prijava u račun"
+
+#: patterns/page-parents.php:192
+msgid "Can't find the answer? Write to club@example.com."
+msgstr "Ne nalazite odgovor? Pišite na club@example.com."
+
+#: patterns/page-parents.php:196
+msgid "What does my child need to bring?"
+msgstr "Što dijete treba ponijeti?"
+
+#: patterns/page-parents.php:197
+msgid "Swimsuit, cap, goggles, towel, flip-flops and a bottle of water."
+msgstr "Kupaći kostim, kapicu, naočale, ručnik, papuče i bočicu vode."
+
+#: patterns/page-parents.php:202
+msgid "How do I get the payment slip?"
+msgstr "Kako dobivam uplatnicu?"
+
+#: patterns/page-parents.php:203
+msgid "At the start of each month by email and in the parent account, with a barcode for mobile banking."
+msgstr "Početkom mjeseca e-poštom i u roditeljskom računu, s barkodom za plaćanje mobilnim bankarstvom."
+
+#: patterns/page-parents.php:208
+msgid "Is there a discount for a second child?"
+msgstr "Ima li popusta za drugo dijete?"
+
+#: patterns/page-parents.php:209
+msgid "Yes, as set in the membership fee decision for the season."
+msgstr "Da, prema odluci o članarini za tekuću sezonu."
+
+#: patterns/page-parents.php:214
+msgid "What if my child misses a session?"
+msgstr "Što ako dijete propusti trening?"
+
+#: patterns/page-parents.php:215
+msgid "Tell the coach; the session can be made up in another group of the same programme if there is room."
+msgstr "Javite treneru; trening se može nadoknaditi u drugoj grupi istog programa ako ima mjesta."
+
+#: patterns/page-parents.php:220
+msgid "Is a medical certificate needed?"
+msgstr "Treba li liječnička potvrda?"
+
+#: patterns/page-parents.php:221
+msgid "For competitors yes, once a year. For the swimming school a statement from the parent at registration is enough."
+msgstr "Za natjecatelje da, jednom godišnje. Za školu plivanja dovoljna je izjava roditelja pri upisu."
+
+#: patterns/page-parents.php:226
+msgid "Can I watch the session?"
+msgstr "Mogu li gledati trening?"
+
+#: patterns/page-parents.php:227
+msgid "From the stand, yes; only children and coaches go into the changing rooms and to the pool side."
+msgstr "S tribine da; u svlačionicu i uz bazen ulaze samo djeca i treneri."
+
+#: patterns/page-programme.php
+msgctxt "Pattern title"
+msgid "Programme page"
+msgstr "Stranica programa"
+
+#: patterns/page-programme.php
+msgctxt "Pattern description"
+msgid "One programme: key facts, what children learn, groups, price, how to join and photos."
+msgstr "Jedan program: osnovni podaci, što djeca nauče, grupe, cijena, upis i fotografije."
+
+#: patterns/page-programme.php:27
+msgid "For children aged 6 to 10 who have finished the beginners' course or can already stay afloat. Over the season they learn front crawl, backstroke, breaststroke and the basics of butterfly."
+msgstr "Za djecu od 6 do 10 godina koja su prošla obuku neplivača ili se već drže na vodi. Kroz sezonu uče kraul, leđno, prsno i osnove leptira."
+
+#: patterns/page-programme.php:33
+msgid "Age"
+msgstr "Uzrast"
+
+#: patterns/page-programme.php:37 patterns/page-programmes.php:97
+msgid "6–10 years"
+msgstr "6–10 god."
+
+#: patterns/page-programme.php:43
+msgid "Sessions a week"
+msgstr "Treninga tjedno"
+
+#: patterns/page-programme.php:53
+msgid "Membership fee"
+msgstr "Članarina"
+
+#: patterns/page-programme.php:57
+msgid "€40 a month"
+msgstr "40 € mjesečno"
+
+#: patterns/page-programme.php:63
+msgid "Season"
+msgstr "Sezona"
+
+#: patterns/page-programme.php:67
+msgid "Sep – Jun"
+msgstr "ruj – lip"
+
+#: patterns/page-programme.php:77
+msgid "About the programme"
+msgstr "O programu"
+
+#: patterns/page-programme.php:81 patterns/page-programme.php:208
+msgid "Groups and schedule"
+msgstr "Grupe i raspored"
+
+#: patterns/page-programme.php:85 patterns/page-programme.php:329
+msgid "Price"
+msgstr "Cijena"
+
+#: patterns/page-programme.php:89 patterns/page-programme.php:344
+msgid "How to join"
+msgstr "Upis"
+
+#: patterns/page-programme.php:102
+msgid "What your child learns"
+msgstr "Što dijete nauči"
+
+#: patterns/page-programme.php:113
+msgid "Autumn"
+msgstr "Jesen"
+
+#: patterns/page-programme.php:117
+msgid "Front crawl and breathing to the side, jumping in feet first."
+msgstr "Kraul i disanje u stranu, skok na noge."
+
+#: patterns/page-programme.php:129
+msgid "Winter"
+msgstr "Zima"
+
+#: patterns/page-programme.php:133
+msgid "Backstroke, turns, diving for objects."
+msgstr "Leđno, okret, ronjenje po predmete."
+
+#: patterns/page-programme.php:145
+msgid "Spring"
+msgstr "Proljeće"
+
+#: patterns/page-programme.php:149
+msgid "Breaststroke and the start from the block."
+msgstr "Prsno, start sa bloka."
+
+#: patterns/page-programme.php:161
+msgid "June"
+msgstr "Lipanj"
+
+#: patterns/page-programme.php:165
+msgid "Butterfly basics and a club gala for parents."
+msgstr "Osnove leptira, klupsko natjecanje za roditelje."
+
+#: patterns/page-programme.php:175
+msgid "What to bring"
+msgstr "Što ponijeti"
+
+#: patterns/page-programme.php:180
+msgid "Swimsuit and cap"
+msgstr "Kupaći kostim i kapicu"
+
+#: patterns/page-programme.php:184
+msgid "Swimming goggles"
+msgstr "Naočale za plivanje"
+
+#: patterns/page-programme.php:188
+msgid "Towel and flip-flops"
+msgstr "Ručnik i papuče"
+
+#: patterns/page-programme.php:192
+msgid "A bottle of water"
+msgstr "Bočicu vode"
+
+#: patterns/page-programme.php:197
+msgid "The club cap and T-shirt are in the"
+msgstr "Klupska kapica i majica u"
+
+#: patterns/page-programme.php:197
+msgid "equipment catalogue"
+msgstr "katalogu opreme"
+
+#: patterns/page-programme.php:213
+msgid "Full training schedule"
+msgstr "Cijeli raspored treninga"
+
+#: patterns/page-programme.php:221 patterns/page-schedule.php:78
+#: patterns/page-schedule.php:130 patterns/page-schedule.php:182
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "SS 1"
+msgstr "ŠP 1"
+
+#: patterns/page-programme.php:225 patterns/page-programme.php:277
+#: patterns/page-programme.php:303
+msgid "Places free"
+msgstr "Ima mjesta"
+
+#: patterns/page-programme.php:230
+msgid "Mon, Wed, Fri · 17:00–17:45"
+msgstr "pon, sri, pet · 17:00–17:45"
+
+#: patterns/page-programme.php:234 patterns/page-programme.php:260
+#: patterns/page-programme.php:286 patterns/page-programme.php:312
+msgid "Small pool · coach Name Surname"
+msgstr "Mali bazen · trener Ime Prezime"
+
+#: patterns/page-programme.php:238 patterns/page-programme.php:264
+#: patterns/page-programme.php:290 patterns/page-programme.php:316
+msgid "Swimmer list"
+msgstr "Popis plivača"
+
+#: patterns/page-programme.php:239 patterns/page-programme.php:265
+#: patterns/page-programme.php:291 patterns/page-programme.php:317
+msgid "Name, surname and year of birth. A family can keep the child off the public list."
+msgstr "Ime, prezime i godište. Obitelj može isključiti dijete iz javnog popisa."
+
+#: patterns/page-programme.php:247 patterns/page-schedule.php:106
+#: patterns/page-schedule.php:158 patterns/page-schedule.php:224
+#: plugin-patterns/page-schedule.php:82
+msgid "SS 2"
+msgstr "ŠP 2"
+
+#: patterns/page-programme.php:251
+msgid "Full"
+msgstr "Popunjeno"
+
+#: patterns/page-programme.php:256
+msgid "Tue, Thu · 17:45–18:30"
+msgstr "uto, čet · 17:45–18:30"
+
+#: patterns/page-programme.php:273 patterns/page-schedule.php:82
+#: patterns/page-schedule.php:134 patterns/page-schedule.php:224
+#: plugin-patterns/page-schedule.php:82
+msgid "SS 3"
+msgstr "ŠP 3"
+
+#: patterns/page-programme.php:282
+msgid "Mon, Wed · 18:00–18:45"
+msgstr "pon, sri · 18:00–18:45"
+
+#: patterns/page-programme.php:299 patterns/page-schedule.php:202
+msgid "SS weekend"
+msgstr "ŠP vikend"
+
+#: patterns/page-programme.php:308
+msgid "Sat · 09:00–10:00"
+msgstr "sub · 09:00–10:00"
+
+#: patterns/page-programme.php:333
+msgid "Registration fee"
+msgstr "Upisnina"
+
+#: patterns/page-programme.php:333
+msgid "€30"
+msgstr "30 €"
+
+#: patterns/page-programme.php:333
+msgid "Monthly membership"
+msgstr "Mjesečna članarina"
+
+#: patterns/page-programme.php:333
+msgid "Second child"
+msgstr "Drugo dijete"
+
+#: patterns/page-programme.php:333
+msgid "€32"
+msgstr "32 €"
+
+#: patterns/page-programme.php:333
+msgid "Third child"
+msgstr "Treće dijete"
+
+#: patterns/page-programme.php:333
+msgid "€25"
+msgstr "25 €"
+
+#: patterns/page-programme.php:337
+msgid "The payment slip arrives by email at the start of each month."
+msgstr "Uplatnica stiže e-poštom početkom mjeseca."
+
+#: patterns/page-programme.php:349
+msgid "Fill in the form on the website (2 minutes)."
+msgstr "Ispunite prijavu na stranici (2 minute)."
+
+#: patterns/page-programme.php:357
+msgid "You get access to the parent account and the first payment slip."
+msgstr "Dobivate pristup roditeljskom računu i prvu uplatnicu."
+
+#: patterns/page-programme.php:363
+msgid "Apply for the swimming school"
+msgstr "Prijava za školu plivanja"
+
+#: patterns/page-programme.php:385
+msgid "Open water"
+msgstr "Otvoreno more"
+
+#: patterns/page-programmes.php
+msgctxt "Pattern title"
+msgid "Programmes page"
+msgstr "Stranica Programi"
+
+#: patterns/page-programmes.php
+msgctxt "Pattern description"
+msgid "All programmes as photo cards with age, price and free places, the swimmer's path and a free assessment."
+msgstr "Svi programi kao kartice s fotografijom, uzrastom, cijenom i slobodnim mjestima, put plivača i besplatna procjena."
+
+#: patterns/page-programmes.php:27
+msgid "From the first meeting with the water to competitions, and evening sessions for adults. Every programme has its own page with groups, schedule, price and registration."
+msgstr "Od prvog susreta s vodom do natjecanja, i večernji termini za odrasle. Svaki program ima svoju stranicu s grupama, rasporedom, cijenom i upisom."
+
+#: patterns/page-programmes.php:39
+msgid "Children 4–6"
+msgstr "Djeca 4–6"
+
+#: patterns/page-programmes.php:43
+msgid "Children 6–14"
+msgstr "Djeca 6–14"
+
+#: patterns/page-programmes.php:47 patterns/page-programmes.php:161
+#: patterns/page-schedule.php:47 patterns/page-schedule.php:224
+#: plugin-patterns/page-schedule.php:47 plugin-patterns/page-schedule.php:82
+msgid "Competitors"
+msgstr "Natjecatelji"
+
+#: patterns/page-programmes.php:51 patterns/page-schedule.php:51
+#: patterns/page-schedule.php:114 patterns/page-schedule.php:166
+#: patterns/page-schedule.php:224 patterns/programmes.php:116
+#: plugin-patterns/page-schedule.php:51 plugin-patterns/page-schedule.php:82
+msgid "Adults"
+msgstr "Odrasli"
+
+#: patterns/page-programmes.php:67
+msgid "4–6 years"
+msgstr "4–6 godina"
+
+#: patterns/page-programmes.php:71
+msgid "Beginners"
+msgstr "Obuka neplivača"
+
+#: patterns/page-programmes.php:75
+msgid "A two-week course in the shallow pool: getting used to water, floating, the first strokes."
+msgstr "Dvotjedni tečaj u plitkom bazenu: prilagodba na vodu, plutanje, prvi zaveslaji."
+
+#: patterns/page-programmes.php:80
+msgid "€60 / course"
+msgstr "60 € / tečaj"
+
+#: patterns/page-programmes.php:84
+msgid "Next course 1 October"
+msgstr "Sljedeći tečaj 1. listopada"
+
+#: patterns/page-programmes.php:105
+msgid "Four strokes over the season in small groups, two to three sessions a week."
+msgstr "Četiri tehnike kroz sezonu u malim grupama, dva do tri treninga tjedno."
+
+#: patterns/page-programmes.php:110
+msgid "€40 / month"
+msgstr "40 € / mj."
+
+#: patterns/page-programmes.php:114
+msgid "4 places free"
+msgstr "4 slobodna mjesta"
+
+#: patterns/page-programmes.php:127
+msgid "8–14 years"
+msgstr "8–14 godina"
+
+#: patterns/page-programmes.php:135
+msgid "For children who can swim and want more, with no need to compete."
+msgstr "Za djecu koja plivaju i žele više, bez obveze natjecanja."
+
+#: patterns/page-programmes.php:140
+msgid "€45 / month"
+msgstr "45 € / mj."
+
+#: patterns/page-programmes.php:144
+msgid "2 places free"
+msgstr "2 slobodna mjesta"
+
+#: patterns/page-programmes.php:157
+msgid "by the coach's invitation"
+msgstr "po pozivu trenera"
+
+#: patterns/page-programmes.php:165
+msgid "Training towards national qualifying times, competitions and training camps."
+msgstr "Treninzi prema normama saveza, natjecanja i pripreme."
+
+#: patterns/page-programmes.php:170
+msgid "€55 / month"
+msgstr "55 € / mj."
+
+#: patterns/page-programmes.php:174
+msgid "Trial session by arrangement"
+msgstr "Probni trening uz dogovor"
+
+#: patterns/page-programmes.php:182
+msgid "Lanes of the indoor pool"
+msgstr "Staze zatvorenog bazena"
+
+#: patterns/page-programmes.php:187
+msgid "adults"
+msgstr "odrasli"
+
+#: patterns/page-programmes.php:191
+msgid "Swimming for adults"
+msgstr "Plivanje za odrasle"
+
+#: patterns/page-programmes.php:195
+msgid "Evening sessions for beginners and recreational swimmers, technique coaching."
+msgstr "Večernji termini za početnike i rekreativce, korekcija tehnike."
+
+#: patterns/page-programmes.php:200
+msgid "€35 / month"
+msgstr "35 € / mj."
+
+#: patterns/page-programmes.php:204
+msgid "Join any time of the year"
+msgstr "Upis cijele godine"
+
+#: patterns/page-programmes.php:217
+msgid "5–12 years"
+msgstr "5–12 godina"
+
+#: patterns/page-programmes.php:221
+msgid "Summer school"
+msgstr "Ljetna škola"
+
+#: patterns/page-programmes.php:225
+msgid "Courses in shifts in July and August, in the sea and in the pool."
+msgstr "Tečajevi po smjenama u srpnju i kolovozu, na moru i u bazenu."
+
+#: patterns/page-programmes.php:230
+msgid "€80 / shift"
+msgstr "80 € / smjena"
+
+#: patterns/page-programmes.php:234
+msgid "Entries from 1 June"
+msgstr "Prijave od 1. lipnja"
+
+#: patterns/page-programmes.php:248
+msgid "Not sure which programme?"
+msgstr "Niste sigurni koji program?"
+
+#: patterns/page-programmes.php:252
+msgid "Come to a free assessment: the coach watches your child in the water and suggests a group. Every Saturday at 9:00."
+msgstr "Dođite na besplatnu procjenu: trener pogleda dijete u vodi i predloži grupu. Termini su svake subote u 9:00."
+
+#: patterns/page-programmes.php:257
+msgid "Book an assessment"
+msgstr "Prijava za procjenu"
+
+#: patterns/page-programmes.php:261
+msgid "Ask us"
+msgstr "Pitajte nas"
+
+#: patterns/page-results.php
+msgctxt "Pattern title"
+msgid "Results page"
+msgstr "Stranica rezultata"
+
+#: patterns/page-results.php
+msgctxt "Pattern description"
+msgid "Competitions of the season with medals, season figures, a swimmer search and club records."
+msgstr "Natjecanja sezone s medaljama, brojke sezone, pretraga plivača i klupski rekordi."
+
+#: patterns/page-results.php:27
+msgid "All club results by season and competition, and the club records. They come from the national federation's database, so nobody types them in twice."
+msgstr "Svi rezultati kluba po sezonama i natjecanjima, i klupski rekordi. Uvoze se iz baze saveza, pa ih nitko ne upisuje dvaput."
+
+#: patterns/page-results.php:56
+msgid "14 swimmers · 9 medals"
+msgstr "14 plivača · 9 medalja"
+
+#: patterns/page-results.php:62
+msgid "21–23 March"
+msgstr "21.–23. ožujka"
+
+#: patterns/page-results.php:71
+msgid "National pool · 50 m"
+msgstr "Državni bazen · 50 m"
+
+#: patterns/page-results.php:76
+msgid "8 swimmers · 3 medals"
+msgstr "8 plivača · 3 medalje"
+
+#: patterns/page-results.php:82
+msgid "15 February"
+msgstr "15. veljače"
+
+#: patterns/page-results.php:91
+msgid "City pool · 25 m"
+msgstr "Gradski bazen · 25 m"
+
+#: patterns/page-results.php:96
+msgid "22 swimmers · 12 medals"
+msgstr "22 plivača · 12 medalja"
+
+#: patterns/page-results.php:102
+msgid "25 January"
+msgstr "25. siječnja"
+
+#: patterns/page-results.php:111
+msgid "Town pool · 25 m"
+msgstr "Gradski bazen · 25 m"
+
+#: patterns/page-results.php:116
+msgid "18 swimmers · 7 medals"
+msgstr "18 plivača · 7 medalja"
+
+#: patterns/page-results.php:122
+msgid "14 December"
+msgstr "14. prosinca"
+
+#: patterns/page-results.php:131
+msgid "Home pool · 25 m"
+msgstr "Domaći bazen · 25 m"
+
+#: patterns/page-results.php:136
+msgid "40 swimmers · 26 medals"
+msgstr "40 plivača · 26 medalja"
+
+#: patterns/page-results.php:145
+msgid "This season"
+msgstr "Ova sezona"
+
+#: patterns/page-results.php:196
+msgid "Name or surname"
+msgstr "Ime ili prezime"
+
+#: patterns/page-results.php:217
+msgid "25 m pool"
+msgstr "Bazen 25 m"
+
+#: patterns/page-results.php:221
+msgid "Open"
+msgstr "Apsolutni"
+
+#: patterns/page-results.php:230
+msgid "M"
+msgstr "M"
+
+#: patterns/page-results.php:230
+msgid "W"
+msgstr "Ž"
+
+#: patterns/page-results.php:230
+msgid "200 m breaststroke"
+msgstr "200 m prsno"
+
+#: patterns/page-results.php:230
+msgid "400 m individual medley"
+msgstr "400 m mješovito"
+
+#: patterns/page-schedule.php
+msgctxt "Pattern title"
+msgid "Training schedule page"
+msgstr "Stranica Raspored treninga"
+
+#: patterns/page-schedule.php
+msgctxt "Pattern description"
+msgid "The weekly schedule by day, the list of groups with free places, and the pools."
+msgstr "Tjedni raspored po danima, popis grupa sa slobodnim mjestima i bazeni."
+
+#: patterns/page-schedule.php:27 plugin-patterns/page-schedule.php:27
+msgid "All training sessions this season. When a coach changes a time in Swim Club Manager, the change shows here at once, with no new PDF."
+msgstr "Svi treninzi ove sezone. Kad trener promijeni termin u Swim Club Manageru, promjena je odmah ovdje, bez novog PDF-a."
+
+#: patterns/page-schedule.php:35 patterns/programmes.php:32
+#: plugin-patterns/page-schedule.php:35
+msgid "All programmes"
+msgstr "Svi programi"
+
+#: patterns/page-schedule.php:58 plugin-patterns/page-schedule.php:58
+msgid "Weekly schedule"
+msgstr "Tjedni raspored"
+
+#: patterns/page-schedule.php:62 plugin-patterns/page-schedule.php:62
+msgid "Updated from Swim Club Manager"
+msgstr "Ažurirano iz Swim Club Managera"
+
+#: patterns/page-schedule.php:69
+msgid "Monday"
+msgstr "Ponedjeljak"
+
+#: patterns/page-schedule.php:86 patterns/page-schedule.php:138
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "Advanced A"
+msgstr "Usavršavanje A"
+
+#: patterns/page-schedule.php:90 patterns/page-schedule.php:142
+#: patterns/page-schedule.php:186
+msgid "Juniors"
+msgstr "Juniori"
+
+#: patterns/page-schedule.php:97
+msgid "Tuesday"
+msgstr "Utorak"
+
+#: patterns/page-schedule.php:110 patterns/page-schedule.php:162
+msgid "Advanced B"
+msgstr "Usavršavanje B"
+
+#: patterns/page-schedule.php:121
+msgid "Wednesday"
+msgstr "Srijeda"
+
+#: patterns/page-schedule.php:149
+msgid "Thursday"
+msgstr "Četvrtak"
+
+#: patterns/page-schedule.php:173
+msgid "Friday"
+msgstr "Petak"
+
+#: patterns/page-schedule.php:193
+msgid "Saturday"
+msgstr "Subota"
+
+#: patterns/page-schedule.php:206
+msgid "Assessment (free)"
+msgstr "Procjena (besplatno)"
+
+#: patterns/page-schedule.php:220 plugin-patterns/page-schedule.php:78
+msgid "The swimmer list opens next to each group. A family can keep the child off the public list in the parent account."
+msgstr "Popis plivača otvara se uz grupu. Obitelj može u roditeljskom računu isključiti dijete iz javnog popisa."
+
+#: patterns/page-schedule.php:224 patterns/schedule.php:33
+#: plugin-patterns/page-schedule.php:82
+msgid "Group"
+msgstr "Grupa"
+
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "Programme"
+msgstr "Program"
+
+#: patterns/page-schedule.php:224 patterns/schedule.php:33
+#: plugin-patterns/page-schedule.php:82
+msgid "Days"
+msgstr "Dani"
+
+#: patterns/page-schedule.php:224 patterns/page-swimmer.php:86
+#: patterns/schedule.php:33 plugin-patterns/page-schedule.php:82
+msgid "Pool"
+msgstr "Bazen"
+
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "Places"
+msgstr "Mjesta"
+
+#: patterns/page-schedule.php:224 patterns/schedule.php:33
+#: plugin-patterns/page-schedule.php:82
+msgid "Mon, Wed, Fri"
+msgstr "pon, sri, pet"
+
+#: patterns/page-schedule.php:224 patterns/schedule.php:33
+#: plugin-patterns/page-schedule.php:82
+msgid "Tue, Thu"
+msgstr "uto, čet"
+
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "full"
+msgstr "popunjeno"
+
+#: patterns/page-schedule.php:224 patterns/schedule.php:33
+#: plugin-patterns/page-schedule.php:82
+msgid "Mon, Wed"
+msgstr "pon, sri"
+
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "Mon–Fri"
+msgstr "pon–pet"
+
+#: patterns/page-schedule.php:224 plugin-patterns/page-schedule.php:82
+msgid "by invitation"
+msgstr "po pozivu"
+
+#: patterns/page-schedule.php:234 plugin-patterns/page-schedule.php:92
+msgid "Pool address · 25 m, 0.9–1.2 m deep"
+msgstr "Adresa bazena · 25 m, dubina 0,9–1,2 m"
+
+#: patterns/page-schedule.php:244 plugin-patterns/page-schedule.php:102
+msgid "Pool address · 8 lanes, entrance on the south side"
+msgstr "Adresa bazena · 8 staza, ulaz s južne strane"
+
+#: patterns/page-schedule.php:250 plugin-patterns/page-schedule.php:108
+msgid "A change of time?"
+msgstr "Promjena termina?"
+
+#: patterns/page-schedule.php:254 plugin-patterns/page-schedule.php:112
+msgid "Everyone in the group gets an email, and the change shows here too."
+msgstr "Obavijest stiže e-poštom svima u grupi, a promjena je i ovdje."
+
+#: patterns/page-sponsors.php
+msgctxt "Pattern title"
+msgid "Sponsors and donations page"
+msgstr "Stranica Pokrovitelji i donacije"
+
+#: patterns/page-sponsors.php
+msgctxt "Pattern description"
+msgid "Main sponsors, partners, sponsorship packages and donations."
+msgstr "Glavni pokrovitelji, partneri, paketi pokroviteljstva i donacije."
+
+#: patterns/page-sponsors.php:27
+msgid "The club lives on membership fees, the town and the people who support it. Thank you to everyone who helps children swim."
+msgstr "Klub živi od članarina, grada i ljudi koji ga podržavaju. Hvala svima koji pomažu da djeca plivaju."
+
+#: patterns/page-sponsors.php:34
+msgid "Main sponsors"
+msgstr "Glavni pokrovitelji"
+
+#: patterns/page-sponsors.php:58
+msgid "Partners and friends of the club"
+msgstr "Partneri i prijatelji kluba"
+
+#: patterns/page-sponsors.php:64 patterns/page-sponsors.php:70
+#: patterns/page-sponsors.php:76 patterns/page-sponsors.php:82
+#: patterns/page-sponsors.php:88 patterns/page-sponsors.php:94
+#: patterns/page-sponsors.php:100 patterns/page-sponsors.php:106
+msgid "Partner logo"
+msgstr "Logo partnera"
+
+#: patterns/page-sponsors.php:116 patterns/sponsors.php:68
+msgid "Become a sponsor"
+msgstr "Postanite pokrovitelj"
+
+#: patterns/page-sponsors.php:120
+msgid "Your logo on T-shirts and caps, on the website and at the club gala. Packages are agreed each season."
+msgstr "Logo na majicama i kapama, na stranici i na mitingu kluba. Paketi se dogovaraju po sezoni."
+
+#: patterns/page-sponsors.php:126
+msgid "Friend of the club"
+msgstr "Prijatelj kluba"
+
+#: patterns/page-sponsors.php:130
+msgid "logo on the website and in the gala programme"
+msgstr "logo na stranici i u biltenu mitinga"
+
+#: patterns/page-sponsors.php:136
+msgid "Event sponsor"
+msgstr "Pokrovitelj događanja"
+
+#: patterns/page-sponsors.php:140
+msgid "name and logo at a gala or the marathon"
+msgstr "naziv i logo na mitingu ili maratonu"
+
+#: patterns/page-sponsors.php:146
+msgid "Main sponsor"
+msgstr "Glavni pokrovitelj"
+
+#: patterns/page-sponsors.php:150
+msgid "logo on the kit and all materials"
+msgstr "logo na opremi i svim materijalima"
+
+#: patterns/page-sponsors.php:157
+msgid "Get in touch"
+msgstr "Javite nam se"
+
+#: patterns/page-sponsors.php:165
+msgid "Donations"
+msgstr "Donacije"
+
+#: patterns/page-sponsors.php:169
+msgid "Pay into the club account, marked “Donation”."
+msgstr "Uplata na račun kluba, s naznakom „Donacija“."
+
+#: patterns/page-sponsors.php:173
+msgid "Reference: donation"
+msgstr "Opis plaćanja: donacija"
+
+#: patterns/page-sponsors.php:177
+msgid "We send a donation receipt on request."
+msgstr "Na zahtjev šaljemo potvrdu o donaciji."
+
+#: patterns/page-swimmer.php
+msgctxt "Pattern title"
+msgid "Swimmer profile page"
+msgstr "Stranica profila plivača"
+
+#: patterns/page-swimmer.php
+msgctxt "Pattern description"
+msgid "One competitor: key figures, personal bests, progress over the seasons and recent competitions."
+msgstr "Jedan natjecatelj: osnovni podaci, osobni rekordi, napredak kroz sezone i zadnja natjecanja."
+
+#: patterns/page-swimmer.php:31
+msgid "Cadet · born 2010 · in the club since 2018 · coach Name Surname"
+msgstr "Kadet · godište 2010. · u klubu od 2018. · trener Ime Prezime"
+
+#: patterns/page-swimmer.php:58
+msgid "Best event"
+msgstr "Najbolja disciplina"
+
+#: patterns/page-swimmer.php:86
+msgid "50 m backstroke"
+msgstr "50 m leđno"
+
+#: patterns/page-swimmer.php:86
+msgid "15 Feb"
+msgstr "15. 2."
+
+#: patterns/page-swimmer.php:86
+msgid "22 Mar"
+msgstr "22. 3."
+
+#: patterns/page-swimmer.php:86
+msgid "200 m backstroke"
+msgstr "200 m leđno"
+
+#: patterns/page-swimmer.php:86
+msgid "4 May"
+msgstr "4. 5."
+
+#: patterns/page-swimmer.php:86
+msgid "25 Jan"
+msgstr "25. 1."
+
+#: patterns/page-swimmer.php:86
+msgid "3 May"
+msgstr "3. 5."
+
+#: patterns/page-swimmer.php:86
+msgid "14 Dec"
+msgstr "14. 12."
+
+#: patterns/page-swimmer.php:90
+msgid "Progress · 100 m backstroke"
+msgstr "Napredak · 100 m leđno"
+
+#: patterns/page-swimmer.php:98
+msgid "A longer bar means a faster time."
+msgstr "Duža traka znači brže vrijeme."
+
+#: patterns/page-swimmer.php:105
+msgid "Recent competitions"
+msgstr "Zadnja natjecanja"
+
+#: patterns/page-swimmer.php:110
+msgid "22 March · 1st place, 100 m backstroke"
+msgstr "22. ožujka · 1. mjesto, 100 m leđno"
+
+#: patterns/page-swimmer.php:114
+msgid "3 May · 2nd place, 200 m backstroke"
+msgstr "3. svibnja · 2. mjesto, 200 m leđno"
+
+#: patterns/page-swimmer.php:118
+msgid "15 February · 4th place, 50 m freestyle"
+msgstr "15. veljače · 4. mjesto, 50 m slobodno"
+
+#: patterns/page-swimmer.php:129
+msgid "The profile is public only with the family's consent. The club does not type in the results: they come from the federation's database through Swim Club Manager."
+msgstr "Profil je javan samo uz privolu obitelji. Rezultate ne upisuje klub ručno, nego dolaze iz baze saveza preko Swim Club Managera."
+
+#: patterns/page-text.php
+msgctxt "Pattern title"
+msgid "Text page"
+msgstr "Tekstualna stranica"
+
+#: patterns/page-text.php
+msgctxt "Pattern description"
+msgid "A page that is mostly text, such as the club history or general information, with a side menu."
+msgstr "Stranica koja je uglavnom tekst, poput povijesti kluba ili općih informacija, s bočnim izbornikom."
+
+#: patterns/page-text.php:19 patterns/page-text.php:23
+#: patterns/page-text.php:86
+msgid "A short history of the club"
+msgstr "Kratka povijest kluba"
+
+#: patterns/page-text.php:27
+msgid "From the first lessons in the sea to the national championships."
+msgstr "Od prvih treninga u moru do državnog prvenstva."
+
+#: patterns/page-text.php:36
+msgid "The introduction goes here: when the club was founded, who founded it and where the swimmers trained in the first years."
+msgstr "Ovdje ide uvodni odlomak: kad je klub osnovan, tko ga je osnovao i gdje se plivalo prvih godina."
+
+#: patterns/page-text.php:40
+msgid "The first years"
+msgstr "Prve godine"
+
+#: patterns/page-text.php:44
+msgid "The club writes the text. The theme keeps lines short enough to read easily, spaces the paragraphs and gives headings that are easy to scan."
+msgstr "Tekst piše klub. Tema mu daje ugodnu duljinu retka, razmak između odlomaka i naslove koji se lako prelistaju."
+
+#: patterns/page-text.php:48
+msgid "Starting blocks at the old pool"
+msgstr "Startni blokovi starog bazena"
+
+#: patterns/page-text.php:48
+msgid "Photo caption and photographer."
+msgstr "Opis fotografije i autor."
+
+#: patterns/page-text.php:52
+msgid "Great results"
+msgstr "Veliki uspjesi"
+
+#: patterns/page-text.php:57
+msgid "1985 – the first medal at the national championships"
+msgstr "1985. – prva medalja na državnom prvenstvu"
+
+#: patterns/page-text.php:61
+msgid "1998 – the 50 m pool opens"
+msgstr "1998. – otvoren bazen 50 m"
+
+#: patterns/page-text.php:65
+msgid "2010 – the first national team swimmer"
+msgstr "2010. – prvi reprezentativac"
+
+#: patterns/page-text.php:70
+msgid "The club today"
+msgstr "Klub danas"
+
+#: patterns/page-text.php:74
+msgid "A few words about the club today, with a link to the"
+msgstr "Kratko o tome gdje je klub danas, s poveznicom na"
+
+#: patterns/page-text.php:74
+msgid "programmes"
+msgstr "programe"
+
+#: patterns/page-text.php:74
+msgid "and the"
+msgstr "i"
+
+#: patterns/page-text.php:74
+msgid "coaches"
+msgstr "trenere"
+
+#: patterns/programmes.php
+msgctxt "Pattern title"
+msgid "Programmes"
+msgstr "Programi"
+
+#: patterns/programmes.php
+msgctxt "Pattern description"
+msgid "Programme cards with a photo, age label and a short description."
+msgstr "Kartice programa s fotografijom, oznakom dobi i kratkim opisom."
+
+#: patterns/programmes.php:23
+msgid "A group for every age and level."
+msgstr "Grupa za svaku dob i znanje."
+
+#: patterns/programmes.php:27
+msgid "Pick a programme by age and experience. Not sure? Ask the coach for a free assessment."
+msgstr "Odaberite program prema dobi i iskustvu. Niste sigurni? Zatražite od trenera besplatnu procjenu."
+
+#: patterns/programmes.php:44
+msgid "Ages 5–7"
+msgstr "5–7 godina"
+
+#: patterns/programmes.php:52
+msgid "First contact with the water through play. Small groups and a coach in the water."
+msgstr "Prvi susret s vodom kroz igru. Male grupe i trener u vodi."
+
+#: patterns/programmes.php:56 patterns/programmes.php:80
+#: patterns/programmes.php:104 patterns/programmes.php:128
+msgid "Details"
+msgstr "Detalji"
+
+#: patterns/programmes.php:68
+msgid "Ages 7–12"
+msgstr "7–12 godina"
+
+#: patterns/programmes.php:76
+msgid "All four strokes, turns and starts. The step towards the competitive squad."
+msgstr "Sve četiri tehnike, okreti i startovi. Korak prema natjecateljskoj grupi."
+
+#: patterns/programmes.php:87
+msgid "Swimmers diving in at the start of a race"
+msgstr "Plivači skaču na startu utrke"
+
+#: patterns/programmes.php:92
+msgid "Ages 10 and up"
+msgstr "10 godina i više"
+
+#: patterns/programmes.php:100
+msgid "Daily training, competitions and camps, guided by licensed coaches."
+msgstr "Svakodnevni treninzi, natjecanja i pripreme uz licencirane trenere."
+
+#: patterns/programmes.php:120
+msgid "Recreation and masters"
+msgstr "Rekreacija i masters"
+
+#: patterns/programmes.php:124
+msgid "Technique, fitness and open water swimming for adults of any level."
+msgstr "Tehnika, kondicija i plivanje na otvorenom za odrasle svih razina."
+
+#: patterns/quick-links.php
+msgctxt "Pattern title"
+msgid "Quick links"
+msgstr "Brze poveznice"
+
+#: patterns/quick-links.php
+msgctxt "Pattern description"
+msgid "Four cards that take visitors straight to the schedule, programmes, competitions and registration."
+msgstr "Četiri kartice koje posjetitelje vode ravno na raspored, programe, natjecanja i upis."
+
+#: patterns/quick-links.php:26
+msgid "Groups, times and pools for this week."
+msgstr "Grupe, termini i bazeni za ovaj tjedan."
+
+#: patterns/quick-links.php:40
+msgid "Swimming school, recreation and competition."
+msgstr "Škola plivanja, rekreacija i natjecanja."
+
+#: patterns/quick-links.php:54
+msgid "Calendar, entries and results."
+msgstr "Kalendar, prijave i rezultati."
+
+#: patterns/quick-links.php:68
+msgid "Online registration in two minutes."
+msgstr "Online upis za dvije minute."
+
+#: patterns/schedule.php
+msgctxt "Pattern title"
+msgid "Training schedule"
+msgstr "Raspored treninga"
+
+#: patterns/schedule.php
+msgctxt "Pattern description"
+msgid "A table of groups, days, times and pools. With Swim Club Manager, use the schedule from the plugin instead."
+msgstr "Tablica grupa, dana, termina i bazena. Uz Swim Club Manager umjesto nje koristite raspored iz dodatka."
+
+#: patterns/schedule.php:19
+msgid "This week"
+msgstr "Ovaj tjedan"
+
+#: patterns/schedule.php:28
+msgid "Full schedule"
+msgstr "Cijeli raspored"
+
+#: patterns/schedule.php:33
+msgid "Swimming school A"
+msgstr "Škola plivanja A"
+
+#: patterns/schedule.php:33
+msgid "Swimming school B"
+msgstr "Škola plivanja B"
+
+#: patterns/schedule.php:33
+msgid "Lanes 1–3"
+msgstr "Staze 1–3"
+
+#: patterns/schedule.php:33
+msgid "Mon–Sat"
+msgstr "pon–sub"
+
+#: patterns/schedule.php:33
+msgid "Lanes 4–8"
+msgstr "Staze 4–8"
+
+#: patterns/schedule.php:33
+msgid "Lanes 1–2"
+msgstr "Staze 1–2"
+
+#: patterns/schedule.php:37
+msgid "Changes for holidays and competitions are announced in the news."
+msgstr "Promjene za praznike i natjecanja objavljujemo u novostima."
+
+#: patterns/sponsors.php
+msgctxt "Pattern title"
+msgid "Sponsors"
+msgstr "Pokrovitelji"
+
+#: patterns/sponsors.php
+msgctxt "Pattern description"
+msgid "A grid of sponsor logos and a button for new sponsors. Replace the boxes with logo images."
+msgstr "Mreža logotipa pokrovitelja i gumb za nove pokrovitelje. Okvire zamijenite slikama logotipa."
+
+#: patterns/sponsors.php:19
+msgid "Thank you"
+msgstr "Hvala"
+
+#: patterns/sponsors.php:23
+msgid "Our sponsors and partners"
+msgstr "Naši pokrovitelji i partneri"
+
+#: patterns/strokes.php
+msgctxt "Pattern title"
+msgid "Strokes"
+msgstr "Tehnike"
+
+#: patterns/strokes.php
+msgctxt "Pattern description"
+msgid "Four photo cards, one for each swimming stroke."
+msgstr "Četiri kartice s fotografijom, po jedna za svaku tehniku plivanja."
+
+#: patterns/strokes.php:19
+msgid "Technique"
+msgstr "Tehnika"
+
+#: patterns/strokes.php:23
+msgid "Four strokes, one club."
+msgstr "Četiri tehnike, jedan klub."
+
+#: patterns/strokes.php:31
+msgid "Freestyle"
+msgstr "Slobodno"
+
+#: patterns/strokes.php:35
+msgid "The fastest stroke and the first one we teach after floating."
+msgstr "Najbrža tehnika i prva koju učimo nakon plutanja."
+
+#: patterns/strokes.php:45
+msgid "Swimming on the back, with a steady kick and long arms."
+msgstr "Plivanje na leđima, s ujednačenim udarcem nogu i dugim zaveslajem."
+
+#: patterns/strokes.php:51
+msgid "Breaststroke"
+msgstr "Prsno"
+
+#: patterns/strokes.php:55
+msgid "The stroke of timing: pull, breathe, kick, glide."
+msgstr "Tehnika ritma: zaveslaj, udah, udarac, klizanje."
+
+#: patterns/strokes.php:61
+msgid "Butterfly"
+msgstr "Leptir"
+
+#: patterns/strokes.php:65
+msgid "The hardest stroke, for swimmers with good technique."
+msgstr "Najzahtjevnija tehnika, za plivače s dobrom tehnikom."
+
+#: patterns/swimmer-of-the-month.php
+msgctxt "Pattern title"
+msgid "Swimmer of the month"
+msgstr "Plivač mjeseca"
+
+#: patterns/swimmer-of-the-month.php
+msgctxt "Pattern description"
+msgid "A photo, a short story and three key results."
+msgstr "Fotografija, kratka priča i tri ključna rezultata."
+
+#: patterns/swimmer-of-the-month.php:25
+msgid "Swimmer of the month"
+msgstr "Plivač mjeseca"
+
+#: patterns/swimmer-of-the-month.php:33
+msgid "Three personal bests at the regional championships and a new club record in the 100 m backstroke."
+msgstr "Tri osobna rekorda na prvenstvu regije i novi klupski rekord na 100 m leđno."
+
+#: patterns/swimmer-of-the-month.php:53
+msgid "personal bests"
+msgstr "osobna rekorda"
+
+#: patterns/swimmer-of-the-month.php:63
+msgid "medals"
+msgstr "medalje"
+
+#: patterns/swimmer-of-the-month.php:69
+msgid "Read the story"
+msgstr "Pročitaj priču"
+
+#: patterns/swimmers-path.php
+msgctxt "Pattern title"
+msgid "Swimmer's path"
+msgstr "Put plivača"
+
+#: patterns/swimmers-path.php
+msgctxt "Pattern description"
+msgid "Numbered steps from the swimming school to the competitive squad."
+msgstr "Numerirani koraci od škole plivanja do natjecateljske grupe."
+
+#: patterns/swimmers-path.php:19
+msgid "The swimmer's path"
+msgstr "Put plivača"
+
+#: patterns/swimmers-path.php:23
+msgid "Step by step, at your own pace."
+msgstr "Korak po korak, svojim tempom."
+
+#: patterns/swimmers-path.php:30
+msgid "Ages 5–7. Getting used to the water, floating and gliding."
+msgstr "5–7 godina. Privikavanje na vodu, plutanje i klizanje."
+
+#: patterns/swimmers-path.php:34
+msgid "Ages 7–12. All four strokes, starts and turns."
+msgstr "7–12 godina. Sve četiri tehnike, startovi i okreti."
+
+#: patterns/swimmers-path.php:38
+msgid "Junior squad"
+msgstr "Mlađa natjecateljska grupa"
+
+#: patterns/swimmers-path.php:38
+msgid "First competitions and regular training four times a week."
+msgstr "Prva natjecanja i redoviti treninzi četiri puta tjedno."
+
+#: patterns/swimmers-path.php:42
+msgid "National competitions, camps and personal coaching."
+msgstr "Državna natjecanja, pripreme i individualni rad."
+
+#: patterns/swimmers-path.php:46
+msgid "Adults who swim for fitness, fun or competition."
+msgstr "Odrasli koji plivaju za kondiciju, zabavu ili natjecanja."
+
+#: patterns/team.php
+msgctxt "Pattern title"
+msgid "Coaches and staff"
+msgstr "Treneri i djelatnici"
+
+#: patterns/team.php
+msgctxt "Pattern description"
+msgid "Cards with the name and role of each coach."
+msgstr "Kartice s imenom i ulogom svakog trenera."
+
+#: patterns/team.php:19
+msgid "Team"
+msgstr "Tim"
+
+#: patterns/team.php:23
+msgid "Coaches and staff"
+msgstr "Treneri i djelatnici"
+
+#: patterns/team.php:53
+msgid "Coach, competitive squad"
+msgstr "Trener, natjecateljska grupa"
+
+#: patterns/team.php:67
+msgid "Coach, swimming school"
+msgstr "Trener, škola plivanja"
+
+#: patterns/team.php:81
+msgid "Club secretary"
+msgstr "Tajnik kluba"
+
+#: patterns/useful-links.php
+msgctxt "Pattern title"
+msgid "Useful links"
+msgstr "Korisne poveznice"
+
+#: patterns/useful-links.php
+msgctxt "Pattern description"
+msgid "Three groups of links: federations, town and pools, parents."
+msgstr "Tri skupine poveznica: savezi, grad i bazeni, roditelji."
+
+#: patterns/useful-links.php:19
+msgid "Links"
+msgstr "Poveznice"
+
+#: patterns/useful-links.php:40
+msgid "European Aquatics"
+msgstr "European Aquatics"
+
+#: patterns/useful-links.php:44
+msgid "World Aquatics"
+msgstr "World Aquatics"
+
+#: patterns/useful-links.php:64
+msgid "Public transport"
+msgstr "Javni prijevoz"
+
+#: patterns/useful-links.php:80
+msgid "Medical check-ups"
+msgstr "Liječnički pregledi"
+
+#: plugin-patterns/attendance.php:15 plugin-patterns/competitions.php:15
+#: plugin-patterns/equipment.php:15 plugin-patterns/members.php:15
+#: plugin-patterns/registration.php:15 plugin-patterns/results.php:15
+#: plugin-patterns/schedule.php:15
+msgid "Swim Club Manager"
+msgstr "Swim Club Manager"
+
+#: plugin-patterns/attendance.php:19
+msgid "Attendance"
+msgstr "Dolasci"
+
+#: plugin-patterns/competitions.php:19
+msgid "Competition calendar"
+msgstr "Kalendar natjecanja"
+
+#: plugin-patterns/members.php:19
+msgid "Swimmers"
+msgstr "Plivači"
+
+#: plugin-patterns/page-equipment.php:27
+msgid "Club kit for children and adults. Order it from the parent account in your child's name and collect it at the club office."
+msgstr "Klupska oprema za djecu i odrasle. Naručuje se iz roditeljskog računa, na ime djeteta, a preuzima u uredu kluba."
+
+#: plugin-patterns/page-equipment.php:40
+msgid "How do I order?"
+msgstr "Kako se naručuje?"
+
+#: plugin-patterns/page-equipment.php:40
+msgid "Sign in to the parent account and choose your child. If you have no account, write to club@example.com."
+msgstr "Prijavite se u roditeljski račun i odaberite dijete. Ako nemate račun, pišite na club@example.com."
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Base"
+msgstr "Osnovna"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "Podloga"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Tint"
+msgstr "Nijansa"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Line"
+msgstr "Linija"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "Tekst"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Muted text"
+msgstr "Prigušeni tekst"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr "Primarna"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Primary soft"
+msgstr "Primarna svjetlija"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "On primary"
+msgstr "Na primarnoj"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Highlight"
+msgstr "Isticanje"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Naglasak"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "On accent"
+msgstr "Na naglasku"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Accent text"
+msgstr "Tekst naglaska"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Accent tint"
+msgstr "Nijansa naglaska"
+
+#: theme.json styles/colors/black-blue.json styles/colors/green-gold.json
+#: styles/colors/navy-gold.json styles/colors/red-white.json
+msgctxt "Color name"
+msgid "Link"
+msgstr "Poveznica"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Photo fade from the left"
+msgstr "Zatamnjenje fotografije slijeva"
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Photo fade from the bottom"
+msgstr "Zatamnjenje fotografije odozdo"
+
+#: theme.json styles/typography/condensed.json styles/typography/inter.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr "Inter"
+
+#: theme.json styles/typography/inter.json
+msgctxt "Font family name"
+msgid "Inter (headings)"
+msgstr "Inter (naslovi)"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Mala"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Srednja"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Velika"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr "Vrlo velika"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr "Ogromna"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Gigantic"
+msgstr "Golema"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Small"
+msgstr "2X mali"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Small"
+msgstr "X mali"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Mala"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "Srednja"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Velika"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "X-Large"
+msgstr "X veliki"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2X-Large"
+msgstr "2X veliki"
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Card"
+msgstr "Kartica"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Zaglavlje"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Podnožje"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr "Stranica bez naslova"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Wide page"
+msgstr "Široka stranica"
+
+#: styles/colors/black-blue.json
+msgctxt "Style variation name"
+msgid "Black and blue"
+msgstr "Crno-plava"
+
+#: styles/colors/green-gold.json
+msgctxt "Style variation name"
+msgid "Green and gold"
+msgstr "Zeleno-zlatna"
+
+#: styles/colors/navy-gold.json
+msgctxt "Style variation name"
+msgid "Navy and gold"
+msgstr "Plavo-zlatna"
+
+#: styles/colors/red-white.json
+msgctxt "Style variation name"
+msgid "Red and white"
+msgstr "Crveno-bijela"
+
+#: styles/rounded.json
+msgctxt "Style variation name"
+msgid "Rounded corners"
+msgstr "Zaobljeni kutovi"
+
+#: styles/sharp.json
+msgctxt "Style variation name"
+msgid "Sharp corners"
+msgstr "Oštri kutovi"
+
+#: styles/typography/condensed.json
+msgctxt "Style variation name"
+msgid "Condensed"
+msgstr "Uski"
+
+#: styles/typography/condensed.json
+msgctxt "Font family name"
+msgid "Barlow Condensed"
+msgstr "Barlow Condensed"
+
+#: styles/typography/inter.json
+msgctxt "Style variation name"
+msgid "Inter"
+msgstr "Inter"
+
+#: styles/typography/system.json
+msgctxt "Style variation name"
+msgid "System fonts"
+msgstr "Sistemski fontovi"
+
+#: styles/typography/system.json
+msgctxt "Font family name"
+msgid "System"
+msgstr "Sistemski"
+
+#: styles/typography/system.json
+msgctxt "Font family name"
+msgid "System (headings)"
+msgstr "Sistemski (naslovi)"

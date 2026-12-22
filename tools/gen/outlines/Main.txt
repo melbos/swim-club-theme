@@ -1,0 +1,241 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Smjer A – početna"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div>
+        <section.sl aria-label="Istaknuto iz kluba">
+          <input type="radio" aria-label="Slajd 1">
+          <input type="radio" aria-label="Slajd 2">
+          <input type="radio" aria-label="Slajd 3">
+          <input type="radio" aria-label="Slajd 4">
+          <div.sd.sd1>
+            <img src="img/ledno.jpg">
+            <div.tx>
+              <p>
+                "Plivački klub · [GRAD] · od [GODINA]"
+              <h1.h>
+                "Od prvog zaveslaja"
+                <br>
+                "do prvenstva."
+              <p>
+                "Obuka neplivača, škola plivanja, usavršavanje i natjecateljske grupe. Raspored, upisi i rezultati na jednom mjestu."
+              <div>
+                <a href="#">
+                  "Upisi za sezonu [SEZONA]"
+                <a href="#">
+                  "Pronađi svoju grupu"
+          <div.sd.sd2>
+            <img src="img/prsno.jpg">
+            <div.tx>
+              <p>
+                "Upisi · sezona [SEZONA]"
+              <h2.h>
+                "Upisi u školu"
+                <br>
+                "plivanja su otvoreni."
+              <p>
+                "Prijava traje dvije minute. Trener vas zove i predlaže grupu prema uzrastu i znanju."
+              <div>
+                <a href="#">
+                  "Prijava za upis"
+                <a href="#">
+                  "Programi i cijene"
+          <div.sd.sd3>
+            <img src="img/start.jpg">
+            <div.tx>
+              <p>
+                "Rezultati · [DATUM]"
+              <h2.h>
+                "Medalje na regionalnom"
+                <br>
+                "prvenstvu."
+              <p>
+                "[BROJ] plivača, [BROJ] medalja i [BROJ] osobnih rekorda na prvenstvu za dobne kategorije."
+              <div>
+                <a href="#">
+                  "Pročitaj novost"
+                <a href="#">
+                  "Svi rezultati"
+          <div.sd.sd4>
+            <img src="img/maraton.jpg">
+            <div.tx>
+              <p>
+                "Događanje · [DATUM]"
+              <h2.h>
+                "Mini maraton"
+                <br>
+                "na otvorenom."
+              <p>
+                "Plivački maraton za djecu i odrasle. Propozicije, staze i prijava na stranici događanja."
+              <div>
+                <a href="#">
+                  "Prijava na maraton"
+                <a href="#">
+                  "Sva događanja"
+          <div.card>
+            <p>
+              "Sljedeće natjecanje"
+            <p.h>
+              "[NAZIV MITINGA]"
+            <p>
+              "[DATUM] · [GRAD], bazen 50 m"
+            <a href="#">
+              "Kalendar natjecanja →"
+          <div.ctl>
+            <label.dot.d1>
+              <span>
+              "Klub"
+            <label.dot.d2>
+              <span>
+              "Upisi"
+            <label.dot.d3>
+              <span>
+              "Rezultati"
+            <label.dot.d4>
+              <span>
+              "Maraton"
+        <section>
+          <div>
+            <h2.h>
+              "Programi"
+            <p>
+              "Svaki program ima jednu stranicu: za koga je, cijena, grupe i raspored, upis."
+          <div>
+            <sc-for>
+              <a href="#">
+                <span>
+                  "{{p.age}}"
+                <span.h>
+                  "{{p.name}}"
+                <span>
+                  "{{p.text}}"
+                <span>
+                  "{{p.cta}} →"
+        <section>
+          <div>
+            <div>
+              <h2.h>
+                "Raspored treninga"
+              <span>
+                "Ažurirano automatski iz Swim Club Managera"
+            <div>
+              <span>
+                "Svi programi"
+              <span>
+                "Škola plivanja"
+              <span>
+                "Usavršavanje"
+              <span>
+                "Natjecatelji"
+            <div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>
+                      "Grupa"
+                    <th>
+                      "Dani"
+                    <th>
+                      "Vrijeme"
+                    <th>
+                      "Bazen"
+                    <th>
+                      "Trener"
+                <tbody>
+                  <sc-for>
+                    <tr>
+                      <td>
+                        "{{r.g}}"
+                      <td>
+                        "{{r.d}}"
+                      <td>
+                        "{{r.t}}"
+                      <td>
+                        "{{r.b}}"
+                      <td>
+                        "{{r.c}}"
+            <a href="#">
+              "Pogledaj popis plivača po grupama →"
+          <div>
+            <div>
+              <p>
+                "Upisi su otvoreni"
+              <p.h>
+                "Sezona [SEZONA]"
+              <p>
+                "Prijava traje dvije minute. Klub vas kontaktira kad potvrdi mjesto u grupi."
+              <a href="#">
+                "Prijava za upis"
+            <div>
+              <p.h>
+                "Za roditelje"
+              <ul>
+                <li>
+                  "Članarine i uplatnice s barkodom"
+                <li>
+                  "Dolasci na treninge"
+                <li>
+                  "Prijave i rezultati natjecanja"
+                <li>
+                  "Narudžba klupske opreme"
+              <a href="#">
+                "Prijava u roditeljski račun →"
+        <section>
+          <div>
+            <h2.h>
+              "Novosti"
+            <div>
+              <a href="#">
+                "Rezultati"
+              <a href="#">
+                "Obavijesti"
+              <a href="#">
+                "Najplivač mjeseca"
+              <a href="#">
+                "Događanja"
+          <div>
+            <a href="#">
+              <img src="img/start.jpg" alt="Plivači skaču sa startnih blokova">
+              <span>
+              <span>
+                <span>
+                  "Rezultati · [DATUM]"
+                <span.h>
+                  "Medalje na regionalnom prvenstvu za dobne kategorije"
+                <span>
+                  "[BROJ] plivača, [BROJ] medalja i [BROJ] osobnih rekorda."
+                <span aria-label="Istaknute novosti">
+                  <span>
+                  <span>
+                  <span>
+                  <span>
+            <div>
+              <sc-for>
+                <a href="#">
+                  <img src="{{n.img}}">
+                  <span>
+                    <span>
+                      "{{n.cat}} · [DATUM]"
+                    <span.h>
+                      "{{n.title}}"
+        <section>
+          <div>
+            <div>
+              <h2.h>
+                "Događanja kluba"
+              <p>
+                "Jedan predložak za sve: datum, propozicije, prijava, rezultati."
+            <sc-for>
+              <a href="#">
+                <img src="{{e.img}}">
+                <span>
+                  "{{e.when}}"
+                <span.h>
+                  "{{e.name}}"
+                <span>
+                  "{{e.what}}"

@@ -1,0 +1,223 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Škola plivanja"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/prsno.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Programi"
+              "/ Škola plivanja"
+            <h1.h>
+              "Škola plivanja"
+            <p.lead>
+              "Za djecu od 6 do 10 godina koja su prošla obuku neplivača ili se već drže na vodi. Kroz sezonu uče kraul, leđno, prsno i osnove leptira."
+            <div.grid>
+              <div.fact>
+                <span>
+                  "Uzrast"
+                <b>
+                  "6–10 god."
+              <div.fact>
+                <span>
+                  "Treninga tjedno"
+                <b>
+                  "2–3"
+              <div.fact>
+                <span>
+                  "Članarina"
+                <b>
+                  "[CIJENA] €"
+              <div.fact>
+                <span>
+                  "Sezona"
+                <b>
+                  "ruj – lip"
+        <nav aria-label="Na ovoj stranici">
+          <div.w.chips>
+            <a.chip.on href="#">
+              "O programu"
+            <a.chip href="#">
+              "Grupe i raspored"
+            <a.chip href="#">
+              "Cijena"
+            <a.chip href="#">
+              "Upis"
+            <a.chip href="#">
+              "Galerija"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <h2.t2.h>
+                "Što dijete nauči"
+              <div.grid>
+                <div.card>
+                  <img.img src="img/kraul.jpg">
+                  <p.h>
+                    "Jesen"
+                  <p.muted>
+                    "Kraul i disanje u stranu, skok na noge."
+                <div.card>
+                  <img.img src="img/ledno.jpg">
+                  <p.h>
+                    "Zima"
+                  <p.muted>
+                    "Leđno, okret, ronjenje po predmete."
+                <div.card>
+                  <img.img src="img/prsno.jpg">
+                  <p.h>
+                    "Proljeće"
+                  <p.muted>
+                    "Prsno, start sa bloka."
+                <div.card>
+                  <img.img src="img/leptir.jpg">
+                  <p.h>
+                    "Lipanj"
+                  <p.muted>
+                    "Osnove leptira, klupsko natjecanje za roditelje."
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Što ponijeti"
+                <ul>
+                  <li>
+                    "Kupaći kostim i kapicu"
+                  <li>
+                    "Naočale za plivanje"
+                  <li>
+                    "Ručnik i papuče"
+                  <li>
+                    "Bočicu vode"
+                <p.muted>
+                  "Klupska kapica i majica u"
+                  <a href="#">
+                    "katalogu opreme"
+                  "."
+        <section.sec.white>
+          <div.w>
+            <div>
+              <h2.t2.h>
+                "Grupe i raspored"
+              <span.pill.ok>
+                "Iz Swim Club Managera · zamjenjuje PDF"
+            <div.grid>
+              <div.card>
+                <div>
+                  <span.h>
+                    "ŠP 1"
+                  <span.pill.ok>
+                    "[BROJ] slobodnih"
+                <p>
+                  "pon, sri, pet · 17:00–17:45"
+                <p>
+                  "Mali bazen · trener [TRENER]"
+                <details>
+                  <summary>
+                    "Popis plivača ([BROJ])"
+                  <p>
+                    "Ime, prezime i godište. Obitelj može isključiti dijete iz javnog popisa."
+              <div.card>
+                <div>
+                  <span.h>
+                    "ŠP 2"
+                  <span.pill.warn>
+                    "Popunjeno"
+                <p>
+                  "uto, čet · 17:45–18:30"
+                <p>
+                  "Mali bazen · trener [TRENER]"
+                <details>
+                  <summary>
+                    "Popis plivača ([BROJ])"
+                  <p>
+                    "Ime, prezime i godište. Obitelj može isključiti dijete iz javnog popisa."
+              <div.card>
+                <div>
+                  <span.h>
+                    "ŠP 3"
+                  <span.pill.ok>
+                    "[BROJ] slobodnih"
+                <p>
+                  "pon, sri · 18:00–18:45"
+                <p>
+                  "Mali bazen · trener [TRENER]"
+                <details>
+                  <summary>
+                    "Popis plivača ([BROJ])"
+                  <p>
+                    "Ime, prezime i godište. Obitelj može isključiti dijete iz javnog popisa."
+              <div.card>
+                <div>
+                  <span.h>
+                    "ŠP vikend"
+                  <span.pill.ok>
+                    "[BROJ] slobodnih"
+                <p>
+                  "sub · 09:00–10:00"
+                <p>
+                  "Mali bazen · trener [TRENER]"
+                <details>
+                  <summary>
+                    "Popis plivača ([BROJ])"
+                  <p>
+                    "Ime, prezime i godište. Obitelj može isključiti dijete iz javnog popisa."
+        <section.w.sec>
+          <div.row>
+            <div.card>
+              <h2.h>
+                "Cijena"
+              <table.tbl>
+                <tbody>
+                  <tr>
+                    <td>
+                      "Upisnina"
+                    <td>
+                      "[IZNOS] €"
+                  <tr>
+                    <td>
+                      "Mjesečna članarina"
+                    <td>
+                      "[IZNOS] €"
+                  <tr>
+                    <td>
+                      "Drugo dijete"
+                    <td>
+                      "[IZNOS] €"
+                  <tr>
+                    <td>
+                      "Treće dijete"
+                    <td>
+                      "[IZNOS] €"
+              <p.muted>
+                "Uplatnica stiže e-poštom početkom mjeseca."
+                <a href="#">
+                  "Odluka o članarini (PDF)"
+            <div>
+              <h2.h>
+                "Upis"
+              <ol>
+                <li>
+                  "Ispunite prijavu na stranici (2 minute)."
+                <li>
+                  "Trener vas zove i predlaže grupu."
+                <li>
+                  "Dobivate pristup roditeljskom računu i prvu uplatnicu."
+              <a.btn.ghost href="#">
+                "Prijava za školu plivanja"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Galerija"
+            <div.grid>
+              <img src="img/ledno.jpg" alt="Leđno">
+              <img src="img/kraul.jpg" alt="Kraul">
+              <img src="img/leptir.jpg" alt="Leptir">
+              <img src="img/bazen.jpg" alt="Bazen">
+              <img src="img/blokovi.jpg" alt="Startni blokovi">

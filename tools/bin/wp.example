@@ -1,0 +1,6 @@
+#!/bin/sh
+# WP-CLI for a Local site, with Local's own PHP and php.ini. Copy to tools/bin/wp and set the site id and path.
+R="$HOME/Library/Application Support/Local/run/YOUR-SITE-ID"
+export MYSQL_HOME="$R/conf/mysql"
+export PATH="$HOME/Library/Application Support/Local/lightning-services/mysql-8.4.0+2/bin/darwin-arm64/bin:$PATH"
+exec "$HOME/Library/Application Support/Local/lightning-services/php-8.2.29+0/bin/darwin-arm64/bin/php" -c "$R/conf/php/php.ini" -d error_reporting=0 "/Applications/Local.app/Contents/Resources/extraResources/bin/wp-cli/wp-cli.phar" --path="$HOME/Local Sites/swim-club-theme/app/public" "$@"

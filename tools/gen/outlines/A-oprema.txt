@@ -1,0 +1,131 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Katalog opreme"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/blokovi.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Katalog opreme"
+            <h1.h>
+              "Katalog opreme"
+            <p.lead>
+              "Klupska oprema za djecu i odrasle. Naručuje se iz roditeljskog računa, na ime djeteta, a preuzima u uredu kluba."
+        <section.w.sec>
+          <div.chips>
+            <a.chip.on href="#">
+              "Sve"
+            <a.chip href="#">
+              "Za trening"
+            <a.chip href="#">
+              "Za natjecanja"
+            <a.chip href="#">
+              "Odjeća"
+          <div.grid>
+            <div.card>
+              <img.img src="img/kraul.jpg">
+              <div>
+                <div>
+                  <span.h>
+                    "Klupska kapica"
+                  <span.pill.ok>
+                    "Na zalihi"
+                <span.muted>
+                  "silikon, s logom kluba"
+                <div>
+                  <b.h>
+                    "[IZNOS] €"
+                  <a.btn href="#">
+                    "Naruči"
+            <div.card>
+              <img.img src="img/blokovi.jpg">
+              <div>
+                <div>
+                  <span.h>
+                    "Majica kluba"
+                  <span.pill.ok>
+                    "Na zalihi"
+                <span.muted>
+                  "pamuk, dječje i odrasle veličine"
+                <div>
+                  <b.h>
+                    "[IZNOS] €"
+                  <a.btn href="#">
+                    "Naruči"
+            <div.card>
+              <img.img src="img/start.jpg">
+              <div>
+                <div>
+                  <span.h>
+                    "Trenirka"
+                  <span.pill.info>
+                    "Po narudžbi"
+                <span.muted>
+                  "za natjecanja i putovanja"
+                <div>
+                  <b.h>
+                    "[IZNOS] €"
+                  <a.btn href="#">
+                    "Naruči"
+            <div.card>
+              <img.img src="img/bazen.jpg">
+              <div>
+                <div>
+                  <span.h>
+                    "Ruksak"
+                  <span.pill.ok>
+                    "Na zalihi"
+                <span.muted>
+                  "mrežasti, za opremu"
+                <div>
+                  <b.h>
+                    "[IZNOS] €"
+                  <a.btn href="#">
+                    "Naruči"
+            <div.card>
+              <img.img src="img/leptir.jpg">
+              <div>
+                <div>
+                  <span.h>
+                    "Natjecateljski kupaći"
+                  <span.pill.info>
+                    "Po narudžbi"
+                <span.muted>
+                  "po mjeri, prema veličinama"
+                <div>
+                  <b.h>
+                    "[IZNOS] €"
+                  <a.btn href="#">
+                    "Naruči"
+            <div.card>
+              <img.img src="img/prsno.jpg">
+              <div>
+                <div>
+                  <span.h>
+                    "Ručnik od mikrovlakana"
+                  <span.pill.warn>
+                    "Rasprodano"
+                <span.muted>
+                  "s logom kluba"
+                <div>
+                  <b.h>
+                    "[IZNOS] €"
+                  <a.btn.ghost href="#">
+                    "Javi mi kad stigne"
+          <div.card>
+            <span>
+              <b>
+                "Kako se naručuje?"
+              <br>
+              <span>
+                "Prijavite se u roditeljski račun i odaberite dijete. Ako nemate račun, pišite na [E-MAIL]. Javnog obrasca za narudžbu nema."
+            <a.btn href="#">
+              "Prijava u račun"

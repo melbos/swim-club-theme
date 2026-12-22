@@ -1,0 +1,285 @@
+@use "../settings/tokens" as *;
+@use "../tools/mq" as *;
+
+// Swim Club Manager output, in the club colours. The plugin's own CSS stays the base.
+:where(.swimclma-groups-schedule, .swimclma-equipment-catalog, .sc-competition-calendar, .sc-member-list, .sc-member-results, .swimclma-attendance-stats, .swimclma-registration) {
+	font-size: fs(small);
+	color: c(contrast);
+}
+
+.sc-gs-card, .sc-eq-card {
+	background: c(base);
+	border: 1px solid c(line) !important;
+	border-radius: $radius-medium !important;
+	box-shadow: $shadow-card;
+	overflow: hidden;
+}
+
+.sc-gs-card__title, .sc-eq-card__title { font-family: $font-heading; font-weight: 800; color: c(contrast); }
+
+.sc-gs-badge, .sc-eq-badge, .sc-cc-badge, .sc-ml-badge {
+	border-radius: $radius-button !important;
+	background: c(tint) !important;
+	color: c(primary) !important;
+	font-weight: 700;
+}
+
+.sc-eq-card__price { font-family: $font-heading; font-weight: 800; color: c(link); }
+
+.sc-cc-table, .sc-ml-table, .sc-mr-table {
+	th { background: c(surface) !important; color: c(muted); }
+	th, td { border-color: c(line) !important; }
+	tbody tr:hover { background: c(tint); }
+}
+
+.sc-cc-row--past { color: c(muted); }
+
+.sc-mr-row--best td { background: c(tint); }
+
+:where(.swimclma-registration, .sc-eq-order-form) {
+	input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]), select, textarea {
+		width: 100%;
+		border: 1px solid c(line);
+		border-radius: $radius-small;
+		padding: 0.65rem 0.9rem;
+		font: inherit;
+		background: c(base);
+	}
+
+	label { font-weight: 600; }
+}
+
+:where(.swimclma-registration, .swimclma-equipment-catalog) .button,
+.swimclma-registration [type="submit"] {
+	background: c(accent);
+	color: c(on-accent);
+	border: 0;
+	border-radius: $radius-button;
+	padding: 0.8em 1.5em;
+	font-weight: 700;
+	cursor: pointer;
+
+	&:hover { background: c(primary); color: c(on-primary); }
+}
+
+.sc-reg-notice, .sc-eq-notice { border-radius: $radius-small; }
+
+// Registration form, laid out as in the join page design: fields in two columns, section headings.
+.swimclma-registration {
+	font-size: 1rem;
+	fieldset { border: 0; padding: 0; margin: 0 0 space(50); min-width: 0; }
+	legend { font-family: $font-heading; font-size: fs(x-large); font-weight: 800; padding: 0; margin-bottom: 1rem; color: c(contrast); }
+	.sc-reg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem 1.25rem; }
+	.sc-reg-grid p, form > p { margin: 0 0 1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+	.sc-reg-grid p { margin: 0; }
+	.sc-reg-hint { font-size: fs(small); font-weight: 400; color: c(muted); }
+	.sc-reg-check label { display: flex; gap: 0.6rem; align-items: flex-start; font-weight: 400; line-height: 1.5; }
+	.sc-reg-check input { width: 1.2rem; height: 1.2rem; margin-top: 0.15rem; flex: 0 0 auto; accent-color: c(primary); }
+	.sc-eq-hp { position: absolute; left: -9999px; }
+}
+
+// Equipment catalogue, as in the equipment page design: three cards a row, name, price and an order button.
+.swimclma-equipment-catalog {
+	font-size: 1rem;
+	.sc-eq-grid { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.25rem; }
+	.sc-eq-card__body { padding: 1.1rem 1.25rem 1.25rem; gap: 0.6rem; flex: 1; }
+	.sc-eq-card__title { font-size: fs(large); }
+	.sc-eq-badge { text-transform: none; letter-spacing: 0; font-size: 0.8125rem; padding: 0.25em 0.7em; }
+	.sc-eq-badge[class*="--condition-"] { display: none; }
+	.sc-eq-badge--out { background: c(accent-tint) !important; color: c(accent-text) !important; }
+	.sc-eq-card__price { font-size: fs(x-large); margin-top: auto; }
+	.sc-eq-notice--info { background: c(tint); color: c(primary); border-radius: $radius-small; }
+	.sc-eq-card__ask { font-weight: 700; }
+}
+
+// ---------- Swim Club Manager pages, in the theme's look ----------
+@mixin scm-card {
+	background: c(base);
+	color: c(contrast);
+	border: 1px solid c(line);
+	border-radius: $radius-medium;
+	box-shadow: $shadow-card;
+	padding: space(50);
+}
+
+@mixin scm-pill($tone) {
+	display: inline-block;
+	padding: 0.25em 0.8em;
+	border-radius: $radius-button;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	@if $tone == ok { background: #E5F4EA; color: #1E6B3A; }
+	@if $tone == warn { background: c(accent-tint); color: c(accent-text); }
+	@if $tone == info { background: c(tint); color: c(primary); }
+}
+
+@mixin scm-field {
+	width: 100%;
+	box-sizing: border-box;
+	font: inherit;
+	font-size: 1rem;
+	padding: 0.75rem 0.9rem;
+	border: 1px solid c(line);
+	border-radius: $radius-small;
+	background: c(base);
+	color: c(contrast);
+}
+
+@mixin scm-button($ghost: false) {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.7rem 1.3rem;
+	border-radius: $radius-button;
+	font: inherit;
+	font-weight: 700;
+	line-height: 1.2;
+	cursor: pointer;
+	text-decoration: none;
+	@if $ghost {
+		background: transparent;
+		color: c(primary);
+		border: 2px solid c(primary);
+	} @else {
+		background: c(accent);
+		color: c(on-accent);
+		border: 2px solid c(accent);
+	}
+}
+
+// Parent account
+.b-account-header--scm { padding-bottom: 0 !important; }
+.b-account--scm { padding-top: space(30) !important; }
+
+.swimclma-account {
+	.sc-acc-head { margin-bottom: space(50); }
+	.sc-acc-hello { margin: 0 0 space(30); font-family: $font-heading; font-size: var(--wp--preset--font-size--xx-large, 2.5rem); font-weight: 800; line-height: 1.1; color: c(contrast); }
+	.sc-acc-children { gap: 0.5rem; margin: 0; }
+	.sc-acc-chip { padding: 0.45rem 1rem; border: 1px solid c(line); border-radius: $radius-button; background: c(base); color: c(contrast); font-size: fs(small); font-weight: 600; }
+	.sc-acc-chip:hover { border-color: c(primary); }
+	.sc-acc-chip.is-current { background: c(primary); border-color: c(primary); color: c(on-primary); }
+	.sc-acc-notice { @include scm-pill(ok); display: block; border-radius: $radius-small; padding: 0.75rem 1rem; margin-bottom: space(40); }
+
+	.sc-acc-cards { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: space(40); margin-bottom: space(50); }
+	.sc-acc-card, .sc-acc-box, .sc-acc-main { @include scm-card; }
+	.sc-acc-card { gap: 0.5rem; }
+	.sc-acc-card--due { background: c(accent-tint); border-color: c(accent); }
+	.sc-acc-card .button { @include scm-button; margin-top: auto; }
+	.sc-acc-label, .sc-acc-muted { color: c(muted); font-size: fs(small); }
+	.sc-acc-value { font-family: $font-heading; font-size: fs(x-large); font-weight: 800; color: c(contrast); }
+	.sc-acc-bar { height: 10px; border-radius: 5px; background: c(line); i { background: c(link); border-radius: inherit; } }
+	.sc-acc-pill--ok { @include scm-pill(ok); }
+	.sc-acc-pill--warn { @include scm-pill(warn); }
+	.sc-acc-pill--info { @include scm-pill(info); }
+
+	.sc-acc-layout { gap: space(50); }
+	@include up(large) { .sc-acc-layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
+	.sc-acc-title { font-family: $font-heading; font-size: fs(x-large); margin: 0 0 space(30); }
+	.sc-acc-title:not(:first-child) { margin-top: space(60); }
+	.sc-acc-table td { padding: 0.85rem 0.25rem; border-bottom: 1px solid c(line); }
+	.sc-acc-table tr:last-child td { border-bottom: 0; }
+	.sc-acc-table a { color: c(link); font-weight: 600; }
+	.sc-acc-bars__row { font-size: fs(small); span:first-child { color: c(muted); } }
+	.sc-acc-side { gap: space(40); }
+	.sc-acc-box { gap: 0.75rem; }
+	.sc-acc-box__title { font-family: $font-heading; font-size: fs(large); }
+	.sc-acc-box p { margin: 0; }
+	.sc-acc-box a:not(.button) { color: c(link); font-weight: 600; }
+	.sc-acc-entry { border-top: 0; padding-top: 0; }
+	.sc-acc-answer .button { @include scm-button; }
+	.sc-acc-answer .sc-acc-ghost, .sc-acc-box > p > .sc-acc-ghost { @include scm-button(true); }
+	.is-chosen { outline: 3px solid c(highlight); }
+	.sc-acc-check { font-size: fs(small); input { width: 1.15rem; height: 1.15rem; accent-color: c(primary); flex: none; margin-top: 0.15rem; } }
+	.sc-acc-contact summary { color: c(link); font-weight: 600; }
+	.sc-acc-contact input { @include scm-field; }
+	.sc-acc-contact label { display: block; font-size: fs(small); font-weight: 600; margin: 0.6rem 0 0.25rem; }
+}
+
+.swimclma-account--guest, .swimclma-account--empty { @include scm-card; max-width: 40rem; .button { @include scm-button; } }
+
+// Weekly schedule
+.swimclma-week {
+	grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+	gap: 0.75rem;
+	margin-top: space(40);
+	.sc-week__day { background: c(surface); border: 0; border-radius: $radius-medium; padding: 0.9rem; }
+	.sc-week__name { font-family: $font-heading; font-size: fs(medium); margin: 0 0 0.5rem; }
+	.sc-week__list { gap: 0.4rem; }
+	.sc-week__slot { background: c(base); border-radius: $radius-small; padding: 0.45rem 0.6rem; border-left: 3px solid c(highlight); font-size: fs(small); }
+	.sc-week__time { font-family: $font-heading; color: c(link); }
+}
+
+// Competition calendar as a list
+.c-cal-head:has(+ .wp-block-shortcode .sc-cl-filters), .c-cal-head:has(+ .swimclma-competitions) { margin-bottom: 0; }
+.swimclma-competitions {
+	.sc-cl-filters { justify-content: flex-end; gap: 0.5rem; margin: -2.75rem 0 space(40); }
+	@include down(medium) { .sc-cl-filters { justify-content: flex-start; margin-top: 0; } }
+	.sc-cl-filter { padding: 0.45rem 1rem; border: 1px solid c(line); border-radius: $radius-button; background: c(base); color: c(contrast); font-size: fs(small); font-weight: 600; text-decoration: none; line-height: 1.2; }
+	.sc-cl-filter:hover { border-color: c(primary); }
+	.sc-cl-filter.is-current { background: c(primary); border-color: c(primary); color: c(on-primary); }
+	.sc-cl-empty { color: c(muted); }
+	.sc-cl-summary { display: grid; grid-template-columns: 4rem 1fr auto 1.25rem; gap: 0.5rem 1.25rem; align-items: center; padding: 1rem 0; }
+	.sc-cl-summary::after { content: ""; width: 0.6rem; height: 0.6rem; border-right: 2px solid c(muted); border-bottom: 2px solid c(muted); transform: rotate(45deg); transition: transform 0.2s; justify-self: center; }
+	details[open] > .sc-cl-summary::after { transform: rotate(-135deg); }
+	.sc-cl-summary:hover .sc-cl-title { color: c(link); }
+	.sc-cl-summary:focus-visible { outline: 2px solid c(link); outline-offset: 2px; border-radius: $radius-small; }
+	.sc-cl-details { padding: 0 0 1.25rem 5.25rem; font-size: fs(small); }
+	.sc-cl-details dl { background: c(surface); border-radius: $radius-medium; padding: 1rem; }
+	.sc-cl-details dt { color: c(muted); }
+	.sc-cl-how, .sc-cl-notes { margin: 0.75rem 0 0; color: c(muted); }
+	.sc-cl-ical { margin: space(40) 0 0; a { color: c(link); font-weight: 600; } }
+	@include down(medium) {
+		.sc-cl-summary { grid-template-columns: 4rem 1fr 1.25rem; }
+		.sc-cl-status { grid-column: 2; grid-row: 2; justify-self: start; }
+		.sc-cl-details { padding-left: 0; }
+	}
+}
+.swimclma-competition-list {
+	border-top: 1px solid c(line);
+	.sc-cl-row { display: block; padding: 0; border-bottom: 1px solid c(line); }
+	.sc-cl-date { background: c(tint); color: c(primary); border-radius: $radius-medium; padding: 0.4rem 0; min-width: 0;
+		b { font-family: $font-heading; font-size: fs(x-large); font-weight: 800; line-height: 1; }
+		span { font-size: 0.75rem; color: c(muted); }
+	}
+	.sc-cl-title { font-family: $font-heading; font-size: fs(large); color: c(contrast); }
+	.sc-cl-meta { color: c(muted); font-size: fs(small); }
+	.sc-cl-status { @include scm-pill(info); }
+	.sc-cl-status--open { @include scm-pill(ok); }
+	.sc-cl-status--past { background: c(surface); color: c(muted); }
+}
+
+// Contact, event entry and registration forms
+.swimclma-contact, .swimclma-registration {
+	max-width: none;
+	label { font-weight: 600; font-size: fs(small); }
+	input:not([type=checkbox], [type=radio]), select, textarea { @include scm-field; }
+	.sc-reg-check label, .sc-reg-radio { font-weight: 400; font-size: fs(small); }
+	input[type=checkbox], input[type=radio] { width: 1.15rem; height: 1.15rem; accent-color: c(primary); vertical-align: -0.2rem; }
+	button[type=submit], .sc-reg-next { @include scm-button; }
+	.sc-reg-back { @include scm-button(true); }
+	.sc-reg-notice--success { @include scm-pill(ok); display: block; border-radius: $radius-small; padding: 0.75rem 1rem; }
+	.sc-reg-notice--error { background: #FBE9E7; color: #8A1C12; border-radius: $radius-small; }
+}
+.c-register-card .swimclma-contact .sc-contact-grid { grid-template-columns: 1fr; }
+.c-layout__side .swimclma-contact .sc-contact-grid { grid-template-columns: 1fr; }
+
+.swimclma-registration {
+	.sc-reg-steps { gap: 0.5rem; margin-bottom: space(40);
+		li { background: c(surface); color: c(muted); border-radius: $radius-button; padding: 0.4rem 0.9rem; font-size: fs(small); }
+		.is-current { background: c(primary); color: c(on-primary); }
+		.is-done { background: c(tint); color: c(primary); }
+	}
+	legend { font-family: $font-heading; font-size: fs(x-large); font-weight: 800; }
+	.sc-reg-nav { border-top: 1px solid c(line); padding-top: space(40); margin-top: space(40); }
+	.sc-reg-count { color: c(muted); font-size: fs(small); }
+}
+
+// Fees on a phone: month and amount on one line, status and slip under them.
+@include down(small) {
+	.swimclma-account .sc-acc-table {
+		tbody, tr, td { display: block; }
+		tr { display: grid; grid-template-columns: 1fr auto; gap: 0.35rem 1rem; padding: 0.75rem 0; border-bottom: 1px solid c(line); }
+		tr:last-child { border-bottom: 0; }
+		td { padding: 0; border: 0; white-space: nowrap; }
+		td:nth-child(2), td:last-child { text-align: right; }
+	}
+}

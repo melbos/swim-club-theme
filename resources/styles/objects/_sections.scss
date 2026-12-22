@@ -1,0 +1,44 @@
+@use "../settings/tokens" as *;
+
+// Page sections: every pattern section is a full-width group with a b- class.
+.wp-block-group.alignfull[class*=" b-"],
+.wp-block-group.alignfull[class^="b-"] {
+	padding-top: space(70);
+	padding-bottom: space(70);
+}
+
+// Sections lie next to each other in full-width pages, without a gap.
+.c-main--flush > .wp-block-post-content > *,
+.c-main--flush > .wp-block-post-content > .alignfull + .alignfull {
+	margin-block-start: 0;
+}
+
+.c-main:not(.c-main--flush) {
+	padding-top: space(60);
+	padding-bottom: space(70);
+}
+
+.c-main--flush { padding: 0; }
+
+.c-main--flush > .wp-block-post-content > :not(.alignfull):first-child { margin-top: space(60); }
+
+.c-title-band {
+	padding-top: space(60);
+	padding-bottom: space(60);
+	margin-top: calc(-1 * #{space(60)});
+	margin-bottom: space(60);
+}
+
+// Sections use the wide size for their content; text sections (b-text) keep the reading width.
+.wp-block-group.alignfull[class*=" b-"]:not(.b-text) > :where(:not(.alignfull)),
+.wp-block-group.alignfull[class^="b-"]:not(.b-text) > :where(:not(.alignfull)) {
+	max-width: $wide;
+}
+
+.c-footer > :where(:not(.alignfull)),
+.c-header > :where(:not(.alignfull)) { max-width: $wide; }
+
+.b-text { padding-top: space(70); padding-bottom: space(40); }
+
+// Header, main and footer meet without the block gap.
+.wp-site-blocks > * + * { margin-block-start: 0; }

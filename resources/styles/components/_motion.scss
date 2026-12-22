@@ -1,0 +1,58 @@
+@use "../settings/tokens" as *;
+
+// Motion added by resources/scripts/components/motion.js. The script sets
+// .has-motion on <html> only when the visitor has not asked for reduced
+// motion, so without it (or without JavaScript) nothing is hidden.
+.has-motion {
+	.sc-reveal {
+		opacity: 0;
+		transform: translateY(1.75rem);
+		transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+		transition-delay: var(--sc-delay, 0ms);
+	}
+
+	.wp-block-image.sc-reveal, .c-photo-card.sc-reveal, .wp-block-cover.sc-reveal {
+		transform: translateY(1.75rem) scale(0.97);
+	}
+
+	.sc-reveal.is-visible {
+		opacity: 1;
+		transform: none;
+	}
+
+	// Cards lift a little on hover once they are in place.
+	:is(.c-prog-card, .c-photo-card, .wp-block-post .is-style-card, .sc-eq-card).is-visible {
+		transition: opacity 0.7s, transform 0.3s ease, box-shadow 0.3s ease;
+		transition-delay: 0ms;
+		&:hover { transform: translateY(-4px); }
+	}
+
+	:is(.c-bar, .sc-acc-bar, .sc-as-bar) > i, .sc-as-bar__fill {
+		transition: width 1.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+	}
+
+	// Page header: the text rises in when the page opens.
+	main :is(.wp-block-post-content, .c-main) > .wp-block-cover:first-child .wp-block-cover__inner-container > *,
+	main :is(.wp-block-post-content, .c-main) > .wp-block-group:first-child > .wp-block-cover .wp-block-cover__inner-container > *,
+	main :is(.wp-block-post-content, .c-main) > .b-plain-header:first-child > * {
+		opacity: 0;
+		transform: translateY(1rem);
+		transition: opacity 0.8s ease, transform 0.8s ease;
+	}
+	&.is-loaded {
+		main :is(.wp-block-post-content, .c-main) > .wp-block-cover:first-child .wp-block-cover__inner-container > *,
+		main :is(.wp-block-post-content, .c-main) > .wp-block-group:first-child > .wp-block-cover .wp-block-cover__inner-container > *,
+		main :is(.wp-block-post-content, .c-main) > .b-plain-header:first-child > * {
+			opacity: 1;
+			transform: none;
+		}
+		@for $i from 1 through 6 {
+			:is(main :is(.wp-block-post-content, .c-main) > .wp-block-cover:first-child .wp-block-cover__inner-container, main :is(.wp-block-post-content, .c-main) > .b-plain-header:first-child) > :nth-child(#{$i}) {
+				transition-delay: #{($i - 1) * 90}ms;
+			}
+		}
+	}
+}
+
+// The slider has its own motion.
+.has-motion .is-style-slider .sc-reveal { opacity: 1; transform: none; }

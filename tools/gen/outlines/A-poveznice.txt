@@ -1,0 +1,89 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Korisne poveznice"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/bazen.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Dokumenti"
+              "/ Korisne poveznice"
+            <h1.h>
+              "Korisne poveznice"
+            <p.lead>
+              "Savezi, bazeni i stranice koje roditelji i plivači najčešće trebaju."
+        <section.w.sec>
+          <div.grid>
+            <div.card>
+              <p.h>
+                "Savezi"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "Hrvatski plivački savez"
+                    <span.muted>
+                      "croswim.hr ↗"
+                <li>
+                  <a href="#">
+                    <span>
+                      "Rezultati HPS-a"
+                    <span.muted>
+                      "croswimspace.org ↗"
+                <li>
+                  <a href="#">
+                    <span>
+                      "LEN – Europski plivački savez"
+                    <span.muted>
+                      "len.eu ↗"
+                <li>
+                  <a href="#">
+                    <span>
+                      "World Aquatics"
+                    <span.muted>
+                      "worldaquatics.com ↗"
+            <div.card>
+              <p.h>
+                "Grad i bazeni"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "Gradski bazen"
+                    <span.muted>
+                      "[POVEZNICA] ↗"
+                <li>
+                  <a href="#">
+                    <span>
+                      "Sportska zajednica grada"
+                    <span.muted>
+                      "[POVEZNICA] ↗"
+                <li>
+                  <a href="#">
+                    <span>
+                      "Raspored javnog kupanja"
+                    <span.muted>
+                      "[POVEZNICA] ↗"
+            <div.card>
+              <p.h>
+                "Za roditelje"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "Liječnički pregled sportaša"
+                    <span.muted>
+                      "[POVEZNICA] ↗"
+                <li>
+                  <a href="#">
+                    <span>
+                      "Sigurnost djece u vodi"
+                    <span.muted>
+                      "[POVEZNICA] ↗"

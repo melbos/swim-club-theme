@@ -1,0 +1,115 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Novost"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <article>
+          <section.w>
+            <p.crumb>
+              <a href="#">
+                "Novosti"
+              "/"
+              <a href="#">
+                "Rezultati"
+            <h1.h>
+              "Medalje na državnom prvenstvu za kadete"
+            <p.muted>
+              "[DATUM] · [AUTOR] · 3 min čitanja"
+          <figure.w>
+            <img.img src="img/start-ledno.jpg" alt="Plivačice na startu leđnog">
+            <figcaption.muted>
+              "Start leđnog · foto Rico Shen, CC BY-SA 3.0 (privremena fotografija)"
+          <section.w>
+            <p>
+              "[BROJ] plivača kluba nastupilo je na Prvenstvu Hrvatske za kadete u [GRAD]. Osvojili su [BROJ] medalja i postavili [BROJ] osobnih rekorda."
+            <p>
+              "Ovdje ide tekst izvještaja kako ga piše trener ili tajnik kluba. Rezultati u tablici ispod ne prepisuju se ručno: dolaze iz baze Hrvatskog plivačkog saveza preko Swim Club Managera, pa se imena i vremena podudaraju sa službenim rezultatima."
+            <h2.h>
+              "Rezultati"
+            <div>
+              <table.tbl>
+                <thead>
+                  <tr>
+                    <th>
+                      "Plivač"
+                    <th>
+                      "Disciplina"
+                    <th>
+                      "Vrijeme"
+                    <th>
+                      "Mjesto"
+                <tbody>
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "100 m leđno"
+                    <td>
+                      "1:09,82"
+                    <td.h>
+                      "1."
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "200 m leptir"
+                    <td>
+                      "2:31,40"
+                    <td.h>
+                      "2."
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "50 m slobodno"
+                    <td>
+                      "0:28,15"
+                    <td.h>
+                      "3."
+            <blockquote>
+              "„Najviše nas veseli koliko je osobnih rekorda palo u leđnom.“"
+              <br>
+              <span.muted>
+                "[TRENER], trener kadeta"
+            <p>
+              "Sljedeće natjecanje je Zimsko prvenstvo Hrvatske, [DATUM]. Prijave idu preko roditeljskog računa."
+            <div>
+              <span.muted>
+                "Podijeli:"
+              <a href="#">
+                "Facebook"
+              <a href="#">
+                "WhatsApp"
+              <a href="#">
+                "Kopiraj poveznicu"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Još iz kategorije Rezultati"
+            <div.grid>
+              <a.card href="#">
+                <img.img src="img/leptir.jpg">
+                <span>
+                  <span.lbl>
+                    "Rezultati · [DATUM]"
+                  <span.h>
+                    "Uspješan vikend na međunarodnom mitingu"
+              <a.card href="#">
+                <img.img src="img/start.jpg">
+                <span>
+                  <span.lbl>
+                    "Rezultati · [DATUM]"
+                  <span.h>
+                    "Regionalno natjecanje za mlađe kadete"
+              <a.card href="#">
+                <img.img src="img/kraul.jpg">
+                <span>
+                  <span.lbl>
+                    "Rezultati · [DATUM]"
+                  <span.h>
+                    "Najplivač mjeseca – [MJESEC]"

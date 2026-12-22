@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "System fonts",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "System",
+					"slug": "body",
+					"fontFamily": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+				},
+				{
+					"name": "System (headings)",
+					"slug": "heading",
+					"fontFamily": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"textTransform": "none",
+					"letterSpacing": "-0.015em",
+					"fontWeight": "800"
+				}
+			}
+		}
+	}
+}

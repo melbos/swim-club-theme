@@ -1,0 +1,167 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Programi"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/kraul.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Programi"
+            <h1.h>
+              "Programi"
+            <p.lead>
+              "Od prvog susreta s vodom do natjecanja, i večernji termini za odrasle. Svaki program ima svoju stranicu s grupama, rasporedom, cijenom i upisom."
+        <section.w.sec>
+          <div.chips>
+            <a.chip.on href="#">
+              "Svi"
+            <a.chip href="#">
+              "Djeca 4–6"
+            <a.chip href="#">
+              "Djeca 6–14"
+            <a.chip href="#">
+              "Natjecatelji"
+            <a.chip href="#">
+              "Odrasli"
+            <a.chip href="#">
+              "Ljeto"
+          <div.grid>
+            <a.card href="#">
+              <img.img src="img/prsno.jpg">
+              <span>
+                <span.lbl>
+                  "4–6 godina"
+                <span.h>
+                  "Obuka neplivača"
+                <span>
+                  "Dvotjedni tečaj u plitkom bazenu: prilagodba na vodu, plutanje, prvi zaveslaji."
+                <span>
+                  <b>
+                    "[CIJENA] € / tečaj"
+                  <span.muted>
+                    "Sljedeći tečaj [DATUM]"
+            <a.card href="#">
+              <img.img src="img/kraul.jpg">
+              <span>
+                <span.lbl>
+                  "6–10 godina"
+                <span.h>
+                  "Škola plivanja"
+                <span>
+                  "Četiri tehnike kroz sezonu u malim grupama, dva do tri treninga tjedno."
+                <span>
+                  <b>
+                    "[CIJENA] € / mj."
+                  <span.muted>
+                    "[BROJ] slobodnih mjesta"
+            <a.card href="#">
+              <img.img src="img/leptir.jpg">
+              <span>
+                <span.lbl>
+                  "8–14 godina"
+                <span.h>
+                  "Usavršavanje"
+                <span>
+                  "Za djecu koja plivaju i žele više, bez obveze natjecanja."
+                <span>
+                  <b>
+                    "[CIJENA] € / mj."
+                  <span.muted>
+                    "[BROJ] slobodnih mjesta"
+            <a.card href="#">
+              <img.img src="img/start.jpg">
+              <span>
+                <span.lbl>
+                  "po pozivu trenera"
+                <span.h>
+                  "Natjecatelji"
+                <span>
+                  "Treninzi prema normama HPS-a, natjecanja i pripreme."
+                <span>
+                  <b>
+                    "[CIJENA] € / mj."
+                  <span.muted>
+                    "Probni trening uz dogovor"
+            <a.card href="#">
+              <img.img src="img/bazen.jpg">
+              <span>
+                <span.lbl>
+                  "odrasli"
+                <span.h>
+                  "Plivanje za odrasle"
+                <span>
+                  "Večernji termini za početnike i rekreativce, korekcija tehnike."
+                <span>
+                  <b>
+                    "[CIJENA] € / mj."
+                  <span.muted>
+                    "Upis cijele godine"
+            <a.card href="#">
+              <img.img src="img/maraton-2.jpg">
+              <span>
+                <span.lbl>
+                  "5–12 godina"
+                <span.h>
+                  "Ljetna škola"
+                <span>
+                  "Tečajevi po smjenama u srpnju i kolovozu, na moru i u bazenu."
+                <span>
+                  <b>
+                    "[CIJENA] € / smjena"
+                  <span.muted>
+                    "Prijave od [DATUM]"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Put plivača"
+            <p.lead>
+              "Trener predlaže prelazak u sljedeći program kad dijete svlada ciljeve. Roditelj to vidi u roditeljskom računu."
+            <ol.path>
+              <li>
+                <div>
+                  <span.h>
+                    "1"
+                  <span>
+                <p.h>
+                  "Obuka neplivača"
+              <li>
+                <div>
+                  <span.h>
+                    "2"
+                  <span>
+                <p.h>
+                  "Škola plivanja"
+              <li>
+                <div>
+                  <span.h>
+                    "3"
+                  <span>
+                <p.h>
+                  "Usavršavanje"
+              <li>
+                <div>
+                  <span.h>
+                    "4"
+                  <span>
+                <p.h>
+                  "Natjecatelji"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <h2.t2.h>
+                "Niste sigurni koji program?"
+              <p.lead>
+                "Dođite na besplatnu procjenu: trener pogleda dijete u vodi i predloži grupu. Termini su svake subote u 9:00."
+            <div>
+              <a.btn href="#">
+                "Prijava za procjenu"
+              <a.btn.ghost href="#">
+                "Pitajte nas"

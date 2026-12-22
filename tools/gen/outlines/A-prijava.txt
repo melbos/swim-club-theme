@@ -1,0 +1,42 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Prijava u račun"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.w.sec>
+          <div.row>
+            <div.main.card>
+              <h1.h>
+                "Roditeljski račun"
+              <p.lead>
+                "Članarine, dolasci, natjecanja i oprema vašeg djeteta."
+              <div>
+                <label.field>
+                  "E-pošta"
+                  <input type="email">
+                <label.field>
+                  "Lozinka"
+                  <input type="password">
+                <label.check>
+                  <input type="checkbox">
+                  "Zapamti me na ovom uređaju"
+                <a.btn href="#">
+                  "Prijava"
+                <div>
+                  <a href="#">
+                    "Zaboravljena lozinka?"
+                  <a href="#">
+                    "Nemam pristup"
+            <div>
+              <img src="img/kraul.jpg">
+              <span>
+              <div>
+                <p.h>
+                  "Nemate pristup?"
+                <p>
+                  "Pristup dobivate e-poštom kad trener potvrdi upis. Ako poruka nije stigla, pišite na [E-MAIL] s imenom djeteta."

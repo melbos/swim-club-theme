@@ -1,0 +1,215 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "O klubu"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/ledno.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ O klubu"
+            <h1.h>
+              "O klubu"
+            <p.lead>
+              "Plivački klub iz [GRAD] od [GODINA]. Učimo djecu plivati, vodimo ih do natjecanja i okupljamo odrasle koji vole more i bazen."
+        <section>
+          <div.w.grid>
+            <div>
+              <span.h>
+                "[BROJ]"
+              <span>
+                "članova"
+            <div>
+              <span.h>
+                "[BROJ]"
+              <span>
+                "licenciranih trenera"
+            <div>
+              <span.h>
+                "[BROJ]"
+              <span>
+                "medalja prošle sezone"
+            <div>
+              <span.h>
+                "[GODINA]"
+              <span>
+                "godina osnutka"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <h2.t2.h>
+                "Naša priča"
+              <p.lead>
+                "Ovdje ide kratka povijest kluba: tko ga je osnovao, prvi bazen, prve medalje i ljudi koji su ga gradili. Tekst piše klub, tema daje samo prostor i fotografiju."
+              <a href="#">
+                "Iz povijesti kluba →"
+            <img src="img/start-ledno.jpg">
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Treneri"
+            <p.lead>
+              "Fotografije trenera dodaje klub. Dok ih nema, tema prikazuje ovaj oblik."
+            <div.grid>
+              <div.card>
+                <div>
+                  <svg>
+                    <circle>
+                    <path>
+                <div>
+                  <p.h>
+                    "[TRENER]"
+                  <p>
+                    "Glavni trener"
+                  <p.muted>
+                    "Natjecatelji, kadeti"
+              <div.card>
+                <div>
+                  <svg>
+                    <circle>
+                    <path>
+                <div>
+                  <p.h>
+                    "[TRENER]"
+                  <p>
+                    "Trener"
+                  <p.muted>
+                    "Usavršavanje"
+              <div.card>
+                <div>
+                  <svg>
+                    <circle>
+                    <path>
+                <div>
+                  <p.h>
+                    "[TRENER]"
+                  <p>
+                    "Trenerica"
+                  <p.muted>
+                    "Škola plivanja"
+              <div.card>
+                <div>
+                  <svg>
+                    <circle>
+                    <path>
+                <div>
+                  <p.h>
+                    "[TRENER]"
+                  <p>
+                    "Trener"
+                  <p.muted>
+                    "Obuka neplivača, odrasli"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <h2.t2.h>
+                "Uprava"
+              <div>
+                <table.tbl>
+                  <tbody>
+                    <tr>
+                      <td.muted>
+                        "Predsjednik"
+                      <td>
+                        "[IME I PREZIME]"
+                    <tr>
+                      <td.muted>
+                        "Dopredsjednica"
+                      <td>
+                        "[IME I PREZIME]"
+                    <tr>
+                      <td.muted>
+                        "Tajnica"
+                      <td>
+                        "[IME I PREZIME]"
+                    <tr>
+                      <td.muted>
+                        "Blagajnik"
+                      <td>
+                        "[IME I PREZIME]"
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Bazeni"
+                <p>
+                  <b>
+                    "Mali bazen"
+                  <br>
+                  <span.muted>
+                    "[ADRESA BAZENA]"
+                <p>
+                  <b>
+                    "Bazen 50 m"
+                  <br>
+                  <span.muted>
+                    "[ADRESA BAZENA]"
+                <a href="#">
+                  "Otvori u kartama →"
+        <section>
+          <div.w.sec>
+            <div.row>
+              <div.main>
+                <h2.t2.h>
+                  "Kontakt"
+                <div.grid>
+                  <div>
+                    <b>
+                      "Ured kluba"
+                    <br>
+                    "[ADRESA KLUBA]"
+                    <br>
+                    "[RADNO VRIJEME]"
+                  <div>
+                    <b>
+                      "E-pošta i telefon"
+                    <br>
+                    "[E-MAIL]"
+                    <br>
+                    "[TELEFON]"
+                  <div>
+                    <b>
+                      "Podaci"
+                    <br>
+                    "OIB [OIB KLUBA]"
+                    <br>
+                    "IBAN [IBAN]"
+              <div>
+                <p.h>
+                  "Pišite nam"
+                <label.field>
+                  "Ime i prezime"
+                  <input type="text">
+                <label.field>
+                  "E-pošta"
+                  <input type="email">
+                <label.field>
+                  "Poruka"
+                  <textarea>
+                <label.check>
+                  <input type="checkbox">
+                  "Pristajem da klub koristi moje podatke samo za odgovor na ovu poruku."
+                <a.btn href="#">
+                  "Pošalji"
+        <section.w.sec>
+          <p.muted>
+            "Pokrovitelji i partneri"
+          <div>
+            <span>
+              "[POKROVITELJ 1]"
+            <span>
+              "[POKROVITELJ 2]"
+            <span>
+              "[POKROVITELJ 3]"
+            <span>
+              "[POKROVITELJ 4]"
+            <span>
+              "[POKROVITELJ 5]"
+            <span>
+              "[POKROVITELJ 6]"

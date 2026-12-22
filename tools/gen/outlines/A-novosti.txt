@@ -1,0 +1,118 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Novosti"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.w>
+          <p.crumb>
+            <a href="#">
+              "Početna"
+            "/ Novosti"
+          <div>
+            <h1.h>
+              "Novosti"
+            <label.field>
+              "Pretraži novosti"
+              <input type="search" placeholder="npr. maraton">
+          <div.chips>
+            <a.chip.on href="#">
+              "Sve"
+            <a.chip href="#">
+              "Rezultati"
+            <a.chip href="#">
+              "Obavijesti"
+            <a.chip href="#">
+              "Najplivač mjeseca"
+            <a.chip href="#">
+              "Događanja"
+            <a.chip href="#">
+              "Iz povijesti kluba"
+        <section.w>
+          <a href="#">
+            <img src="img/start-ledno.jpg" alt="Plivači na startu leđnog">
+            <span>
+            <span>
+              <span.pill>
+                "Rezultati · [DATUM]"
+              <span.h>
+                "Medalje na državnom prvenstvu za kadete"
+              <span>
+                "[BROJ] plivača, [BROJ] medalja i [BROJ] osobnih rekorda. Najbolji rezultat sezone u leđnom."
+        <section.w.sec>
+          <div.grid>
+            <a.card href="#">
+              <img.img src="img/leptir.jpg">
+              <span>
+                <span.lbl>
+                  "Rezultati · [DATUM]"
+                <span.h>
+                  "Uspješan vikend na međunarodnom mitingu"
+            <a.card href="#">
+              <img.img src="img/kraul.jpg">
+              <span>
+                <span.lbl>
+                  "Najplivač mjeseca · [DATUM]"
+                <span.h>
+                  "Najplivač mjeseca – [MJESEC]"
+            <a.card href="#">
+              <img.img src="img/blokovi.jpg">
+              <span>
+                <span.lbl>
+                  "Obavijesti · [DATUM]"
+                <span.h>
+                  "Skupština kluba – [DATUM]"
+            <a.card href="#">
+              <img.img src="img/maraton-2.jpg">
+              <span>
+                <span.lbl>
+                  "Događanja · [DATUM]"
+                <span.h>
+                  "Prijave za mini maraton su otvorene"
+            <a.card href="#">
+              <img.img src="img/prsno.jpg">
+              <span>
+                <span.lbl>
+                  "Obavijesti · [DATUM]"
+                <span.h>
+                  "Upisi u školu plivanja za drugo polugodište"
+            <a.card href="#">
+              <img.img src="img/bazen.jpg">
+              <span>
+                <span.lbl>
+                  "Obavijesti · [DATUM]"
+                <span.h>
+                  "Promjena termina zbog radova na bazenu"
+            <a.card href="#">
+              <img.img src="img/start.jpg">
+              <span>
+                <span.lbl>
+                  "Rezultati · [DATUM]"
+                <span.h>
+                  "Regionalno natjecanje za mlađe kadete"
+            <a.card href="#">
+              <img.img src="img/ledno.jpg">
+              <span>
+                <span.lbl>
+                  "Najplivač mjeseca · [DATUM]"
+                <span.h>
+                  "Najplivač mjeseca – [MJESEC]"
+          <nav aria-label="Stranice">
+            <a.chip.on href="#">
+              "1"
+            <a.chip href="#">
+              "2"
+            <a.chip href="#">
+              "3"
+            <span.chip>
+              "…"
+            <a.chip href="#">
+              "[BROJ]"
+            <a.chip href="#">
+              "Sljedeća →"
+          <p.muted>
+            "Stare objave bez kategorije prebačene su u prave kategorije pri prijenosu."

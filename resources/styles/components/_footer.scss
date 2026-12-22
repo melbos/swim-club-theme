@@ -1,0 +1,25 @@
+@use "../settings/tokens" as *;
+
+.c-footer {
+	padding-top: space(70);
+	padding-bottom: space(50);
+	margin-top: 0;
+	font-size: fs(small);
+
+	.wp-block-site-title { font-size: fs(x-large); margin: 0; }
+	.wp-block-site-title a { color: c(on-primary); }
+	.wp-block-site-tagline { color: c(highlight); }
+}
+
+.c-footer__heading {
+	font-size: fs(small);
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: c(highlight) !important;
+}
+
+.c-footer .is-style-links li { border-color: color-mix(in srgb, c(on-primary) 15%, transparent); }
+
+.c-footer .wp-block-separator { border-color: color-mix(in srgb, c(on-primary) 20%, transparent); opacity: 1; }
+
+.c-footer__bottom p { margin: 0; }

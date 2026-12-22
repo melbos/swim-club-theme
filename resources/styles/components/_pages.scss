@@ -1,0 +1,532 @@
+@use "../settings/tokens" as *;
+@use "../tools/mq" as *;
+
+// Components of the inner pages (programme, event, results, competitors, swimmer, gallery,
+// album, text page, parent account, sign in, join, search, 404). They follow the design canvas.
+
+// ---------- bands and headers ----------
+.wp-block-group.is-style-white { background: c(base); color: c(contrast); }
+
+.c-crumb {
+	margin: 0;
+	font-size: fs(small);
+	color: c(muted);
+	a { color: inherit; }
+	[aria-current] { opacity: 0.85; }
+	.wp-block-cover & { color: c(on-primary); opacity: 0.85; }
+}
+
+.wp-block-group.alignfull.b-plain-header {
+	padding-top: space(60);
+	padding-bottom: space(50);
+	> * { margin-block: 0 !important; }
+	> * + * { margin-block-start: space(30) !important; }
+	h1 { font-size: fs(xxx-large); line-height: 1; }
+}
+
+.wp-block-cover__inner-container > .c-page-header__content:has(.c-tiles) { max-width: 56rem; }
+
+// In-page links under a header.
+.wp-block-group.alignfull.b-chips {
+	padding-top: 0.75rem;
+	padding-bottom: 0.75rem;
+	background: c(base);
+	border-bottom: 1px solid c(line);
+	position: sticky;
+	top: 0;
+	z-index: 5;
+}
+
+.c-anchor, [id] { scroll-margin-top: 5rem; }
+
+// ---------- chips (list style) ----------
+.wp-block-list.is-style-chips {
+	list-style: none;
+	padding: 0;
+	margin-block: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	li { margin: 0; }
+	a {
+		display: inline-block;
+		padding: 0.55rem 0.9rem;
+		border: 1px solid c(line);
+		border-radius: 999px;
+		background: c(base);
+		color: c(contrast);
+		font-size: fs(small);
+		font-weight: 500;
+		text-decoration: none;
+		line-height: 1.2;
+	}
+	a:hover { border-color: c(primary); }
+	.is-current a { background: c(primary); border-color: c(primary); color: c(on-primary); font-weight: 600; }
+	.wp-block-cover & a { background: transparent; color: c(on-primary); border-color: currentColor; }
+}
+
+// ---------- key facts (tiles) ----------
+.c-tile {
+	background: c(surface);
+	border-radius: $radius-medium;
+	padding: 0.9rem 1rem;
+	> * { margin: 0 !important; }
+}
+
+.c-tile__label { font-size: 0.8125rem; color: c(muted); }
+
+.c-tile__value {
+	font-family: $font-heading;
+	font-size: 1.375rem;
+	font-weight: 800;
+	line-height: 1.2;
+	color: c(contrast);
+}
+
+.c-tiles--on-dark .c-tile {
+	background: color-mix(in srgb, c(on-primary) 12%, transparent);
+	.c-tile__label { color: c(on-primary); opacity: 0.85; }
+	.c-tile__value { color: c(on-primary); }
+}
+
+.wp-block-group.alignfull.b-tiles {
+	background: c(base);
+	padding-top: space(40);
+	padding-bottom: space(40);
+	border-bottom: 1px solid c(line);
+}
+
+// ---------- main column and sidebar ----------
+.wp-block-columns.c-layout { gap: space(60); align-items: flex-start; }
+
+.c-layout__main, .c-layout__side {
+	display: flex;
+	flex-direction: column;
+	gap: space(40);
+	min-width: 0;
+	> * { margin-block: 0 !important; }
+}
+
+.c-layout__side { gap: 1.25rem; }
+
+.c-layout--article .c-layout__main > :where(p, ul, ol, h2, h3) { max-width: 70ch; }
+
+.c-note-card { background: c(tint); border-color: transparent; }
+
+// ---------- status labels ----------
+p.is-style-pill.c-status--ok, .c-badge--ok { background: #E5F4EA; color: #1E6B3A; }
+p.is-style-pill.c-status--warn, .c-badge--warn { background: c(accent-tint); color: c(accent-text); }
+p.is-style-pill.c-status--info, .c-badge--info { background: c(tint); color: c(primary); }
+
+.c-badge {
+	display: inline-block;
+	padding: 0.25em 0.7em;
+	border-radius: $radius-button;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+// ---------- programme ----------
+.c-group-card__head { gap: 0.5rem; h3 { margin: 0; } }
+
+.wp-block-details.is-style-faq.c-group-card__list {
+	border: 0;
+	padding: 0.25rem 0 0;
+	summary { font-size: fs(small); font-weight: 600; color: c(link); justify-content: flex-start; }
+	summary::after { content: "▾"; }
+	&[open] summary::after { content: "▴"; }
+	> :not(summary) { font-size: fs(small); }
+}
+
+.wp-block-table.c-price-table {
+	table { min-width: 0; font-size: fs(medium); }
+	td:last-child { text-align: right; font-weight: 700; }
+	tbody tr:hover { background: transparent; }
+	td:first-child { font-weight: 400; }
+}
+
+.wp-block-list.is-style-steps.c-steps--stacked {
+	@include up(large) {
+		grid-auto-flow: row;
+		li { padding: 0 0 0 3.5rem; }
+		li:not(:last-child)::after {
+			left: calc(1.25rem - 1px);
+			right: auto;
+			top: 2.5rem;
+			bottom: calc(-1 * #{space(50)});
+			border-top: 0;
+			border-left: 2px dashed c(line);
+		}
+	}
+}
+
+.c-join-col { display: flex; flex-direction: column; gap: space(40); > * { margin-block: 0 !important; } }
+
+// ---------- event ----------
+.wp-block-list.is-style-timeline {
+	list-style: none;
+	padding: 0;
+	margin-block: 0;
+	border-top: 1px solid c(line);
+	li {
+		display: grid;
+		grid-template-columns: 5rem 1fr;
+		gap: 0.15rem 1rem;
+		padding: 0.9rem 0;
+		border-bottom: 1px solid c(line);
+	}
+	strong { grid-row: span 2; font-family: $font-heading; font-size: fs(large); font-weight: 800; color: c(link); }
+	.c-muted { grid-column: 2; font-size: fs(small); }
+}
+
+.c-course__distance {
+	margin: 0;
+	font-family: $font-heading;
+	font-size: fs(xx-large);
+	font-weight: 800;
+	line-height: 1;
+	color: c(link);
+}
+
+.c-course h3 { margin: 0; }
+
+.c-sponsor-strip { align-items: center; gap: 1rem; margin-top: space(50) !important; }
+.c-logo-box.c-logo-box--small { min-height: 3.5rem; min-width: 8rem; padding: 0 1rem; font-size: fs(small); }
+
+// Photo card: a small cover with a label and a linked title; the whole card is the link.
+.wp-block-cover.c-photo-card {
+	position: relative;
+	border-radius: $radius-medium;
+	overflow: hidden;
+	align-items: flex-end;
+	padding: space(40);
+	h3 { margin: 0; font-size: fs(x-large); }
+	h3 a { color: c(on-primary); text-decoration: none; }
+	h3 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+	h3 a:focus-visible { outline: none; }
+	&:has(a:focus-visible) { outline: 3px solid c(highlight); outline-offset: 3px; }
+	img { transition: transform 0.3s ease; }
+	&:hover img { transform: scale(1.04); }
+}
+
+.c-photo-card__label { margin: 0 0 0.25rem; font-size: fs(small); font-weight: 600; color: c(highlight); }
+
+// ---------- results ----------
+.c-results { border-top: 1px solid c(line); }
+
+.c-result {
+	display: grid;
+	grid-template-columns: 9rem 1fr auto;
+	gap: 0.25rem 1.25rem;
+	align-items: center;
+	padding: 1rem 0;
+	border-bottom: 1px solid c(line);
+	> * { margin: 0 !important; }
+	h3 { margin: 0; }
+	h3 a { color: c(contrast); text-decoration: none; }
+	h3 a:hover { color: c(link); text-decoration: underline; }
+	@include down(medium) { grid-template-columns: 1fr; }
+}
+
+.c-result__date { font-size: fs(small); color: c(muted); }
+.c-result__title .c-muted { font-size: fs(small); margin: 0.15rem 0 0; }
+.c-result__stats { font-weight: 700; font-size: fs(small); white-space: nowrap; }
+
+// ---------- competitors and swimmer ----------
+.c-filter { gap: 1rem; margin-bottom: space(50) !important; }
+
+.c-squad {
+	margin-top: space(60) !important;
+	h2 { margin-bottom: space(40); }
+	h2 .c-muted { font-weight: 400; font-size: 0.55em; }
+}
+
+.wp-block-group.is-style-card.c-person-card {
+	position: relative;
+	flex-direction: row;
+	align-items: center;
+	gap: 1rem;
+	padding: 1rem 1.25rem;
+	h3 { margin: 0; }
+	h3 a { color: c(contrast); text-decoration: none; }
+	h3 a::after { content: ""; position: absolute; inset: 0; }
+	&:hover { border-color: c(link); }
+	.c-muted { margin: 0.15rem 0 0; font-size: fs(small); }
+}
+
+// A neutral outline for people without a photo (no photo without consent).
+.c-avatar--silhouette {
+	flex: 0 0 auto;
+	width: 3.5rem;
+	height: 3.5rem;
+	border-radius: 50%;
+	background:
+		radial-gradient(circle at 50% 38%, c(highlight) 0 22%, transparent 23%),
+		radial-gradient(ellipse 60% 40% at 50% 100%, c(highlight) 0 98%, transparent 100%),
+		c(tint);
+}
+
+.c-profile-meta { gap: 1rem; align-items: center; .c-avatar--silhouette { width: 4.5rem; height: 4.5rem; } }
+
+// Bars: attendance by month, progress over seasons.
+.c-bars { display: flex; flex-direction: column; gap: 0.6rem; }
+
+.c-bar-row {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	font-size: fs(small);
+}
+
+.c-bar-row__label { flex: 0 0 6rem; color: c(muted); }
+.c-bar-row__label:empty { display: none; }
+.c-bar-row__value { flex: 0 0 4.5rem; text-align: right; }
+
+.c-bar {
+	flex: 1;
+	height: 10px;
+	border-radius: 5px;
+	background: c(line);
+	overflow: hidden;
+	i { display: block; height: 100%; background: c(link); border-radius: inherit; }
+}
+
+// ---------- gallery and album ----------
+.b-album .wp-block-gallery { gap: 0.75rem; }
+.b-album .wp-block-gallery img, .b-photos .wp-block-gallery img { border-radius: $radius-small; }
+.c-album-nav { margin-top: space(50) !important; }
+
+// ---------- parent account ----------
+.wp-block-group.alignfull.b-account-header { padding-bottom: space(30); }
+
+.c-account-card .c-tile__value { font-size: fs(x-large); }
+.wp-block-group.is-style-card.c-account-card--due { background: c(accent-tint); border-color: c(accent); }
+.c-account-card .wp-block-buttons { margin-top: auto !important; }
+
+.b-account > .wp-block-group + .wp-block-columns { margin-top: space(50); }
+.c-consent li { justify-content: flex-start; }
+
+// ---------- forms: sign in, search, join ----------
+:where(.c-login-form, .c-form-card, .b-search-box, .b-plain-header, .c-layout__side) {
+	:where(input[type="text"], input[type="email"], input[type="password"], input[type="search"], input[type="tel"], input[type="date"], select, textarea) {
+		width: 100%;
+		box-sizing: border-box;
+		font: inherit;
+		font-size: 1rem;
+		padding: 0.75rem 0.9rem;
+		border: 1px solid c(line);
+		border-radius: $radius-small;
+		background: c(base);
+		color: c(contrast);
+	}
+}
+
+.c-login-form {
+	form { display: flex; flex-direction: column; gap: 1rem; }
+	p { margin: 0; }
+	label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+	.login-remember label { display: flex; gap: 0.6rem; align-items: center; font-weight: 400; }
+	.login-remember input { width: 1.2rem; height: 1.2rem; accent-color: c(primary); }
+	.button, [type="submit"] {
+		background: c(accent);
+		color: c(on-accent);
+		border: 0;
+		border-radius: $radius-button;
+		padding: 0.85em 1.6em;
+		font: inherit;
+		font-weight: 700;
+		cursor: pointer;
+		&:hover { background: c(primary); color: c(on-primary); }
+	}
+}
+
+.wp-block-group.is-style-card.c-login-card, .wp-block-group.is-style-card.c-form-card { padding: space(60); gap: space(40); }
+.c-login-links { font-size: fs(small); }
+.wp-block-cover.c-login-photo { border-radius: $radius-large; overflow: hidden; height: 100%; align-items: flex-end; padding: space(50); }
+.wp-block-columns:has(.c-login-photo) { align-items: stretch; }
+
+.wp-block-list.c-form-steps {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	li {
+		padding: 0.35em 0.9em;
+		border-radius: $radius-button;
+		background: c(surface);
+		font-size: fs(small);
+		font-weight: 600;
+		color: c(muted);
+	}
+	li:first-child { background: #E5F4EA; color: #1E6B3A; }
+}
+
+.c-form-placeholder { border: 2px dashed c(line); border-radius: $radius-medium; padding: space(50); }
+
+// ---------- search and 404 ----------
+.wp-block-group.alignfull.b-search-box { padding-top: space(50); background: c(base); }
+.b-search-box .wp-block-search, .b-plain-header .wp-block-search { max-width: 40rem; }
+
+.c-search-count { font-size: fs(medium); font-weight: 400; color: c(muted); }
+
+.wp-block-group.alignfull.b-search-results { padding-top: 0; }
+
+.c-search-list {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	padding: 0;
+	list-style: none;
+}
+
+.wp-block-group.is-style-card.c-search-item {
+	padding: space(50);
+	h2 { margin: 0; }
+	h2 a { color: c(contrast); text-decoration: none; }
+	h2 a:hover { color: c(link); text-decoration: underline; }
+}
+
+.c-main--404 .c-page-header .wp-block-buttons { margin-top: space(20) !important; }
+
+// Swimmer profile: the header is a white band, as in the design, so the key-fact tiles stand out.
+.wp-block-group.alignfull.b-profile-header { background: c(base); border-bottom: 1px solid c(line); }
+
+// ---------- programmes list ----------
+.c-label { margin: 0; font-size: 0.8125rem; font-weight: 600; color: c(link); }
+.c-prog-card { position: relative; }
+.c-prog-card h3 a::after { content: ""; position: absolute; inset: 0; }
+.c-prog-card:hover { border-color: c(link); }
+.c-prog-card__foot { margin-top: auto !important; padding-top: 0.75rem; border-top: 1px solid c(line); gap: 0.5rem; > * { margin: 0; } }
+
+// ---------- weekly schedule ----------
+.c-week__head { gap: 0.75rem; h2 { margin: 0; } }
+.c-day {
+	background: c(surface);
+	border-radius: $radius-medium;
+	padding: 0.9rem;
+	h3 { margin: 0 0 0.5rem; }
+}
+.c-day__list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+	font-size: fs(small);
+	li { background: c(base); border-radius: $radius-small; padding: 0.45rem 0.6rem; border-left: 3px solid c(highlight); }
+	strong { display: block; font-family: $font-heading; color: c(link); }
+}
+.b-groups-table .wp-block-table { margin-block: space(40) !important; }
+
+// ---------- competition calendar ----------
+.c-cal-head { gap: 1rem; h2 { margin: 0; } }
+.c-cal-list { border-top: 1px solid c(line); }
+.c-cal {
+	display: grid;
+	grid-template-columns: 4rem 1fr auto auto;
+	gap: 0.5rem 1.25rem;
+	align-items: center;
+	padding: 1rem 0;
+	border-bottom: 1px solid c(line);
+	> * { margin: 0 !important; }
+	h3 { margin: 0; }
+	h3 a { color: c(contrast); text-decoration: none; }
+	h3 a:hover { color: c(link); text-decoration: underline; }
+	@include down(medium) { grid-template-columns: 4rem 1fr; .c-muted:not(.c-cal__title *), p.is-style-pill { grid-column: 2; } }
+}
+.c-date { text-align: center; background: c(tint); border-radius: $radius-medium; padding: 0.4rem 0; }
+.c-date__day { margin: 0; font-family: $font-heading; font-size: fs(x-large); font-weight: 800; line-height: 1; color: c(primary); }
+.c-date__month { margin: 0; font-size: 0.75rem; text-transform: uppercase; color: c(muted); }
+.c-results-head { gap: 0.5rem 1rem; h2 { margin: 0; } }
+.b-latest-results .wp-block-table { margin-block: space(40) !important; }
+
+// ---------- about ----------
+.c-tile--figure { background: transparent; padding: 0; .c-tile__value { font-size: fs(xx-large); color: c(link); } }
+.wp-block-group.is-style-card.c-coach { align-items: flex-start; h3, p { margin: 0; } .c-avatar--silhouette { width: 4.5rem; height: 4.5rem; } }
+.c-layout--board { margin-top: space(60) !important; }
+.c-board table { min-width: 0; }
+.c-board td:first-child { font-weight: 400; width: 40%; }
+
+// ---------- parents ----------
+.c-step-card__n {
+	margin: 0;
+	width: 2.5rem;
+	height: 2.5rem;
+	display: grid;
+	place-items: center;
+	border-radius: 50%;
+	background: c(highlight);
+	color: c(primary);
+	font-weight: 800;
+}
+.c-step-card h3 { margin: 0; }
+
+// ---------- documents and sponsors ----------
+.c-doc-type {
+	display: inline-block;
+	min-width: 2.6rem;
+	margin-right: 0.5rem;
+	padding: 0.15em 0.4em;
+	border-radius: $radius-small;
+	background: c(tint);
+	color: c(primary);
+	font-size: 0.7rem;
+	font-weight: 800;
+	text-align: center;
+}
+.c-docs li { justify-content: flex-start; align-items: baseline; }
+.c-docs li .c-muted { margin-left: auto; }
+.b-documents > .is-style-card { margin-top: space(50) !important; }
+.c-docs-note { gap: 1rem; > p { margin: 0; flex: 1 1 24rem; } }
+.c-logo-box.c-logo-box--large { min-height: 9rem; }
+.b-sponsor-logos h3 { margin-top: space(60) !important; }
+.c-search--on-dark .wp-block-search__label { color: c(on-primary); }
+
+// ---------- news list and post ----------
+.c-news-head { gap: 1rem; h1 { margin: 0; } .wp-block-search { flex: 0 1 24rem; } }
+
+.wp-block-categories.c-category-chips {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	li { margin: 0; }
+	a {
+		display: inline-block;
+		padding: 0.55rem 0.9rem;
+		border: 1px solid c(line);
+		border-radius: 999px;
+		background: c(base);
+		color: c(contrast);
+		font-size: fs(small);
+		text-decoration: none;
+	}
+	a:hover { border-color: c(primary); }
+	.current-cat a { background: c(primary); border-color: c(primary); color: c(on-primary); }
+}
+
+.wp-block-group.alignfull.b-news-list { padding-top: space(40); }
+
+// The newest post on the first page is shown large, photo beside the text.
+.c-news-grid > li:first-child {
+	@include up(medium) {
+		grid-column: 1 / -1;
+		.c-card { flex-direction: row; }
+		.wp-block-post-featured-image { flex: 0 0 58%; margin: 0; }
+		.wp-block-post-featured-image img { height: 100%; aspect-ratio: auto !important; }
+		.c-card__body { justify-content: center; padding: space(60); }
+		h2 { font-size: fs(xx-large); }
+	}
+}
+
+.c-card .c-label a { text-decoration: none; color: c(link); }
+.c-crumb-row { gap: 0.3rem; > * { margin: 0; } }
+.c-crumb-row .wp-block-post-terms a { color: inherit; }
+.c-article__image img { border-radius: $radius-large; }
+.wp-block-group.alignfull.b-more-news { margin-top: space(70); }

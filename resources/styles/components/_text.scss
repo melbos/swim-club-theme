@@ -1,0 +1,32 @@
+@use "../settings/tokens" as *;
+@use "../tools/mq" as *;
+
+.c-eyebrow {
+	margin: 0;
+	font-size: fs(small);
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: c(link);
+}
+
+.c-lead { font-size: fs(large); color: c(muted); max-width: 46rem; }
+
+.c-muted { color: c(muted); }
+
+.c-note { color: c(muted); }
+
+.c-more a { font-weight: 700; text-decoration: none; }
+.c-more a:hover { text-decoration: underline; }
+
+.c-section-head { margin-bottom: space(60); gap: space(40); }
+.c-section-head__text { gap: space(20); }
+.c-section-head h2 { margin: 0; }
+.c-section-head .c-lead { margin: 0; }
+
+// On dark and accent bands and on photos, text takes the colour of the band.
+.is-style-dark, .wp-block-cover, .is-style-accent {
+	.c-lead, .c-muted, .c-note, .c-eyebrow { color: inherit; }
+}
+
+.is-style-dark .c-eyebrow, .wp-block-cover .c-eyebrow { color: c(highlight); }

@@ -1,0 +1,12 @@
+#!/bin/sh
+# Builds the theme and packs it for upload to WordPress.org: ../swim-club-theme-dist/swim-club.zip
+# (outside the theme folder, so Theme Check on the working copy does not find a zip in the theme).
+# The SCSS and JS sources stay in the zip, as the theme directory asks for the source of built files.
+set -e
+cd "$(dirname "$0")/.."
+bin/build
+OUT=../swim-club-theme-dist
+mkdir -p "$OUT" && rm -rf "$OUT/swim-club" "$OUT/swim-club.zip" && mkdir -p "$OUT/swim-club"
+rsync -a --exclude '.git' --exclude '.gitignore' --exclude '.DS_Store' --exclude 'README.md' --exclude 'tools' --exclude 'docs' ./ "$OUT/swim-club/"
+(cd "$OUT" && zip -qr swim-club.zip swim-club && rm -rf swim-club)
+ls -la "$OUT/swim-club.zip"

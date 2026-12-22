@@ -1,0 +1,29 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Stranica nije pronađena"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/bazen.jpg">
+          <div.w>
+            <p.crumb>
+              "Greška 404"
+            <h1.h>
+              "Ova staza je prazna."
+            <p.lead>
+              "Stranica koju tražite ne postoji ili je premještena. Stari PDF-ovi rasporeda zamijenjeni su stranicom Raspored."
+            <div>
+              <a.btn href="#">
+                "Na početnu"
+              <a.btn.ghost href="#">
+                "Raspored"
+              <a.btn.ghost href="#">
+                "Novosti"
+            <label.field>
+              "Pretraži stranicu"
+              <input type="search">

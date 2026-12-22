@@ -1,0 +1,214 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Rezultati"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/start.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Natjecanja"
+              "/ Rezultati"
+            <h1.h>
+              "Rezultati"
+            <p.lead>
+              "Svi rezultati kluba po sezonama i natjecanjima, i klupski rekordi. Uvoze se iz baze Hrvatskog plivačkog saveza; ništa se ne prepisuje ručno."
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <div>
+                <h2.t2.h>
+                  "Natjecanja"
+                <label.field>
+                  "Sezona"
+                  <select>
+                    <option>
+                      "2026/27"
+                    <option>
+                      "2025/26"
+                    <option>
+                      "2024/25"
+              <div>
+                <a href="#">
+                  <span.muted>
+                    "[DATUM]"
+                  <span>
+                    <span.h>
+                      "Prvenstvo regije za dobne kategorije"
+                    <span.muted>
+                      "[GRAD] · 50 m"
+                  <span>
+                    "[BROJ] plivača · [BROJ] medalja"
+                  <span>
+                    "→"
+                <a href="#">
+                  <span.muted>
+                    "[DATUM]"
+                  <span>
+                    <span.h>
+                      "Prvenstvo Hrvatske za kadete"
+                    <span.muted>
+                      "[GRAD] · 50 m"
+                  <span>
+                    "[BROJ] plivača · [BROJ] medalja"
+                  <span>
+                    "→"
+                <a href="#">
+                  <span.muted>
+                    "[DATUM]"
+                  <span>
+                    <span.h>
+                      "Miting rekorda"
+                    <span.muted>
+                      "[GRAD] · 25 m"
+                  <span>
+                    "[BROJ] plivača · [BROJ] medalja"
+                  <span>
+                    "→"
+                <a href="#">
+                  <span.muted>
+                    "[DATUM]"
+                  <span>
+                    <span.h>
+                      "Kup Istre"
+                    <span.muted>
+                      "[GRAD] · 25 m"
+                  <span>
+                    "[BROJ] plivača · [BROJ] medalja"
+                  <span>
+                    "→"
+                <a href="#">
+                  <span.muted>
+                    "[DATUM]"
+                  <span>
+                    <span.h>
+                      "Miting kluba PK Bonaca"
+                    <span.muted>
+                      "domaći bazen · 25 m"
+                  <span>
+                    "[BROJ] plivača · [BROJ] medalja"
+                  <span>
+                    "→"
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Sezona 2026/27"
+                <div.grid>
+                  <div.fact>
+                    <span>
+                      "Natjecanja"
+                    <b>
+                      "[BROJ]"
+                  <div.fact>
+                    <span>
+                      "Medalje"
+                    <b>
+                      "[BROJ]"
+                  <div.fact>
+                    <span>
+                      "Osobni rekordi"
+                    <b>
+                      "[BROJ]"
+                  <div.fact>
+                    <span>
+                      "Norme za PH"
+                    <b>
+                      "[BROJ]"
+              <div.card>
+                <p.h>
+                  "Traži plivača"
+                <label.field>
+                  "Ime ili prezime"
+                  <input type="search">
+                <a href="#">
+                  "Naši natjecatelji →"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Klupski rekordi"
+            <div.chips>
+              <a.chip.on href="#">
+                "Bazen 50 m"
+              <a.chip href="#">
+                "Bazen 25 m"
+              <a.chip href="#">
+                "Apsolutni"
+              <a.chip href="#">
+                "Kadeti"
+              <a.chip href="#">
+                "Mlađi kadeti"
+            <div>
+              <table.tbl>
+                <thead>
+                  <tr>
+                    <th>
+                      "Disciplina"
+                    <th>
+                    <th>
+                      "Vrijeme"
+                    <th>
+                      "Plivač"
+                    <th>
+                      "Godina"
+                <tbody>
+                  <tr>
+                    <td>
+                      "50 m slobodno"
+                    <td>
+                      "M"
+                    <td>
+                      "0:24,12"
+                    <td>
+                      "[IME I PREZIME]"
+                    <td.muted>
+                      "[GODINA]"
+                  <tr>
+                    <td>
+                      "100 m leđno"
+                    <td>
+                      "Ž"
+                    <td>
+                      "1:04,90"
+                    <td>
+                      "[IME I PREZIME]"
+                    <td.muted>
+                      "[GODINA]"
+                  <tr>
+                    <td>
+                      "200 m prsno"
+                    <td>
+                      "M"
+                    <td>
+                      "2:28,33"
+                    <td>
+                      "[IME I PREZIME]"
+                    <td.muted>
+                      "[GODINA]"
+                  <tr>
+                    <td>
+                      "100 m leptir"
+                    <td>
+                      "Ž"
+                    <td>
+                      "1:05,47"
+                    <td>
+                      "[IME I PREZIME]"
+                    <td.muted>
+                      "[GODINA]"
+                  <tr>
+                    <td>
+                      "400 m mješovito"
+                    <td>
+                      "M"
+                    <td>
+                      "4:49,02"
+                    <td>
+                      "[IME I PREZIME]"
+                    <td.muted>
+                      "[GODINA]"

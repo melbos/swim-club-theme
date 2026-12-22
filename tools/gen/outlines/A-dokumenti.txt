@@ -1,0 +1,182 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Dokumenti"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/blokovi.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Dokumenti"
+            <h1.h>
+              "Dokumenti"
+            <p.lead>
+              "Uvijek samo zadnja verzija. Starije verzije ostaju u arhivi, a obrasci koji se mogu ispuniti online više nisu PDF."
+            <label.field>
+              "Pretraži dokumente"
+              <input type="search" placeholder="npr. članarina">
+        <section.w.sec>
+          <div.grid>
+            <div.card>
+              <p.h>
+                "Klub"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Statut kluba"
+                    <span.muted>
+                      "PDF · 2024."
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Odluka o članarini [SEZONA]"
+                    <span.muted>
+                      "PDF · [DATUM]"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Izvješće o radu [GODINA]"
+                    <span.muted>
+                      "PDF"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Financijsko izvješće [GODINA]"
+                    <span.muted>
+                      "PDF"
+                <li>
+                  <a href="#">
+                    <span>
+                      "WEB"
+                    <span>
+                      "Politika privatnosti"
+                    <span.muted>
+                      "stranica"
+            <div.card>
+              <p.h>
+                "Za roditelje"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "OBR"
+                    <span>
+                      "Pristupnica (online)"
+                    <span.muted>
+                      "obrazac"
+                <li>
+                  <a href="#">
+                    <span>
+                      "OBR"
+                    <span>
+                      "Privola za fotografiranje"
+                    <span.muted>
+                      "obrazac"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Liječnička potvrda – upute"
+                    <span.muted>
+                      "PDF"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Kućni red bazena"
+                    <span.muted>
+                      "PDF"
+            <div.card>
+              <p.h>
+                "Natjecanja"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Norme za prvenstva Hrvatske [SEZONA]"
+                    <span.muted>
+                      "PDF · HPS"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Pravilnik o natjecanjima"
+                    <span.muted>
+                      "PDF"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "FINA bodovi"
+                    <span.muted>
+                      "PDF"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Sufinanciranje priprema"
+                    <span.muted>
+                      "PDF"
+            <div.card>
+              <p.h>
+                "Treneri i uprava"
+              <ul>
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Plan i program rada"
+                    <span.muted>
+                      "PDF"
+                <li>
+                  <a href="#">
+                    <span>
+                      "PDF"
+                    <span>
+                      "Zapisnici skupštine"
+                    <span.muted>
+                      "PDF · arhiva"
+                <li>
+                  <a href="#">
+                    <span>
+                      "DOCX"
+                    <span>
+                      "Ugovor o volontiranju"
+                    <span.muted>
+                      "DOCX"
+          <div.card>
+            <span>
+              <b>
+                "Gdje su popisi grupa i raspored?"
+              <br>
+              <span>
+                "Više nisu PDF:"
+                <a href="#">
+                  "raspored"
+                "i popisi grupa su na stranici i uvijek aktualni."
+            <a.btn.ghost href="#">
+              "Raspored"

@@ -1,0 +1,142 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Za roditelje"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/prsno.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Za roditelje"
+            <h1.h>
+              "Za roditelje"
+            <p.lead>
+              "Sve na jednom mjestu: kada je trening, kako platiti članarinu, što ponijeti i kako prijaviti dijete na natjecanje."
+        <section.w.sec>
+          <div.grid>
+            <a.card href="#">
+              <span>
+                <svg>
+                  <path>
+              <span>
+                <span>
+                  "Kada je trening?"
+                <span.muted>
+                  "Raspored svih grupa"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <path>
+              <span>
+                <span>
+                  "Upis djeteta"
+                <span.muted>
+                  "Programi po uzrastu"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <path>
+              <span>
+                <span>
+                  "Članarina i uplatnica"
+                <span.muted>
+                  "Plaćanje barkodom"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <path>
+              <span>
+                <span>
+                  "Natjecanja"
+                <span.muted>
+                  "Kalendar i prijave"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Prvi dan na bazenu"
+            <ol>
+              <li.card>
+                <span.h>
+                  "1"
+                <p>
+                  "Dođite 15 minuta ranije"
+                <p.muted>
+                  "Ulaz za klub je s južne strane, svlačionice lijevo."
+              <li.card>
+                <span.h>
+                  "2"
+                <p>
+                  "Trener preuzima dijete"
+                <p.muted>
+                  "Na rubu bazena, uz popis grupe na tabletu."
+              <li.card>
+                <span.h>
+                  "3"
+                <p>
+                  "Roditelji na tribini"
+                <p.muted>
+                  "Trening traje 45 minuta, tribina je otvorena."
+              <li.card>
+                <span.h>
+                  "4"
+                <p>
+                  "Nakon treninga"
+                <p.muted>
+                  "Tuširanje i sušenje kose prije izlaska, osobito zimi."
+        <section>
+          <div.w.sec>
+            <div>
+              <h2.t2.h>
+                "Roditeljski račun"
+              <p>
+                "Članarine i uplatnice, dolasci, prijave na natjecanja, narudžba opreme i privole. Pristup dobivate e-poštom nakon upisa."
+              <div>
+                <a.btn href="#">
+                  "Prijava u račun"
+                <a.btn.ghost href="#">
+                  "Nemam pristup"
+            <img src="img/kraul.jpg">
+        <section.w.sec>
+          <div>
+            <h2.t2.h>
+              "Česta pitanja"
+            <p.lead>
+              "Ne nalazite odgovor? Pišite na [E-MAIL]."
+          <div>
+            <details>
+              <summary>
+                "Što dijete treba ponijeti?"
+              <p>
+                "Kupaći kostim, kapicu, naočale, ručnik, papuče i bočicu vode."
+            <details>
+              <summary>
+                "Kako dobivam uplatnicu?"
+              <p>
+                "Početkom mjeseca e-poštom i u roditeljskom računu, s barkodom za plaćanje mobilnim bankarstvom."
+            <details>
+              <summary>
+                "Ima li popusta za drugo dijete?"
+              <p>
+                "Da, prema odluci o članarini za tekuću sezonu."
+            <details>
+              <summary>
+                "Što ako dijete propusti trening?"
+              <p>
+                "Javite treneru; trening se može nadoknaditi u drugoj grupi istog programa ako ima mjesta."
+            <details>
+              <summary>
+                "Treba li liječnička potvrda?"
+              <p>
+                "Za natjecatelje da, jednom godišnje. Za školu plivanja dovoljna je izjava roditelja pri upisu."
+            <details>
+              <summary>
+                "Mogu li gledati trening?"
+              <p>
+                "S tribine da; u svlačionicu i uz bazen ulaze samo djeca i treneri."

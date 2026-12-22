@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+
+
+# This Mac's WP-CLI wrapper (see tools/bin/wp.example)
+tools/bin/wp

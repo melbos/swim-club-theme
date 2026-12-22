@@ -1,0 +1,88 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Rezultati pretrage"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.w>
+          <h1.h>
+            "Rezultati pretrage"
+          <label.field>
+            "Pretraži stranicu"
+            <input type="search">
+          <p.muted>
+            "[BROJ] rezultata za „upis“"
+          <div.chips>
+            <a.chip.on href="#">
+              "Sve"
+            <a.chip href="#">
+              "Stranice"
+            <a.chip href="#">
+              "Novosti"
+            <a.chip href="#">
+              "Dokumenti"
+            <a.chip href="#">
+              "Događanja"
+        <section.w.sec>
+          <div>
+            <a href="#">
+              <span.lbl>
+                "Stranica"
+              <span.h>
+                "Škola plivanja"
+              <span>
+                "Za djecu od 6 do 10 godina … četiri tehnike kroz sezonu,"
+                <mark>
+                  "upis"
+                "u grupe ŠP 1–3."
+            <a href="#">
+              <span.lbl>
+                "Novost"
+              <span.h>
+                "Upisi u školu plivanja za drugo polugodište"
+              <span>
+                "[DATUM] · Otvoreni su"
+                <mark>
+                  "upisi"
+                "u grupe ŠP 1 i ŠP 3 …"
+            <a href="#">
+              <span.lbl>
+                "Dokument"
+              <span.h>
+                "Odluka o članarini [SEZONA]"
+              <span>
+                "PDF ·"
+                <mark>
+                  "upisnina"
+                "i mjesečna članarina po programima"
+            <a href="#">
+              <span.lbl>
+                "Stranica"
+              <span.h>
+                "Upis u klub"
+              <span>
+                "Prijava traje dvije minute …"
+                <mark>
+                  "upis"
+                "djeteta u četiri koraka."
+            <a href="#">
+              <span.lbl>
+                "Događanje"
+              <span.h>
+                "Ljetna škola plivanja"
+              <span>
+                "Prijave od [DATUM] …"
+                <mark>
+                  "upis"
+                "po smjenama."
+          <nav aria-label="Stranice">
+            <a.chip.on href="#">
+              "1"
+            <a.chip href="#">
+              "2"
+            <a.chip href="#">
+              "Sljedeća →"

@@ -1,0 +1,168 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Roditeljski račun"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section>
+          <div.w>
+            <div>
+              <p.crumb>
+                "Roditeljski račun"
+              <h1.h>
+                "Dobar dan, [IME RODITELJA]"
+            <div.chips aria-label="Dijete">
+              <a.chip.on href="#">
+                "[IME DJETETA 1] · ŠP 2"
+              <a.chip href="#">
+                "[IME DJETETA 2] · Kadeti"
+        <section.w.sec>
+          <div.grid>
+            <div.card>
+              <span>
+                "Članarina · prosinac"
+              <span.h>
+                "Nije plaćeno"
+              <a.btn href="#">
+                "Uplatnica s barkodom"
+            <div.card>
+              <span.muted>
+                "Sljedeći trening"
+              <span.h>
+                "Uto 17:45"
+              <span.muted>
+                "Mali bazen · [TRENER]"
+            <div.card>
+              <span.muted>
+                "Dolasci ove sezone"
+              <span.h>
+                "[BROJ] / [BROJ]"
+              <div.bar>
+                <i>
+            <div.card>
+              <span.muted>
+                "Natjecanje"
+              <span.h>
+                "Miting rekorda"
+              <span.pill.warn>
+                "Potvrdite do [DATUM]"
+          <div.row>
+            <div.main.card>
+              <h2.h>
+                "Članarine"
+              <div>
+                <table.tbl>
+                  <tbody>
+                    <tr>
+                      <td>
+                        "Prosinac [GODINA]"
+                      <td>
+                        "[IZNOS] €"
+                      <td>
+                        <span.pill.warn>
+                          "Nije plaćeno"
+                      <td>
+                        <a href="#">
+                          "Uplatnica"
+                    <tr>
+                      <td>
+                        "Studeni [GODINA]"
+                      <td>
+                        "[IZNOS] €"
+                      <td>
+                        <span.pill.ok>
+                          "Plaćeno"
+                      <td>
+                        <a href="#">
+                          "Potvrda"
+                    <tr>
+                      <td>
+                        "Listopad [GODINA]"
+                      <td>
+                        "[IZNOS] €"
+                      <td>
+                        <span.pill.ok>
+                          "Plaćeno"
+                      <td>
+                        <a href="#">
+                          "Potvrda"
+                    <tr>
+                      <td>
+                        "Rujan [GODINA]"
+                      <td>
+                        "[IZNOS] € + upisnina"
+                      <td>
+                        <span.pill.ok>
+                          "Plaćeno"
+                      <td>
+                        <a href="#">
+                          "Potvrda"
+              <h2.h>
+                "Dolasci po mjesecima"
+              <div>
+                <div>
+                  <span>
+                    "Rujan"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "92 %"
+                <div>
+                  <span>
+                    "Listopad"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "88 %"
+                <div>
+                  <span>
+                    "Studeni"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "75 %"
+                <div>
+                  <span>
+                    "Prosinac"
+                  <div.bar>
+                    <i>
+                  <b>
+                    "60 %"
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Prijave na natjecanja"
+                <div>
+                  <b>
+                    "Miting rekorda · [DATUM]"
+                  <p.muted>
+                    "Trener je predložio: 50 m leđno, 50 m slobodno"
+                  <div>
+                    <a.btn href="#">
+                      "Dolazi"
+                    <a.btn.ghost href="#">
+                      "Ne dolazi"
+              <div.card>
+                <p.h>
+                  "Klupska oprema"
+                <p.muted>
+                  "Kapica, majica, ruksak. Narudžba ide na ime djeteta."
+                <a href="#">
+                  "Katalog opreme →"
+              <div.card>
+                <p.h>
+                  "Podaci i privole"
+                <label.check>
+                  <input type="checkbox">
+                  "Dijete se smije prikazati na javnom popisu grupe"
+                <label.check>
+                  <input type="checkbox">
+                  "Fotografije s natjecanja smiju se objaviti"
+                <a href="#">
+                  "Uredi kontakt →"
+          <p.muted>
+            "Sve na ovoj stranici dolazi iz Swim Club Managera; tema daje samo izgled."

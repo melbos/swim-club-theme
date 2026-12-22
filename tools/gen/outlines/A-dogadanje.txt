@@ -1,0 +1,220 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Događanje"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/maraton.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/"
+              <a href="#">
+                "Događanja"
+              "/ Mini maraton"
+            <h1.h>
+              "Mini maraton [GODINA]"
+            <p.lead>
+              "Plivački maraton na otvorenom za djecu i odrasle. Tri staze, sigurnosni čamci duž cijele staze i ručak za sve sudionike."
+            <div>
+              <a.btn href="#">
+                "Prijava na maraton"
+              <a.btn.ghost href="#">
+                "Propozicije (PDF)"
+        <section>
+          <div.w.grid>
+            <div.fact>
+              <span>
+                "Datum"
+              <b>
+                "[DATUM]"
+            <div.fact>
+              <span>
+                "Mjesto"
+              <b>
+                "Plaža [MJESTO]"
+            <div.fact>
+              <span>
+                "Staze"
+              <b>
+                "400 m · 1,5 · 3 km"
+            <div.fact>
+              <span>
+                "Kotizacija"
+              <b>
+                "[IZNOS] €"
+            <div.fact>
+              <span>
+                "Prijave do"
+              <b>
+                "[DATUM]"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <div.chips aria-label="O događanju">
+                <a.chip.on href="#">
+                  "Satnica"
+                <a.chip href="#">
+                  "Staze"
+                <a.chip href="#">
+                  "Propozicije"
+                <a.chip href="#">
+                  "Rezultati"
+                <a.chip href="#">
+                  "Galerija"
+              <h2.t2.h>
+                "Satnica"
+              <ol>
+                <li>
+                  <span>
+                  <span.h>
+                    "08:00"
+                  <span>
+                    "Prijave i podjela kapica"
+                  <span.muted>
+                    "Plaža [MJESTO]"
+                <li>
+                  <span>
+                  <span.h>
+                    "09:30"
+                  <span>
+                    "Utrka djece, 400 m"
+                  <span.muted>
+                    "do 12 godina"
+                <li>
+                  <span>
+                  <span.h>
+                    "10:15"
+                  <span>
+                    "Utrka 1,5 km"
+                  <span.muted>
+                    "rekreativci"
+                <li>
+                  <span>
+                  <span.h>
+                    "11:00"
+                  <span>
+                    "Utrka 3 km"
+                  <span.muted>
+                    "svi uzrasti od 14 godina"
+                <li>
+                  <span>
+                  <span.h>
+                    "12:30"
+                  <span>
+                    "Proglašenje i ručak"
+                  <span.muted>
+                    "Klupska terasa"
+              <h2.t2.h>
+                "Staze"
+              <div.grid>
+                <div.card>
+                  <span.h>
+                    "400 m"
+                  <p>
+                    "Dječja utrka"
+                  <p.muted>
+                    "uz obalu, dubina do 2 m"
+                <div.card>
+                  <span.h>
+                    "1,5 km"
+                  <p>
+                    "Rekreativna"
+                  <p.muted>
+                    "jedan krug oko bova"
+                <div.card>
+                  <span.h>
+                    "3 km"
+                  <p>
+                    "Maraton"
+                  <p.muted>
+                    "dva kruga, vremensko ograničenje 90 min"
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Prijava"
+                <div>
+                  <label.field>
+                    "Ime i prezime"
+                    <input type="text" placeholder="[IME I PREZIME]">
+                  <label.field>
+                    "Godina rođenja"
+                    <input type="text" placeholder="npr. 2012">
+                  <label.field>
+                    "Staza"
+                    <select>
+                      <option>
+                        "400 m – dječja"
+                      <option>
+                        "1,5 km"
+                      <option>
+                        "3 km"
+                  <label.field>
+                    "E-pošta"
+                    <input type="email" placeholder="ime@primjer.hr">
+                  <label.check>
+                    <input type="checkbox">
+                    "Za maloljetnog sudionika prijavu šalje roditelj i prihvaća propozicije."
+                  <a.btn href="#">
+                    "Pošalji prijavu"
+                  <small.muted>
+                    "Obrazac je iz Swim Club Managera [registration]."
+              <div.card>
+                <p.h>
+                  "Prošle godine"
+                <p.muted>
+                  "[BROJ] sudionika · rezultati i fotografije"
+                <a href="#">
+                  "Rezultati [GODINA] →"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Galerija"
+            <div.grid>
+              <img src="img/maraton.jpg" alt="Plivači na startu maratona">
+              <img src="img/maraton-2.jpg" alt="Plivači na stazi">
+              <img src="img/kraul.jpg" alt="Kraul">
+              <img src="img/prsno.jpg" alt="Prsno">
+              <img src="img/ledno.jpg" alt="Leđno">
+            <div>
+              <span.muted>
+                "Pokrovitelji maratona"
+              <span>
+                "[POKROVITELJ 1]"
+              <span>
+                "[POKROVITELJ 2]"
+              <span>
+                "[POKROVITELJ 3]"
+              <span>
+                "[POKROVITELJ 4]"
+        <section.w.sec>
+          <h2.t2.h>
+            "Ostala događanja"
+          <div.grid>
+            <a.card href="#">
+              <img.img src="img/start-ledno.jpg">
+              <span>
+                <span.lbl>
+                  "[DATUM]"
+                <span.h>
+                  "Miting kluba"
+            <a.card href="#">
+              <img.img src="img/prsno.jpg">
+              <span>
+                <span.lbl>
+                  "Srpanj – kolovoz"
+                <span.h>
+                  "Ljetna škola plivanja"
+            <a.card href="#">
+              <img.img src="img/bazen.jpg">
+              <span>
+                <span.lbl>
+                  "Prosinac"
+                <span.h>
+                  "Božićno plivanje"

@@ -1,0 +1,66 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Condensed",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Inter",
+					"slug": "body",
+					"fontFamily": "Inter, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Inter",
+							"fontStyle": "normal",
+							"fontWeight": "400 700",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/Inter-400-700-latin.woff2",
+								"file:./assets/fonts/Inter-400-700-latin-ext.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Barlow Condensed",
+					"slug": "heading",
+					"fontFamily": "\"Barlow Condensed\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Barlow Condensed",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/BarlowCondensed-700-latin.woff2",
+								"file:./assets/fonts/BarlowCondensed-700-latin-ext.woff2"
+							]
+						},
+						{
+							"fontFamily": "Barlow Condensed",
+							"fontStyle": "normal",
+							"fontWeight": "800",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/BarlowCondensed-800-latin.woff2",
+								"file:./assets/fonts/BarlowCondensed-800-latin-ext.woff2"
+							]
+						}
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"textTransform": "uppercase",
+					"letterSpacing": "0.01em",
+					"fontWeight": "800"
+				}
+			}
+		}
+	}
+}

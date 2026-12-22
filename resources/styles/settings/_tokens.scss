@@ -1,0 +1,22 @@
+// Every value comes from theme.json, so the club's choices in Styles reach all components.
+$color-names: base, surface, tint, line, contrast, muted, primary, primary-soft, on-primary, highlight, accent, on-accent, accent-text, accent-tint, link;
+
+@function c($name) {
+	@return var(--wp--preset--color--#{$name});
+}
+
+@function space($step) {
+	@return var(--wp--preset--spacing--#{$step});
+}
+
+@function fs($size) {
+	@return var(--wp--preset--font-size--#{$size});
+}
+
+$radius-small: var(--wp--custom--radius--small, 6px);
+$radius-medium: var(--wp--custom--radius--medium, 12px);
+$radius-large: var(--wp--custom--radius--large, 18px);
+$radius-button: var(--wp--custom--radius--button, 999px);
+$shadow-card: var(--wp--preset--shadow--card);
+$font-heading: var(--wp--preset--font-family--heading);
+$wide: var(--wp--style--global--wide-size, 1240px);

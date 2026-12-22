@@ -1,0 +1,83 @@
+@use "../settings/tokens" as *;
+@use "../tools/mq" as *;
+
+.c-header {
+	position: sticky;
+	top: 0;
+	z-index: 50;
+	background: c(base);
+	border-bottom: 1px solid c(line);
+	padding-top: space(30);
+	padding-bottom: space(30);
+
+	.admin-bar & { top: var(--wp-admin--admin-bar--height, 32px); }
+
+	@include down(medium) { .admin-bar & { top: 0; } }
+}
+
+.c-header__inner {
+	max-width: $wide;
+	margin-inline: auto;
+	gap: space(40);
+}
+
+.c-header__brand { gap: space(30); min-width: 0; }
+
+.c-header__brand .wp-block-site-title { margin: 0; white-space: nowrap; }
+
+.c-header__end { gap: space(40); }
+
+.c-header__cta .wp-block-button__link { padding: 0.6em 1.2em; font-size: fs(small); }
+
+// On a phone the button stays on one line and the logo keeps its size; the club name gets smaller.
+.c-header__cta .wp-block-button__link { white-space: nowrap; }
+.c-header__brand .wp-block-site-logo { flex: none; }
+
+@include down(small) {
+	.c-header__end { gap: space(20); }
+	.c-header__cta .wp-block-button__link { padding: 0.55em 0.9em; font-size: 0.8125rem; }
+	.c-header__brand .wp-block-site-title { font-size: 1rem; }
+}
+
+.c-header .wp-block-navigation a:hover { color: c(link); }
+
+.c-header .wp-block-navigation .current-menu-item > a,
+.c-header .wp-block-navigation [aria-current="page"] {
+	text-decoration: underline;
+	text-decoration-color: c(highlight);
+	text-decoration-thickness: 3px;
+	text-underline-offset: 0.45em;
+}
+
+// Language switcher (with Polylang): "EN | HR" next to the menu.
+.c-lang {
+	display: flex;
+	gap: 2px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: fs(small);
+	font-weight: 600;
+
+	a {
+		display: block;
+		padding: 0.3em 0.5em;
+		border-radius: 6px;
+		color: c(muted);
+		text-decoration: none;
+
+		&:hover { color: c(link); }
+		&[aria-current] { color: c(contrast); background: c(tint); }
+	}
+
+	abbr { text-decoration: none; }
+}
+
+// On a phone only the other language is offered, and a long club name is shortened rather than overlapped.
+@include down(small) {
+	.c-lang li:has([aria-current]) { display: none; }
+	.c-lang a { padding-inline: 0.35em; }
+	.c-header__brand { flex: 1 1 auto; overflow: hidden; }
+	.c-header__brand .wp-block-site-title { overflow: hidden; text-overflow: ellipsis; }
+	.c-header__end { flex: none; }
+}

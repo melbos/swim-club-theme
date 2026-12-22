@@ -1,0 +1,97 @@
+@use "../settings/tokens" as *;
+@use "../tools/mq" as *;
+
+.wp-block-cover__inner-container > .c-slide__content,
+.wp-block-cover__inner-container > .c-page-header__content {
+	max-width: 40rem;
+	margin-inline: 0 !important;
+	display: flex;
+	flex-direction: column;
+	gap: space(40);
+
+	> * { margin-block: 0 !important; margin-inline: 0 !important; }
+	h1, h2 { color: c(on-primary); }
+	.c-lead { color: c(on-primary); opacity: 0.92; }
+}
+
+.c-slide__title { font-size: fs(xxx-large); }
+
+.wp-block-cover.c-slide, .wp-block-cover.c-hero { padding-top: space(80); padding-bottom: space(80); }
+
+.wp-block-cover.c-page-header { padding-top: space(70); padding-bottom: space(70); }
+
+.wp-block-cover > .wp-block-cover__inner-container { max-width: $wide; margin-inline: auto; width: 100%; }
+
+// Slider: slides side by side, one in view. The script adds buttons, dots and autoplay.
+.is-style-slider {
+	position: relative;
+	display: flex;
+	gap: 0 !important;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+	overscroll-behavior-x: contain;
+
+	&::-webkit-scrollbar { display: none; }
+
+	> * {
+		flex: 0 0 100%;
+		margin: 0 !important;
+		scroll-snap-align: start;
+	}
+
+	> .wp-block-cover { min-height: min(85vh, 640px) !important; }
+}
+
+.c-slider-wrap { position: relative; }
+
+.c-slider__controls {
+	position: absolute;
+	left: 50%;
+	transform: translateX(-50%);
+	bottom: space(50);
+	width: min(100% - 2 * #{space(50)}, #{$wide});
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	z-index: 2;
+}
+
+.c-slider__dots { display: flex; gap: 0.4rem; margin-right: auto; }
+
+.c-slider__dot {
+	width: 0.8rem;
+	height: 0.8rem;
+	padding: 0;
+	border: 2px solid c(on-primary);
+	border-radius: $radius-button;
+	background: transparent;
+	cursor: pointer;
+	transition: width 0.2s ease;
+
+	&[aria-current="true"] { width: 2rem; background: c(highlight); border-color: c(highlight); }
+}
+
+.c-slider__btn {
+	width: 2.75rem;
+	height: 2.75rem;
+	display: grid;
+	place-items: center;
+	border: 0;
+	border-radius: 50%;
+	background: color-mix(in srgb, c(primary) 70%, transparent);
+	color: c(on-primary);
+	font-size: 1.1rem;
+	cursor: pointer;
+
+	&:hover { background: c(highlight); color: c(primary); }
+}
+
+@include down(small) {
+	.c-slider__btn--prev, .c-slider__btn--next { display: none; }
+}
+
+.wp-block-cover.c-slide, .wp-block-cover.c-hero, .wp-block-cover.c-page-header {
+	padding-left: space(50);
+	padding-right: space(50);
+}

@@ -1,0 +1,103 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Upis"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/prsno.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Upis"
+            <h1.h>
+              "Upis u klub"
+            <p.lead>
+              "Prijava traje dvije minute. Trener vas zove u roku od nekoliko dana i predlaže grupu."
+        <section.w.sec>
+          <div.row>
+            <div.main.card>
+              <ol>
+                <li.pill.ok>
+                  "1. Dijete"
+                <li.pill>
+                  "2. Roditelj"
+                <li.pill>
+                  "3. Program"
+                <li.pill>
+                  "4. Privole"
+              <h2.h>
+                "Podaci o djetetu"
+              <div.grid>
+                <label.field>
+                  "Ime"
+                  <input type="text">
+                <label.field>
+                  "Prezime"
+                  <input type="text">
+                <label.field>
+                  "Datum rođenja"
+                  <input type="text" placeholder="dd.mm.gggg.">
+                <label.field>
+                  "OIB"
+                  <input type="text">
+                  <small>
+                    "Potreban za upis u savez i uplatnice."
+                <label.field>
+                  "Zna li plivati?"
+                  <select>
+                    <option>
+                      "Ne, ne zna plivati"
+                    <option>
+                      "Drži se na vodi"
+                    <option>
+                      "Pliva bar jednu tehniku"
+                <label.field>
+                  "Program"
+                  <select>
+                    <option>
+                      "Obuka neplivača (4–6)"
+                    <option>
+                      "Škola plivanja (6–10)"
+                    <option>
+                      "Usavršavanje (8–14)"
+                    <option>
+                      "Odrasli"
+                <label.field>
+                  "Napomena treneru"
+                  <textarea placeholder="npr. zdravstvene posebnosti, termini koji ne odgovaraju">
+              <div>
+                <span.muted>
+                  "Korak 1 od 4"
+                <a.btn href="#">
+                  "Dalje: roditelj"
+              <p.muted>
+                "Obrazac je Swim Club Managerov [registration]; tema mu daje izgled. Podaci idu samo klubu."
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Što slijedi"
+                <ol>
+                  <li>
+                    "Trener vas zove i predlaže grupu."
+                  <li>
+                    "Dobivate pristup roditeljskom računu."
+                  <li>
+                    "Prva uplatnica stiže e-poštom."
+              <div.card>
+                <p.h>
+                  "Upisi su otvoreni"
+                <p>
+                  "Slobodna mjesta: ŠP 1 [BROJ], ŠP 3 [BROJ], Usavršavanje A [BROJ]. Obuka neplivača: sljedeći tečaj [DATUM]."
+              <div.card>
+                <p.h>
+                  "Cijene"
+                <p.muted>
+                  "Upisnina [IZNOS] €, članarina od [IZNOS] € mjesečno."
+                <a href="#">
+                  "Svi programi i cijene →"

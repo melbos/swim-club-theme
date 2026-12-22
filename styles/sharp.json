@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Sharp corners",
+	"settings": {
+		"custom": {
+			"radius": {
+				"small": "0px",
+				"medium": "0px",
+				"large": "0px",
+				"button": "0px"
+			}
+		}
+	}
+}

@@ -1,0 +1,55 @@
+@use "sass:map";
+@use "../settings/tokens" as *;
+
+// Outline icons, drawn in the current text colour so they follow the club palette.
+// Add c-icon--{name} to a block (for example a quick link's icon paragraph).
+$icon-paths: (
+	clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+	swim: '<circle cx="17" cy="6.5" r="2"/><path d="M4 13l5-4 3.5 3 3-2"/><path d="M3 17c1.8 0 1.8-1.4 3.6-1.4S8.4 17 10.2 17s1.8-1.4 3.6-1.4S15.6 17 17.4 17s1.8-1.4 3.6-1.4"/><path d="M3 21c1.8 0 1.8-1.4 3.6-1.4S8.4 21 10.2 21s1.8-1.4 3.6-1.4S15.6 21 17.4 21s1.8-1.4 3.6-1.4"/>',
+	trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5.5a2.5 2.5 0 0 0 2.6 4"/><path d="M16 6h2.5a2.5 2.5 0 0 1-2.6 4"/><path d="M12 13v4"/><path d="M8.5 20.5h7l-.8-3.5H9.3z"/>',
+	pen: '<path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="M14.5 7.5l3 3"/>',
+	euro: '<path d="M17.5 6.5a7 7 0 1 0 0 11"/><path d="M4.5 10.5h9"/><path d="M4.5 13.5h9"/>',
+	medal: '<circle cx="12" cy="15.5" r="5"/><path d="M8.6 11.8L6 3h4l2 4.5L14 3h4l-2.6 8.8"/><path d="M12 13.5v4"/>',
+	user: '<circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/>',
+	check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+);
+
+@function icon-url($name) {
+	$svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' + map.get($icon-paths, $name) + '</svg>';
+	@return url("data:image/svg+xml;utf8,#{$svg}");
+}
+
+@mixin icon($name, $size: 1.6rem) {
+	content: "";
+	display: block;
+	width: $size;
+	height: $size;
+	background: currentColor;
+	-webkit-mask: icon-url($name) center / contain no-repeat;
+	mask: icon-url($name) center / contain no-repeat;
+}
+
+@each $name, $path in $icon-paths {
+	.c-icon--#{$name}::before { @include icon($name); }
+}
+
+// Quick links and people: the icon sits in a tinted tile in the link colour.
+.c-quick__icon[class*="c-icon--"] { color: c(link); font-size: 0; }
+.c-avatar.c-icon--user { color: c(link); font-size: 0; &::before { width: 2.2rem; height: 2.2rem; } }
+
+// A person without a photo: an outline instead of a filled silhouette.
+.c-avatar--silhouette {
+	display: grid;
+	place-items: center;
+	background: c(tint) !important;
+	color: c(link);
+	&::before { @include icon(user, 55%); }
+}
+
+// Lists of things that are done or allowed get an outline tick.
+.c-consent li, .is-style-checks li {
+	display: flex;
+	gap: 0.5rem;
+	align-items: flex-start;
+	&::before { @include icon(check, 1.15rem); color: #1E6B3A; flex: none; margin-top: 0.2em; }
+}

@@ -1,0 +1,361 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Raspored"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/bazen.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Raspored"
+            <h1.h>
+              "Raspored treninga"
+            <p.lead>
+              "Svi treninzi za sezonu [SEZONA]. Kad trener promijeni termin u Swim Club Manageru, promjena je odmah ovdje, bez novog PDF-a."
+        <section.w.sec>
+          <div>
+            <div.chips>
+              <a.chip.on href="#">
+                "Svi programi"
+              <a.chip href="#">
+                "Škola plivanja"
+              <a.chip href="#">
+                "Usavršavanje"
+              <a.chip href="#">
+                "Natjecatelji"
+              <a.chip href="#">
+                "Odrasli"
+            <div.chips>
+              <a.chip.on href="#">
+                "Tjedan"
+              <a.chip href="#">
+                "Popis grupa"
+              <a.chip href="#">
+                "Danas"
+          <div.card>
+            <div>
+              <h2.h>
+                "Tjedni raspored"
+              <span.pill.ok>
+                "Ažurirano iz Swim Club Managera · [DATUM]"
+            <div.grid>
+              <div>
+                <p.h>
+                  "Ponedjeljak"
+                <a href="#">
+                  <span>
+                    "06:30"
+                  <span>
+                    "Kadeti"
+                <a href="#">
+                  <span>
+                    "17:00"
+                  <span>
+                    "ŠP 1"
+                <a href="#">
+                  <span>
+                    "18:00"
+                  <span>
+                    "ŠP 3"
+                <a href="#">
+                  <span>
+                    "18:30"
+                  <span>
+                    "Usavršavanje A"
+                <a href="#">
+                  <span>
+                    "19:30"
+                  <span>
+                    "Juniori"
+              <div>
+                <p.h>
+                  "Utorak"
+                <a href="#">
+                  <span>
+                    "06:30"
+                  <span>
+                    "Kadeti"
+                <a href="#">
+                  <span>
+                    "17:45"
+                  <span>
+                    "ŠP 2"
+                <a href="#">
+                  <span>
+                    "18:30"
+                  <span>
+                    "Usavršavanje B"
+                <a href="#">
+                  <span>
+                    "20:00"
+                  <span>
+                    "Odrasli"
+              <div>
+                <p.h>
+                  "Srijeda"
+                <a href="#">
+                  <span>
+                    "06:30"
+                  <span>
+                    "Kadeti"
+                <a href="#">
+                  <span>
+                    "17:00"
+                  <span>
+                    "ŠP 1"
+                <a href="#">
+                  <span>
+                    "18:00"
+                  <span>
+                    "ŠP 3"
+                <a href="#">
+                  <span>
+                    "18:30"
+                  <span>
+                    "Usavršavanje A"
+                <a href="#">
+                  <span>
+                    "19:30"
+                  <span>
+                    "Juniori"
+              <div>
+                <p.h>
+                  "Četvrtak"
+                <a href="#">
+                  <span>
+                    "06:30"
+                  <span>
+                    "Kadeti"
+                <a href="#">
+                  <span>
+                    "17:45"
+                  <span>
+                    "ŠP 2"
+                <a href="#">
+                  <span>
+                    "18:30"
+                  <span>
+                    "Usavršavanje B"
+                <a href="#">
+                  <span>
+                    "20:00"
+                  <span>
+                    "Odrasli"
+              <div>
+                <p.h>
+                  "Petak"
+                <a href="#">
+                  <span>
+                    "06:30"
+                  <span>
+                    "Kadeti"
+                <a href="#">
+                  <span>
+                    "17:00"
+                  <span>
+                    "ŠP 1"
+                <a href="#">
+                  <span>
+                    "18:30"
+                  <span>
+                    "Usavršavanje A"
+                <a href="#">
+                  <span>
+                    "19:30"
+                  <span>
+                    "Juniori"
+              <div>
+                <p.h>
+                  "Subota"
+                <a href="#">
+                  <span>
+                    "08:00"
+                  <span>
+                    "Juniori"
+                <a href="#">
+                  <span>
+                    "09:00"
+                  <span>
+                    "ŠP vikend"
+                <a href="#">
+                  <span>
+                    "10:00"
+                  <span>
+                    "Procjena (besplatno)"
+            <div.muted>
+              <span>
+                <i>
+                "Škola plivanja"
+              <span>
+                <i>
+                "Usavršavanje"
+              <span>
+                <i>
+                "Natjecatelji"
+              <span>
+                <i>
+                "Odrasli"
+        <section.sec.white>
+          <div.w>
+            <h2.t2.h>
+              "Grupe"
+            <p.lead>
+              "Popis plivača otvara se uz grupu. Obitelj može u roditeljskom računu isključiti dijete iz javnog popisa."
+            <div>
+              <table.tbl>
+                <thead>
+                  <tr>
+                    <th>
+                      "Grupa"
+                    <th>
+                      "Program"
+                    <th>
+                      "Dani"
+                    <th>
+                      "Vrijeme"
+                    <th>
+                      "Bazen"
+                    <th>
+                      "Trener"
+                    <th>
+                      "Mjesta"
+                    <th>
+                <tbody>
+                  <tr>
+                    <td>
+                      "ŠP 1"
+                    <td>
+                      "Škola plivanja"
+                    <td>
+                      "pon, sri, pet"
+                    <td>
+                      "17:00–17:45"
+                    <td>
+                      "Mali bazen"
+                    <td>
+                      "[TRENER]"
+                    <td>
+                      <span.pill.ok>
+                        "[BROJ] / 12"
+                    <td>
+                      <a href="#">
+                        "Popis plivača"
+                  <tr>
+                    <td>
+                      "ŠP 2"
+                    <td>
+                      "Škola plivanja"
+                    <td>
+                      "uto, čet"
+                    <td>
+                      "17:45–18:30"
+                    <td>
+                      "Mali bazen"
+                    <td>
+                      "[TRENER]"
+                    <td>
+                      <span.pill.warn>
+                        "popunjeno"
+                    <td>
+                      <a href="#">
+                        "Popis plivača"
+                  <tr>
+                    <td>
+                      "ŠP 3"
+                    <td>
+                      "Škola plivanja"
+                    <td>
+                      "pon, sri"
+                    <td>
+                      "18:00–18:45"
+                    <td>
+                      "Mali bazen"
+                    <td>
+                      "[TRENER]"
+                    <td>
+                      <span.pill.ok>
+                        "[BROJ] / 12"
+                    <td>
+                      <a href="#">
+                        "Popis plivača"
+                  <tr>
+                    <td>
+                      "Usavršavanje A"
+                    <td>
+                      "Usavršavanje"
+                    <td>
+                      "pon, sri, pet"
+                    <td>
+                      "18:30–19:30"
+                    <td>
+                      "Bazen 50 m"
+                    <td>
+                      "[TRENER]"
+                    <td>
+                      <span.pill.ok>
+                        "[BROJ] / 16"
+                    <td>
+                      <a href="#">
+                        "Popis plivača"
+                  <tr>
+                    <td>
+                      "Kadeti"
+                    <td>
+                      "Natjecatelji"
+                    <td>
+                      "pon–pet"
+                    <td>
+                      "06:30–08:00"
+                    <td>
+                      "Bazen 50 m"
+                    <td>
+                      "[TRENER]"
+                    <td>
+                      <span.pill.info>
+                        "po pozivu"
+                    <td>
+                      <a href="#">
+                        "Popis plivača"
+                  <tr>
+                    <td>
+                      "Odrasli"
+                    <td>
+                      "Odrasli"
+                    <td>
+                      "uto, čet"
+                    <td>
+                      "20:00–21:00"
+                    <td>
+                      "Mali bazen"
+                    <td>
+                      "[TRENER]"
+                    <td>
+                      <span.pill.ok>
+                        "[BROJ] / 14"
+                    <td>
+                      <a href="#">
+                        "Popis plivača"
+        <section.w.sec>
+          <div.grid>
+            <div.card>
+              <p.h>
+                "Mali bazen"
+              <p.muted>
+                "[ADRESA BAZENA] · 25 m, dubina 0,9–1,2 m"
+            <div.card>
+              <p.h>
+                "Bazen 50 m"
+              <p.muted>
+                "[ADRESA BAZENA] · 8 staza, ulaz s južne strane"
+            <div.card>
+              <p.h>
+                "Promjena termina?"
+              <p>
+                "Obavijest stiže e-poštom svima u grupi, a promjena je i ovdje."

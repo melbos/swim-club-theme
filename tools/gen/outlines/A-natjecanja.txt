@@ -1,0 +1,284 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Natjecanja"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/start.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Početna"
+              "/ Natjecanja"
+            <h1.h>
+              "Natjecanja"
+            <p.lead>
+              "Kalendar sezone, prijave i rezultati. Roditelji prijavljuju dijete u roditeljskom računu, a rezultati stižu iz baze Hrvatskog plivačkog saveza."
+            <div.grid>
+              <div.fact>
+                <span>
+                  "Natjecanja ove sezone"
+                <b>
+                  "[BROJ]"
+              <div.fact>
+                <span>
+                  "Medalje"
+                <b>
+                  "[BROJ]"
+              <div.fact>
+                <span>
+                  "Osobni rekordi"
+                <b>
+                  "[BROJ]"
+        <section.w.sec>
+          <div.row>
+            <div.main>
+              <div>
+                <h2.t2.h>
+                  "Kalendar"
+                <div.chips>
+                  <a.chip.on href="#">
+                    "Sve"
+                  <a.chip href="#">
+                    "Otvorene prijave"
+                  <a.chip href="#">
+                    "25 m"
+                  <a.chip href="#">
+                    "50 m"
+              <div>
+                <a href="#">
+                  <span>
+                    <span.h>
+                      "14"
+                    <span.muted>
+                      "pro"
+                  <span>
+                    <span.h>
+                      "Miting rekorda"
+                    <span>
+                      "[GRAD] · 25 m · mlađi kadeti – seniori"
+                  <span.muted>
+                    "[BROJ] prijavljenih"
+                  <span.pill.ok>
+                    "Prijave do [DATUM]"
+                <a href="#">
+                  <span>
+                    <span.h>
+                      "21"
+                    <span.muted>
+                      "pro"
+                  <span>
+                    <span.h>
+                      "Prvenstvo regije za dobne kategorije"
+                    <span>
+                      "[GRAD] · 50 m"
+                  <span.muted>
+                    "[BROJ] prijavljenih"
+                  <span.pill.ok>
+                    "Prijave do [DATUM]"
+                <a href="#">
+                  <span>
+                    <span.h>
+                      "11"
+                    <span.muted>
+                      "sij"
+                  <span>
+                    <span.h>
+                      "Zimsko prvenstvo Hrvatske"
+                    <span>
+                      "[GRAD] · 25 m · po normama"
+                  <span.muted>
+                    "norme"
+                  <span.pill.info>
+                    "Uskoro"
+                <a href="#">
+                  <span>
+                    <span.h>
+                      "25"
+                    <span.muted>
+                      "sij"
+                  <span>
+                    <span.h>
+                      "Miting kluba PK Bonaca"
+                    <span>
+                      "Domaći bazen · svi uzrasti"
+                  <span.muted>
+                    "domaćin"
+                  <span.pill.info>
+                    "Uskoro"
+                <a href="#">
+                  <span>
+                    <span.h>
+                      "08"
+                    <span.muted>
+                      "velj"
+                  <span>
+                    <span.h>
+                      "Kup Istre"
+                    <span>
+                      "[GRAD] · 25 m · mlađi kadeti"
+                  <span.muted>
+                  <span.pill.info>
+                    "Uskoro"
+              <a href="#">
+                "Dodaj kalendar u mobitel (iCal) →"
+            <aside.side>
+              <div.card>
+                <p.h>
+                  "Prijava na natjecanje"
+                <p>
+                  "Roditelj potvrđuje dolazak u roditeljskom računu do roka. Trener vidi popis i šalje prijavu savezu."
+                <a.btn href="#">
+                  "Otvori račun"
+              <div.card>
+                <p.h>
+                  "Kutak za natjecatelje"
+                <ul>
+                  <li>
+                    <a href="#">
+                      <span>
+                        "Norme za prvenstva Hrvatske"
+                      <span.muted>
+                        "PDF"
+                  <li>
+                    <a href="#">
+                      <span>
+                        "FINA bodovi"
+                      <span.muted>
+                        "PDF"
+                  <li>
+                    <a href="#">
+                      <span>
+                        "Pravilnik o natjecanjima"
+                      <span.muted>
+                        "PDF"
+                  <li>
+                    <a href="#">
+                      <span>
+                        "Sufinanciranje priprema"
+                      <span.muted>
+                        "PDF"
+        <section.sec.white>
+          <div.w>
+            <div>
+              <h2.t2.h>
+                "Zadnji rezultati"
+              <span.muted>
+                "Prvenstvo regije · [DATUM] · iz baze HPS-a"
+            <div>
+              <table.tbl>
+                <thead>
+                  <tr>
+                    <th>
+                      "Plivač"
+                    <th>
+                      "Godište"
+                    <th>
+                      "Disciplina"
+                    <th>
+                      "Vrijeme"
+                    <th>
+                    <th>
+                      "Mjesto"
+                <tbody>
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "2013."
+                    <td>
+                      "100 m leđno"
+                    <td>
+                      "1:12,45"
+                    <td>
+                      <span.pill.ok>
+                        "osobni rekord"
+                    <td.h>
+                      "1."
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "2012."
+                    <td>
+                      "200 m mješovito"
+                    <td>
+                      "2:38,10"
+                    <td>
+                    <td.h>
+                      "2."
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "2014."
+                    <td>
+                      "50 m leptir"
+                    <td>
+                      "0:33,02"
+                    <td>
+                      <span.pill.ok>
+                        "osobni rekord"
+                    <td.h>
+                      "3."
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "2011."
+                    <td>
+                      "400 m slobodno"
+                    <td>
+                      "4:41,77"
+                    <td>
+                    <td.h>
+                      "4."
+                  <tr>
+                    <td>
+                      "[IME I PREZIME]"
+                    <td>
+                      "2013."
+                    <td>
+                      "100 m prsno"
+                    <td>
+                      "1:24,90"
+                    <td>
+                      <span.pill.ok>
+                        "osobni rekord"
+                    <td.h>
+                      "1."
+            <div>
+              <a.btn.ghost href="#">
+                "Svi rezultati sezone"
+              <a.btn.ghost href="#">
+                "Klupski rekordi"
+        <section.w.sec>
+          <h2.t2.h>
+            "Izvještaji s natjecanja"
+          <div.grid>
+            <a.card href="#">
+              <img.img src="img/start-ledno.jpg">
+              <span>
+                <span.lbl>
+                  "Rezultati · [DATUM]"
+                <span.h>
+                  "Medalje na državnom prvenstvu za kadete"
+            <a.card href="#">
+              <img.img src="img/leptir.jpg">
+              <span>
+                <span.lbl>
+                  "Rezultati · [DATUM]"
+                <span.h>
+                  "Uspješan vikend na međunarodnom mitingu"
+            <a.card href="#">
+              <img.img src="img/blokovi.jpg">
+              <span>
+                <span.lbl>
+                  "Rezultati · [DATUM]"
+                <span.h>
+                  "Regionalno natjecanje za mlađe kadete"

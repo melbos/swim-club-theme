@@ -1,0 +1,48 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Album"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.w>
+          <p.crumb>
+            <a href="#">
+              "Fotogalerija"
+            "/ Mini maraton [GODINA]"
+          <h1.h>
+            "Mini maraton [GODINA]"
+          <p.muted>
+            "[DATUM] · [BROJ] fotografija · foto [AUTOR] ·"
+            <a href="#">
+              "O događanju"
+        <section.w.sec>
+          <div.grid>
+            <a href="#" aria-label="Otvori fotografiju 1">
+              <img src="img/maraton.jpg">
+            <a href="#" aria-label="Otvori fotografiju 2">
+              <img src="img/maraton-2.jpg">
+            <a href="#" aria-label="Otvori fotografiju 3">
+              <img src="img/kraul.jpg">
+            <a href="#" aria-label="Otvori fotografiju 4">
+              <img src="img/prsno.jpg">
+            <a href="#" aria-label="Otvori fotografiju 5">
+              <img src="img/ledno.jpg">
+            <a href="#" aria-label="Otvori fotografiju 6">
+              <img src="img/leptir.jpg">
+            <a href="#" aria-label="Otvori fotografiju 7">
+              <img src="img/start.jpg">
+            <a href="#" aria-label="Otvori fotografiju 8">
+              <img src="img/bazen.jpg">
+            <a href="#" aria-label="Otvori fotografiju 9">
+              <img src="img/blokovi.jpg">
+          <div>
+            <a.btn.ghost href="#">
+              "← Prethodni album"
+            <a.btn.ghost href="#">
+              "Sljedeći album →"
+          <p.muted>
+            "Klikom se fotografija otvara preko cijelog zaslona, s listanjem strelicama i tipkovnicom."

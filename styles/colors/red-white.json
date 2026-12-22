@@ -1,0 +1,86 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Red and white",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Base",
+					"slug": "base",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Surface",
+					"slug": "surface",
+					"color": "#F8F7F7"
+				},
+				{
+					"name": "Tint",
+					"slug": "tint",
+					"color": "#FBF0F1"
+				},
+				{
+					"name": "Line",
+					"slug": "line",
+					"color": "#EBD9DC"
+				},
+				{
+					"name": "Text",
+					"slug": "contrast",
+					"color": "#1F1F24"
+				},
+				{
+					"name": "Muted text",
+					"slug": "muted",
+					"color": "#55555E"
+				},
+				{
+					"name": "Primary",
+					"slug": "primary",
+					"color": "#1F1F24"
+				},
+				{
+					"name": "Primary soft",
+					"slug": "primary-soft",
+					"color": "#34343C"
+				},
+				{
+					"name": "On primary",
+					"slug": "on-primary",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Highlight",
+					"slug": "highlight",
+					"color": "#FFB3BF"
+				},
+				{
+					"name": "Accent",
+					"slug": "accent",
+					"color": "#C8102E"
+				},
+				{
+					"name": "On accent",
+					"slug": "on-accent",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Accent text",
+					"slug": "accent-text",
+					"color": "#A00D25"
+				},
+				{
+					"name": "Accent tint",
+					"slug": "accent-tint",
+					"color": "#FBE7EA"
+				},
+				{
+					"name": "Link",
+					"slug": "link",
+					"color": "#B0102A"
+				}
+			]
+		}
+	}
+}

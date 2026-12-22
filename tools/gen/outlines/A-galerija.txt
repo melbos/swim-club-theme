@@ -1,0 +1,80 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Fotogalerija"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.w>
+          <p.crumb>
+            <a href="#">
+              "Početna"
+            "/ Fotogalerija"
+          <h1.h>
+            "Fotogalerija"
+          <p.lead>
+            "Albumi s natjecanja i događanja. Djeca se prikazuju samo uz privolu obitelji."
+          <div.chips>
+            <a.chip.on href="#">
+              "Sve"
+            <a.chip href="#">
+              "Natjecanja"
+            <a.chip href="#">
+              "Događanja"
+            <a.chip href="#">
+              "Ljeto"
+            <a.chip href="#">
+              "2025/26"
+        <section.w.sec>
+          <div.grid>
+            <a href="#">
+              <img src="img/maraton.jpg">
+              <span>
+              <span>
+                <span>
+                  "[DATUM] · [BROJ] fotografija"
+                <span.h>
+                  "Mini maraton [GODINA]"
+            <a href="#">
+              <img src="img/start-ledno.jpg">
+              <span>
+              <span>
+                <span>
+                  "[DATUM] · [BROJ] fotografija"
+                <span.h>
+                  "Prvenstvo Hrvatske za kadete"
+            <a href="#">
+              <img src="img/prsno.jpg">
+              <span>
+              <span>
+                <span>
+                  "[DATUM] · [BROJ] fotografija"
+                <span.h>
+                  "Ljetna škola plivanja"
+            <a href="#">
+              <img src="img/start.jpg">
+              <span>
+              <span>
+                <span>
+                  "[DATUM] · [BROJ] fotografija"
+                <span.h>
+                  "Miting kluba"
+            <a href="#">
+              <img src="img/maraton-2.jpg">
+              <span>
+              <span>
+                <span>
+                  "[DATUM] · [BROJ] fotografija"
+                <span.h>
+                  "Dječji ljetni kamp"
+            <a href="#">
+              <img src="img/bazen.jpg">
+              <span>
+              <span>
+                <span>
+                  "[DATUM] · [BROJ] fotografija"
+                <span.h>
+                  "Božićno plivanje"

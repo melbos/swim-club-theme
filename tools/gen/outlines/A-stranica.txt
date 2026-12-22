@@ -1,0 +1,67 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Povijest kluba"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/start-ledno.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "O klubu"
+              "/ Kratka povijest kluba"
+            <h1.h>
+              "Kratka povijest kluba"
+            <p.lead>
+              "Predložak za stranice koje su samo tekst: povijest, opće informacije, politika privatnosti."
+        <section.w.sec>
+          <div.row>
+            <article.main>
+              <p>
+                "Ovdje ide uvodni odlomak: kad je klub osnovan, tko ga je osnovao i gdje se plivalo prvih godina."
+              <h2.h>
+                "Prve godine"
+              <p>
+                "Tekst piše klub. Tema mu daje širinu retka do 70 znakova, razmak između odlomaka i naslove koji se lako prelistaju."
+              <figure>
+                <img.img src="img/blokovi.jpg" alt="Startni blokovi starog bazena">
+                <figcaption.muted>
+                  "Opis fotografije i autor."
+              <h2.h>
+                "Veliki uspjesi"
+              <ul>
+                <li>
+                  "[GODINA] – prva medalja na prvenstvu Hrvatske"
+                <li>
+                  "[GODINA] – otvoren bazen 50 m"
+                <li>
+                  "[GODINA] – prvi reprezentativac"
+              <h2.h>
+                "Klub danas"
+              <p>
+                "Kratko o tome gdje je klub danas, s poveznicom na"
+                <a href="#">
+                  "programe"
+                "i"
+                <a href="#">
+                  "trenere"
+                "."
+            <aside.side>
+              <nav.card aria-label="O klubu">
+                <p.h>
+                  "O klubu"
+                <a href="#">
+                  "O klubu"
+                <a href="#">
+                  "Kratka povijest kluba"
+                <a href="#">
+                  "Treneri i uprava"
+                <a href="#">
+                  "Pokrovitelji i donacije"
+                <a href="#">
+                  "Kontakt"

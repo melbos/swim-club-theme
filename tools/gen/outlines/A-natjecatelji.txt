@@ -1,0 +1,272 @@
+<html>
+  <head>
+    <meta>
+    <title>
+      "Naši natjecatelji"
+  <body>
+    <x-dc>
+      <link href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@7">
+      <div.bk>
+        <section.ph>
+          <img src="img/start-ledno.jpg">
+          <div.w>
+            <p.crumb>
+              <a href="#">
+                "Natjecanja"
+              "/ Naši natjecatelji"
+            <h1.h>
+              "Naši natjecatelji"
+            <p.lead>
+              "Plivači natjecateljskih grupa po kategorijama. Osobni rekordi stižu iz baze Hrvatskog plivačkog saveza."
+        <section.w.sec>
+          <div>
+            <div.chips>
+              <a.chip.on href="#">
+                "Svi"
+              <a.chip href="#">
+                "Seniori i juniori"
+              <a.chip href="#">
+                "Kadeti"
+              <a.chip href="#">
+                "Mlađi kadeti"
+            <label.field>
+              "Pretraži plivača"
+              <input type="search" placeholder="ime ili prezime">
+          <h2.h>
+            "Seniori i juniori"
+            <span.muted>
+              "· [BROJ] plivača"
+          <div.grid>
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leđno, slobodno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · prsno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · mješovito"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leptir"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · slobodno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leđno"
+          <h2.h>
+            "Kadeti"
+            <span.muted>
+              "· [BROJ] plivača"
+          <div.grid>
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leđno, slobodno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · prsno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · mješovito"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leptir"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · slobodno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leđno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · prsno, mješovito"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · slobodno"
+          <h2.h>
+            "Mlađi kadeti"
+            <span.muted>
+              "· [BROJ] plivača"
+          <div.grid>
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leđno, slobodno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · prsno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · mješovito"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leptir"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · slobodno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · leđno"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · prsno, mješovito"
+            <a.card href="#">
+              <span>
+                <svg>
+                  <circle>
+                  <path>
+              <span>
+                <span>
+                  "[IME I PREZIME]"
+                <span.muted>
+                  "[GODIŠTE] · slobodno"
+          <p.muted>
+            "Prikazuju se samo plivači za koje je obitelj dala privolu. Fotografija se prikazuje samo uz posebnu privolu; bez nje tema pokazuje ovaj oblik."

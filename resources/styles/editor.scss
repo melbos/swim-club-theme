@@ -1,0 +1,20 @@
+// The editor loads the same styles; the slider shows its slides one under another to edit them.
+@use "generic/reset";
+@use "objects/sections";
+@use "components/header";
+@use "components/footer";
+@use "components/text";
+@use "components/block-styles";
+@use "components/cards";
+@use "components/hero";
+@use "components/misc";
+@use "plugins/swim-club-manager";
+
+.is-style-slider {
+	display: block !important;
+	overflow: visible !important;
+
+	> * + * { margin-top: 4px !important; }
+}
+
+.c-header { position: static; }

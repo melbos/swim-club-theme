@@ -1,0 +1,69 @@
+@use "../settings/tokens" as *;
+
+.c-quick {
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+	&:hover { transform: translateY(-3px); }
+	h3 a { color: c(contrast); text-decoration: none; }
+	h3 a::after { content: ""; position: absolute; inset: 0; }
+	position: relative;
+}
+
+.c-quick__icon {
+	font-size: 1.6rem;
+	width: 3rem;
+	height: 3rem;
+	display: grid;
+	place-items: center;
+	border-radius: $radius-medium;
+	background: c(tint);
+}
+
+.c-photo-card {
+	border-radius: $radius-medium;
+	overflow: hidden;
+	align-items: flex-end;
+
+	h3 { margin: 0; color: c(on-primary); }
+	p { margin: 0.25rem 0 0; }
+}
+
+.c-price {
+	&.is-featured { border: 2px solid c(highlight); box-shadow: 0 0 0 4px c(tint); }
+}
+
+.c-price__name { font-weight: 700; color: c(muted); }
+
+.c-price__amount strong { font-family: $font-heading; font-size: fs(xx-large); font-weight: 800; line-height: 1; }
+
+.c-price .wp-block-buttons { margin-top: auto !important; }
+
+.c-logo-box {
+	display: grid;
+	place-items: center;
+	min-height: 6rem;
+	border: 2px dashed c(line);
+	border-radius: $radius-medium;
+	color: c(muted);
+	font-weight: 700;
+
+	p { margin: 0; }
+	img { max-height: 4rem; width: auto; }
+}
+
+.c-person { text-align: center; align-items: center; }
+
+.c-avatar {
+	width: 4.5rem;
+	height: 4.5rem;
+	display: grid;
+	place-items: center;
+	border-radius: 50%;
+	background: c(tint);
+	font-size: 1.8rem;
+}
+
+.c-docs .c-muted { font-size: fs(small); }
+
+.c-post-meta { gap: 0.75rem; color: c(muted); font-size: fs(small); }
+.c-post-meta > * { margin: 0; }

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<title>Raspored</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Inter:wght@400;500;600&family=Barlow+Condensed:wght@700;800&family=Figtree:wght@700;800&display=swap" rel="stylesheet">
+<style>
+.bk{--ink:#0B2540;--ink2:#13385C;--inkl:#00507A;--acc:#D1A73F;--accd:#6B5317;--acct:#F6EDD2;--link:#0068A0;--tint:#E6F3FA;--lite:#8FD3E8;--ond:#D5E6F0;--bg:#F6F8FA;--fh:'Archivo',sans-serif;--fs:85%;--tt:none;--r:1;--onacc:#0B2540}
+.bk:has(#c2:checked){--ink:#3A0D12;--ink2:#5A1820;--inkl:#7A1E28;--acc:#C8102E;--accd:#9E0B22;--acct:#FBE3E6;--link:#B00D28;--tint:#F7ECEC;--lite:#FFB3BD;--ond:#F3DADD;--bg:#FAF7F7;--onacc:#FFFFFF}
+.bk:has(#c3:checked){--ink:#0E3B2E;--ink2:#185443;--inkl:#1E6B54;--acc:#E0A800;--accd:#7A5B00;--acct:#FFF4CC;--link:#16765A;--tint:#E3F3EC;--lite:#9FE3C6;--ond:#D6EBE2;--bg:#F6F9F7;--onacc:#1A1A1A}
+.bk:has(#c4:checked){--ink:#111111;--ink2:#2A2A2A;--inkl:#333333;--acc:#0057FF;--accd:#0040BD;--acct:#E3ECFF;--link:#0047D1;--tint:#EEF0F3;--lite:#9DBBFF;--ond:#DDDDDD;--bg:#F7F7F7;--onacc:#FFFFFF}
+.bk:has(#f2:checked){--fh:'Barlow Condensed',sans-serif;--fs:100%;--tt:uppercase}
+.bk:has(#f3:checked){--fh:'Figtree',sans-serif;--fs:100%;--tt:none}
+.bk:has(#r2:checked){--r:0}
+.bk:has(#r3:checked){--r:1.8}
+.sw{position:sticky;top:0;z-index:5;background:#FFFFFF;border-bottom:1px solid #E2E8EE;box-shadow:0 4px 16px rgba(11,37,64,.06)}
+.sw .w{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;padding-top:14px;padding-bottom:14px}
+.sw fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sw legend{float:left;margin-right:8px;font-size:13px;font-weight:600;color:#5A6B7B}
+.sw input{position:absolute;opacity:0}
+.sw label{cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid #C9D3DD;border-radius:999px;font-size:14px;font-weight:500}
+.sw input:checked+label{border-color:var(--ink);background:var(--ink);color:#FFFFFF}
+.sw input:focus-visible+label{outline:3px solid var(--link);outline-offset:2px}
+.sw i{width:14px;height:14px;border-radius:50%;display:inline-block}
+
+body{margin:0;background:var(--bg)}
+.bk{font-family:Inter,sans-serif;color:var(--ink);background:var(--bg)}
+.bk a{color:var(--ink)}
+.h{font-family:var(--fh);font-stretch:var(--fs);font-weight:800;text-transform:var(--tt)}
+.w{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
+.spec{background:var(--ink);color:var(--ond);font-size:14px}
+.spec .w{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;padding-top:14px;padding-bottom:14px}
+.spec b{color:#FFFFFF;font-size:17px}
+.spec code{font-family:Inter,sans-serif;font-weight:600;color:var(--lite)}
+.spec .src{margin-left:auto}
+.sec{padding-top:64px;padding-bottom:72px}
+.sec.white{background:#FFFFFF}
+.t2{margin:0;font-size:44px;line-height:1.05}
+.lead{margin:10px 0 0;font-size:17px;line-height:1.55;color:#3D5063;max-width:640px}
+.card{background:#FFFFFF;border:1px solid #E2E8EE;border-radius:calc(16px * var(--r))}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:14px 22px;border-radius:calc(12px * var(--r));background:var(--acc);color:var(--onacc) !important}
+.btn.ghost{background:#FFFFFF;color:var(--ink) !important;border:1px solid #C9D3DD}
+.lbl{font-size:13px;font-weight:600;color:var(--link)}
+.pill{font-size:13px;font-weight:600;padding:6px 10px;border-radius:calc(999px * var(--r))}
+.grid{display:grid;gap:18px}
+.img{display:block;width:100%;object-fit:cover}
+details{border-bottom:1px solid #E2E8EE}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-size:18px;font-weight:600}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--link)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;font-size:16px;line-height:1.6;color:#3D5063;max-width:760px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #E2E8EE}
+th{font-size:13px;color:#5A6B7B;font-weight:600}
+
+body{background:#F6F8FA}
+mark{background:var(--acct);color:inherit;padding:0 2px;border-radius:3px}
+.hd{background:#FFFFFF;border-bottom:1px solid #E2E8EE}
+.hd .w{display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding-top:18px;padding-bottom:18px}
+.hd nav{display:flex;flex-wrap:wrap;gap:26px;margin-left:auto;font-size:15px;font-weight:500}
+.hd nav a{text-decoration:none}
+.hd nav a[aria-current]{color:var(--link);font-weight:600;box-shadow:0 3px 0 var(--link)}
+.ph{position:relative;overflow:hidden;color:#FFFFFF;background:var(--ink)}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 95%,transparent) 0%,color-mix(in srgb,var(--ink) 80%,transparent) 55%,color-mix(in srgb,var(--ink) 40%,transparent) 100%)}
+.ph .w{position:relative;z-index:1;padding-top:56px;padding-bottom:64px}
+.crumb{margin:0;font-size:14px;color:var(--ond)}.crumb a{color:var(--ond) !important}
+.ph h1{margin:14px 0 0;font-size:68px;line-height:1}
+.ph p.lead{color:var(--ond)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:14px;font-weight:500;padding:9px 14px;border-radius:999px;border:1px solid #C9D3DD;background:#FFFFFF;text-decoration:none}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#FFFFFF !important;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:28px}
+.main{flex:999 1 600px;min-width:0}
+.side{flex:1 1 320px;display:flex;flex-direction:column;gap:20px}
+.muted{color:#5A6B7B}
+.fact{background:var(--bg);border-radius:calc(12px * var(--r));padding:14px}
+.fact span{display:block;font-size:13px;color:#5A6B7B}
+.fact b{font-family:var(--fh);font-stretch:var(--fs);font-size:22px;font-weight:800}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;background:#FFFFFF}
+.tbl td{padding:12px 10px;border-bottom:1px solid #EEF2F5}
+.ok{background:#E5F4EA;color:#1E6B3A}.warn{background:var(--acct);color:var(--accd)}.info{background:var(--tint);color:var(--inkl)}
+.field{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
+.field input,.field select,.field textarea{font:400 16px Inter,sans-serif;padding:12px 14px;border:1px solid #C9D3DD;border-radius:calc(10px * var(--r));background:#FFFFFF;color:var(--ink)}
+.field small{font-weight:400;color:#5A6B7B}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--ink)}
+.bar{height:10px;border-radius:5px;background:#E2E8EE;overflow:hidden}.bar i{display:block;height:100%;background:var(--link)}
+.foot-credit{font-size:12px;opacity:.75}
+</style>
+</helmet>
+<div class="bk">
+<header class="hd"><div class="w">
+<a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--ink)"/><path d="M8 22c4-3 8 3 12 0s8 3 12 0M8 28c4-3 8 3 12 0s8 3 12 0" stroke="var(--lite)" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span class="h" style="font-size: 22px">PK Bonaca</span></a>
+<nav aria-label="Glavna navigacija"><a href="#">Programi</a><a href="#" aria-current="page">Raspored</a><a href="#">Natjecanja</a><a href="#">Događanja</a><a href="#">Novosti</a><a href="#">Dokumenti</a><a href="#">O klubu</a></nav>
+<a href="#" class="btn ghost" style="font-size: 15px; padding: 11px 16px">Roditeljski račun</a>
+<a href="#" class="btn" style="font-size: 15px; padding: 11px 18px">Upiši dijete</a>
+</div></header>
+<section class="ph"><img src="img/bazen.jpg" alt="">
+<div class="w"><p class="crumb"><a href="#">Početna</a> / Raspored</p>
+<h1 class="h">Raspored treninga</h1>
+<p class="lead" style="font-size: 19px">Svi treninzi za sezonu [SEZONA]. Kad trener promijeni termin u Swim Club Manageru, promjena je odmah ovdje, bez novog PDF-a.</p></div></section>
+<section class="w sec">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<div class="chips"><a class="chip on" href="#">Svi programi</a><a class="chip" href="#">Škola plivanja</a><a class="chip" href="#">Usavršavanje</a><a class="chip" href="#">Natjecatelji</a><a class="chip" href="#">Odrasli</a></div>
+<div class="chips"><a class="chip on" href="#">Tjedan</a><a class="chip" href="#">Popis grupa</a><a class="chip" href="#">Danas</a></div>
+</div>
+<div class="card" style="padding: 24px; margin-top: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: baseline"><h2 class="h" style="margin: 0; font-size: 32px">Tjedni raspored</h2><span class="pill ok">Ažurirano iz Swim Club Managera · [DATUM]</span></div>
+<div class="grid" style="grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-top: 20px"><div style="min-width: 0"><p class="h" style="margin: 0 0 10px; font-size: 20px">Ponedjeljak</p><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">06:30</span><span style="font-weight: 600">Kadeti</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">17:00</span><span style="font-weight: 600">ŠP 1</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:00</span><span style="font-weight: 600">ŠP 3</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: #E5F4EA; color: #1E4A2C !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:30</span><span style="font-weight: 600">Usavršavanje A</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">19:30</span><span style="font-weight: 600">Juniori</span></a></div><div style="min-width: 0"><p class="h" style="margin: 0 0 10px; font-size: 20px">Utorak</p><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">06:30</span><span style="font-weight: 600">Kadeti</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">17:45</span><span style="font-weight: 600">ŠP 2</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: #E5F4EA; color: #1E4A2C !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:30</span><span style="font-weight: 600">Usavršavanje B</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--acct); color: var(--accd) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">20:00</span><span style="font-weight: 600">Odrasli</span></a></div><div style="min-width: 0"><p class="h" style="margin: 0 0 10px; font-size: 20px">Srijeda</p><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">06:30</span><span style="font-weight: 600">Kadeti</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">17:00</span><span style="font-weight: 600">ŠP 1</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:00</span><span style="font-weight: 600">ŠP 3</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: #E5F4EA; color: #1E4A2C !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:30</span><span style="font-weight: 600">Usavršavanje A</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">19:30</span><span style="font-weight: 600">Juniori</span></a></div><div style="min-width: 0"><p class="h" style="margin: 0 0 10px; font-size: 20px">Četvrtak</p><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">06:30</span><span style="font-weight: 600">Kadeti</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">17:45</span><span style="font-weight: 600">ŠP 2</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: #E5F4EA; color: #1E4A2C !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:30</span><span style="font-weight: 600">Usavršavanje B</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--acct); color: var(--accd) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">20:00</span><span style="font-weight: 600">Odrasli</span></a></div><div style="min-width: 0"><p class="h" style="margin: 0 0 10px; font-size: 20px">Petak</p><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">06:30</span><span style="font-weight: 600">Kadeti</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">17:00</span><span style="font-weight: 600">ŠP 1</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: #E5F4EA; color: #1E4A2C !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">18:30</span><span style="font-weight: 600">Usavršavanje A</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">19:30</span><span style="font-weight: 600">Juniori</span></a></div><div style="min-width: 0"><p class="h" style="margin: 0 0 10px; font-size: 20px">Subota</p><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--ink); color: #FFFFFF !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">08:00</span><span style="font-weight: 600">Juniori</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: var(--tint); color: var(--inkl) !important; border: 1px solid transparent"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">09:00</span><span style="font-weight: 600">ŠP vikend</span></a><a href="#" style="display: block; text-decoration: none; margin-bottom: 8px; padding: 10px 12px; border-radius: calc(10px * var(--r)); background: #FFFFFF; color: var(--ink) !important; border: 1px solid #C9D3DD"><span style="display: block; font-size: 13px; font-weight: 600; opacity: .85">10:00</span><span style="font-weight: 600">Procjena (besplatno)</span></a></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; font-size: 14px" class="muted"><span><i style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--tint)"></i> Škola plivanja</span><span><i style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: #E5F4EA"></i> Usavršavanje</span><span><i style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--ink)"></i> Natjecatelji</span><span><i style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--acct)"></i> Odrasli</span></div>
+</div>
+</section>
+<section class="sec white"><div class="w">
+<h2 class="t2 h">Grupe</h2>
+<p class="lead">Popis plivača otvara se uz grupu. Obitelj može u roditeljskom računu isključiti dijete iz javnog popisa.</p>
+<div style="overflow-x: auto; margin-top: 20px"><table class="tbl" style="min-width: 960px"><thead><tr><th>Grupa</th><th>Program</th><th>Dani</th><th>Vrijeme</th><th>Bazen</th><th>Trener</th><th>Mjesta</th><th></th></tr></thead><tbody><tr><td style="font-weight: 600">ŠP 1</td><td>Škola plivanja</td><td>pon, sri, pet</td><td>17:00–17:45</td><td>Mali bazen</td><td>[TRENER]</td><td><span class="pill ok">[BROJ] / 12</span></td><td><a href="#" style="font-weight: 600">Popis plivača</a></td></tr><tr><td style="font-weight: 600">ŠP 2</td><td>Škola plivanja</td><td>uto, čet</td><td>17:45–18:30</td><td>Mali bazen</td><td>[TRENER]</td><td><span class="pill warn">popunjeno</span></td><td><a href="#" style="font-weight: 600">Popis plivača</a></td></tr><tr><td style="font-weight: 600">ŠP 3</td><td>Škola plivanja</td><td>pon, sri</td><td>18:00–18:45</td><td>Mali bazen</td><td>[TRENER]</td><td><span class="pill ok">[BROJ] / 12</span></td><td><a href="#" style="font-weight: 600">Popis plivača</a></td></tr><tr><td style="font-weight: 600">Usavršavanje A</td><td>Usavršavanje</td><td>pon, sri, pet</td><td>18:30–19:30</td><td>Bazen 50 m</td><td>[TRENER]</td><td><span class="pill ok">[BROJ] / 16</span></td><td><a href="#" style="font-weight: 600">Popis plivača</a></td></tr><tr><td style="font-weight: 600">Kadeti</td><td>Natjecatelji</td><td>pon–pet</td><td>06:30–08:00</td><td>Bazen 50 m</td><td>[TRENER]</td><td><span class="pill info">po pozivu</span></td><td><a href="#" style="font-weight: 600">Popis plivača</a></td></tr><tr><td style="font-weight: 600">Odrasli</td><td>Odrasli</td><td>uto, čet</td><td>20:00–21:00</td><td>Mali bazen</td><td>[TRENER]</td><td><span class="pill ok">[BROJ] / 14</span></td><td><a href="#" style="font-weight: 600">Popis plivača</a></td></tr></tbody></table></div>
+</div></section>
+<section class="w sec"><div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div class="card" style="padding: 24px"><p class="h" style="margin: 0; font-size: 24px">Mali bazen</p><p class="muted" style="margin: 8px 0 0">[ADRESA BAZENA] · 25 m, dubina 0,9–1,2 m</p></div>
+<div class="card" style="padding: 24px"><p class="h" style="margin: 0; font-size: 24px">Bazen 50 m</p><p class="muted" style="margin: 8px 0 0">[ADRESA BAZENA] · 8 staza, ulaz s južne strane</p></div>
+<div class="card" style="padding: 24px; background: var(--tint); border-color: var(--tint)"><p class="h" style="margin: 0; font-size: 24px">Promjena termina?</p><p style="margin: 8px 0 0; color: #3D5063">Obavijest stiže e-poštom svima u grupi, a promjena je i ovdje.</p></div>
+</div></section>
+<footer style="background: var(--ink); color: var(--ond)">
+<div class="w grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; padding-top: 56px; padding-bottom: 32px; font-size: 15px; line-height: 1.7">
+<div><p class="h" style="margin: 0 0 8px; font-size: 22px; color: #FFFFFF">PK Bonaca</p>[ADRESA KLUBA]<br>[BAZEN]<br>OIB [OIB KLUBA]</div>
+<div><p style="margin: 0 0 8px; font-weight: 600; color: #FFFFFF">Kontakt</p>[E-MAIL]<br>[TELEFON]<br>Ured: [RADNO VRIJEME]</div>
+<div><p style="margin: 0 0 8px; font-weight: 600; color: #FFFFFF">Dokumenti</p>Statut · Odluka o članarini<br>Pravilnik o natjecanjima<br>Politika privatnosti</div>
+<div><p style="margin: 0 0 8px; font-weight: 600; color: #FFFFFF">Pokrovitelji</p>[POKROVITELJ 1] · [POKROVITELJ 2]<br>[POKROVITELJ 3]</div>
+</div>
+<p class="w foot-credit" style="margin: 0; padding-bottom: 24px">Fotografije: Wikimedia Commons preko Openversea, CC BY i CC BY-SA. Autori: Yanjipy, Tyuvc, Rico Shen, Schwimmschule Steiner, U.S. Army, JD Lasica, Georgios Liakopoulos, KeepActive Australia, Elekes Andor.</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2161}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

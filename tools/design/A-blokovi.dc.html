@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<title>Baza blokova A</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Inter:wght@400;500;600&family=Barlow+Condensed:wght@700;800&family=Figtree:wght@700;800&display=swap" rel="stylesheet">
+<style>
+.bk{--ink:#0B2540;--ink2:#13385C;--inkl:#00507A;--acc:#D1A73F;--accd:#6B5317;--acct:#F6EDD2;--link:#0068A0;--tint:#E6F3FA;--lite:#8FD3E8;--ond:#D5E6F0;--bg:#F6F8FA;--fh:'Archivo',sans-serif;--fs:85%;--tt:none;--r:1;--onacc:#0B2540}
+.bk:has(#c2:checked){--ink:#3A0D12;--ink2:#5A1820;--inkl:#7A1E28;--acc:#C8102E;--accd:#9E0B22;--acct:#FBE3E6;--link:#B00D28;--tint:#F7ECEC;--lite:#FFB3BD;--ond:#F3DADD;--bg:#FAF7F7;--onacc:#FFFFFF}
+.bk:has(#c3:checked){--ink:#0E3B2E;--ink2:#185443;--inkl:#1E6B54;--acc:#E0A800;--accd:#7A5B00;--acct:#FFF4CC;--link:#16765A;--tint:#E3F3EC;--lite:#9FE3C6;--ond:#D6EBE2;--bg:#F6F9F7;--onacc:#1A1A1A}
+.bk:has(#c4:checked){--ink:#111111;--ink2:#2A2A2A;--inkl:#333333;--acc:#0057FF;--accd:#0040BD;--acct:#E3ECFF;--link:#0047D1;--tint:#EEF0F3;--lite:#9DBBFF;--ond:#DDDDDD;--bg:#F7F7F7;--onacc:#FFFFFF}
+.bk:has(#f2:checked){--fh:'Barlow Condensed',sans-serif;--fs:100%;--tt:uppercase}
+.bk:has(#f3:checked){--fh:'Figtree',sans-serif;--fs:100%;--tt:none}
+.bk:has(#r2:checked){--r:0}
+.bk:has(#r3:checked){--r:1.8}
+.sw{position:sticky;top:0;z-index:5;background:#FFFFFF;border-bottom:1px solid #E2E8EE;box-shadow:0 4px 16px rgba(11,37,64,.06)}
+.sw .w{display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;padding-top:14px;padding-bottom:14px}
+.sw fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sw legend{float:left;margin-right:8px;font-size:13px;font-weight:600;color:#5A6B7B}
+.sw input{position:absolute;opacity:0}
+.sw label{cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid #C9D3DD;border-radius:999px;font-size:14px;font-weight:500}
+.sw input:checked+label{border-color:var(--ink);background:var(--ink);color:#FFFFFF}
+.sw input:focus-visible+label{outline:3px solid var(--link);outline-offset:2px}
+.sw i{width:14px;height:14px;border-radius:50%;display:inline-block}
+
+body{margin:0;background:var(--bg)}
+.bk{font-family:Inter,sans-serif;color:var(--ink);background:var(--bg)}
+.bk a{color:var(--ink)}
+.h{font-family:var(--fh);font-stretch:var(--fs);font-weight:800;text-transform:var(--tt)}
+.w{max-width:1240px;margin:0 auto;padding-left:32px;padding-right:32px;box-sizing:border-box}
+.spec{background:var(--ink);color:var(--ond);font-size:14px}
+.spec .w{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;padding-top:14px;padding-bottom:14px}
+.spec b{color:#FFFFFF;font-size:17px}
+.spec code{font-family:Inter,sans-serif;font-weight:600;color:var(--lite)}
+.spec .src{margin-left:auto}
+.sec{padding-top:64px;padding-bottom:72px}
+.sec.white{background:#FFFFFF}
+.t2{margin:0;font-size:44px;line-height:1.05}
+.lead{margin:10px 0 0;font-size:17px;line-height:1.55;color:#3D5063;max-width:640px}
+.card{background:#FFFFFF;border:1px solid #E2E8EE;border-radius:calc(16px * var(--r))}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:14px 22px;border-radius:calc(12px * var(--r));background:var(--acc);color:var(--onacc) !important}
+.btn.ghost{background:#FFFFFF;color:var(--ink) !important;border:1px solid #C9D3DD}
+.lbl{font-size:13px;font-weight:600;color:var(--link)}
+.pill{font-size:13px;font-weight:600;padding:6px 10px;border-radius:calc(999px * var(--r))}
+.grid{display:grid;gap:18px}
+.img{display:block;width:100%;object-fit:cover}
+details{border-bottom:1px solid #E2E8EE}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-size:18px;font-weight:600}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--link)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 18px;font-size:16px;line-height:1.6;color:#3D5063;max-width:760px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #E2E8EE}
+th{font-size:13px;color:#5A6B7B;font-weight:600}
+</style>
+</helmet>
+<div class="bk">
+<div class="sw"><div class="w">
+<span style="display: flex; align-items: center; gap: 10px"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--ink)"/><path d="M8 22c4-3 8 3 12 0s8 3 12 0M8 28c4-3 8 3 12 0s8 3 12 0" stroke="var(--lite)" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><span style="font-size: 13px; line-height: 1.3; color: #5A6B7B">Logo kluba<br>(Site Logo)</span></span>
+<fieldset><legend>Boje kluba</legend>
+<input type="radio" name="c" id="c1" checked><label for="c1"><i style="background: #0B2540"></i><i style="background: #D1A73F"></i>Plavo-žuta</label>
+<input type="radio" name="c" id="c2"><label for="c2"><i style="background: #3A0D12"></i><i style="background: #C8102E"></i>Crveno-bijela</label>
+<input type="radio" name="c" id="c3"><label for="c3"><i style="background: #0E3B2E"></i><i style="background: #E0A800"></i>Zeleno-žuta</label>
+<input type="radio" name="c" id="c4"><label for="c4"><i style="background: #111111"></i><i style="background: #0057FF"></i>Crno-plava</label>
+</fieldset>
+<fieldset><legend>Font naslova</legend>
+<input type="radio" name="f" id="f1" checked><label for="f1">Archivo</label>
+<input type="radio" name="f" id="f2"><label for="f2">Barlow Condensed</label>
+<input type="radio" name="f" id="f3"><label for="f3">Figtree</label>
+</fieldset>
+<fieldset><legend>Kutovi</legend>
+<input type="radio" name="r" id="r1" checked><label for="r1">Blago</label>
+<input type="radio" name="r" id="r2"><label for="r2">Oštro</label>
+<input type="radio" name="r" id="r3"><label for="r3">Zaobljeno</label>
+</fieldset>
+</div></div>
+
+
+<section style="background: var(--ink); color: #FFFFFF">
+<div class="w" style="padding-top: 72px; padding-bottom: 56px">
+<h1 class="h" style="margin: 0; font-size: 64px; line-height: 1">Baza blokova · dizajn A</h1>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; max-width: 760px; color: var(--ond)">Svaka sekcija je jedan blok s varijantama. Stranice se slažu od njih. Sekcije iz smjerova B, C i D ovdje su prebačene u izgled A. Traka iznad svakog bloka navodi klasu, varijante i odakle dolaze podaci.</p>
+<p style="margin: 12px 0 0; font-size: 18px; line-height: 1.6; max-width: 760px; color: var(--ond)">Prekidači gore mijenjaju cijelu stranicu: tako klub bira svoje boje, logo, font i oblik. U temi su to palete i stilovi u Izgled → Uređivač → Stilovi, a svaki blok uz to ima svoje varijante.</p>
+</div>
+</section>
+
+<section class="w sec">
+<h2 class="t2 h">Popis blokova</h2>
+<div style="overflow-x: auto; margin-top: 20px">
+<table style="width: 100%; min-width: 900px; border-collapse: collapse; font-size: 15px; background: #FFFFFF; border: 1px solid #E2E8EE">
+<thead><tr><th>Blok</th><th>Klasa</th><th>Varijante</th><th>Podaci</th><th>Gdje se vidi</th></tr></thead>
+<tbody>
+<sc-for list="{{index}}" as="r" hint-placeholder-count="22">
+<tr><td style="font-weight: 600">{{r.n}}</td><td style="color: var(--link); font-weight: 600">{{r.c}}</td><td>{{r.v}}</td><td>{{r.d}}</td><td style="color: #3D5063">{{r.w}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- b-quick-links -->
+<div class="spec"><div class="w"><b>Brzi ulazi</b><code>b-quick-links</code><span>varijante: --icons, --photo</span><span class="src">tema · iz smjera C</span></div></div>
+<section class="w sec">
+<h2 class="t2 h">Što vas zanima?</h2>
+<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 24px">
+<sc-for list="{{quick}}" as="q" hint-placeholder-count="4">
+<a href="#" class="card" style="text-decoration: none; padding: 22px; display: flex; gap: 16px; align-items: center">
+<span aria-hidden="true" style="width: 52px; height: 52px; flex-shrink: 0; border-radius: calc(14px * var(--r)); background: {{q.bg}}; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="{{q.fg}}" stroke-width="2" stroke-linecap="round"><path d="{{q.icon}}"/></svg></span>
+<span><span style="display: block; font-size: 18px; font-weight: 600">{{q.t}}</span><span style="font-size: 14px; color: #5A6B7B">{{q.d}}</span></span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- b-perks -->
+<div class="spec"><div class="w"><b>Prednosti kluba</b><code>b-perks</code><span>varijante: --light, --dark</span><span class="src">tema · iz smjera D</span></div></div>
+<section style="background: #FFFFFF; border-bottom: 1px solid #E2E8EE">
+<div class="w grid" style="grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px; padding-top: 40px; padding-bottom: 40px">
+<sc-for list="{{perks}}" as="k" hint-placeholder-count="4">
+<div style="display: flex; gap: 14px">
+<span class="h" style="font-size: 40px; line-height: 1; color: var(--link)">{{k.n}}</span>
+<span><span style="display: block; font-size: 17px; font-weight: 600">{{k.t}}</span><span style="font-size: 15px; line-height: 1.5; color: #3D5063">{{k.d}}</span></span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- b-program-finder -->
+<div class="spec"><div class="w"><b>Program po uzrastu</b><code>b-program-finder</code><span>varijante: --tabs</span><span class="src">tema (stranice programa) + SCM slobodna mjesta · iz smjera C</span></div></div>
+<section class="w sec">
+<h2 class="t2 h">Koji je program za moje dijete?</h2>
+<div role="tablist" aria-label="Uzrast" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px">
+<span role="tab" aria-selected="true" class="pill" style="font-size: 15px; padding: 10px 16px; background: var(--ink); color: #FFFFFF">4–6 godina</span>
+<span role="tab" class="pill" style="font-size: 15px; padding: 10px 16px; border: 1px solid #C9D3DD">6–10 godina</span>
+<span role="tab" class="pill" style="font-size: 15px; padding: 10px 16px; border: 1px solid #C9D3DD">8–14 godina</span>
+<span role="tab" class="pill" style="font-size: 15px; padding: 10px 16px; border: 1px solid #C9D3DD">Natjecatelji</span>
+<span role="tab" class="pill" style="font-size: 15px; padding: 10px 16px; border: 1px solid #C9D3DD">Odrasli</span>
+</div>
+<div class="card" role="tabpanel" style="margin-top: 18px; overflow: hidden; display: flex; flex-wrap: wrap">
+<img src="img/prsno.jpg" alt="" class="img" style="flex: 1 1 380px; width: 0; min-height: 320px">
+<div style="flex: 999 1 480px; min-width: 0; padding: 32px">
+<p class="lbl" style="margin: 0">4–6 godina · dva tjedna</p>
+<p class="h" style="margin: 6px 0 10px; font-size: 38px">Obuka neplivača</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3D5063">Deset susreta u plitkom bazenu. Dijete se navikava na vodu i uči plutati. Zadnji dan roditelji gledaju s tribine.</p>
+<div class="grid" style="grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 20px">
+<div style="background: var(--bg); border-radius: calc(12px * var(--r)); padding: 14px"><span style="display: block; font-size: 13px; color: #5A6B7B">Cijena</span><span class="h" style="font-size: 24px">[CIJENA] €</span></div>
+<div style="background: var(--bg); border-radius: calc(12px * var(--r)); padding: 14px"><span style="display: block; font-size: 13px; color: #5A6B7B">Sljedeći tečaj</span><span class="h" style="font-size: 24px">[DATUM]</span></div>
+<div style="background: #E5F4EA; border-radius: calc(12px * var(--r)); padding: 14px"><span style="display: block; font-size: 13px; color: #1E6B3A">Slobodno</span><span class="h" style="font-size: 24px; color: #1E4A2C">[BROJ] mjesta</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px"><a href="#" class="btn">Prijavi dijete</a><a href="#" class="btn ghost">Sve o programu</a></div>
+</div>
+</div>
+</section>
+
+<!-- b-pricing -->
+<div class="spec"><div class="w"><b>Cijene programa</b><code>b-pricing</code><span>varijante: --cards, --table</span><span class="src">SCM (članarine) ili ručno · iz smjera D</span></div></div>
+<section class="sec white">
+<div class="w">
+<h2 class="t2 h">Programi i cijene</h2>
+<p class="lead">Cijene prema odluci o članarini za sezonu [SEZONA]. Drugo dijete u obitelji: [POPUST].</p>
+<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 28px">
+<sc-for list="{{plans}}" as="p" hint-placeholder-count="4">
+<div style="border: 2px solid {{p.border}}; border-radius: calc(16px * var(--r)); padding: 26px; display: flex; flex-direction: column; gap: 10px; background: #FFFFFF">
+<span class="lbl">{{p.age}}</span>
+<span class="h" style="font-size: 26px">{{p.name}}</span>
+<span><span class="h" style="font-size: 40px; color: var(--ink)">[CIJENA] €</span><span style="font-size: 15px; color: #5A6B7B"> {{p.per}}</span></span>
+<ul style="margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.8; color: #3D5063; flex-grow: 1"><li>{{p.a}}</li><li>{{p.b}}</li><li>{{p.c}}</li></ul>
+<a href="#" class="btn" style="text-align: center; background: {{p.btn}}">Grupe i upis</a>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- b-strokes -->
+<div class="spec"><div class="w"><b>Četiri tehnike</b><code>b-strokes</code><span>varijante: --photo, --plain</span><span class="src">tema · iz smjera D</span></div></div>
+<section style="background: var(--ink); color: #FFFFFF">
+<div class="w sec">
+<h2 class="t2 h">Četiri tehnike, jedan put</h2>
+<p class="lead" style="color: var(--ond)">Što dijete uči u školi plivanja, redom kojim uči.</p>
+<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 32px">
+<sc-for list="{{strokes}}" as="s" hint-placeholder-count="4">
+<div style="background: var(--ink2); border-radius: calc(16px * var(--r)); overflow: hidden">
+<img src="{{s.img}}" alt="" class="img" style="height: 180px">
+<div style="padding: 20px">
+<span class="pill" style="background: var(--lite); color: var(--ink)">{{s.when}}</span>
+<p class="h" style="margin: 12px 0 6px; font-size: 28px">{{s.name}}</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--ond)">{{s.d}}</p>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- b-pathway -->
+<div class="spec"><div class="w"><b>Put plivača</b><code>b-pathway</code><span>varijante: --steps</span><span class="src">tema (poveznice na programe) · iz smjera B</span></div></div>
+<section class="w sec">
+<h2 class="t2 h">Put plivača</h2>
+<p class="lead">Od prvog susreta s vodom do natjecanja. Svaki korak ima svoju stranicu s grupama, rasporedom i upisom.</p>
+<ol style="list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="5">
+<li style="position: relative; padding: 0 18px 0 0">
+<div style="display: flex; align-items: center"><span class="h" style="width: 48px; height: 48px; border-radius: 50%; background: {{s.bg}}; color: #FFFFFF; outline: 2px solid #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0">{{s.n}}</span><span aria-hidden="true" style="flex-grow: 1; height: 3px; background: repeating-linear-gradient(90deg, var(--acc) 0 10px, #FFFFFF 10px 20px, var(--link) 20px 30px, #FFFFFF 30px 40px)"></span></div>
+<a href="#" class="h" style="display: block; margin-top: 16px; font-size: 24px; text-decoration: none">{{s.name}}</a>
+<p style="margin: 6px 0 0; font-size: 15px; line-height: 1.5; color: #3D5063">{{s.text}}</p>
+</li>
+</sc-for>
+</ol>
+</section>
+
+<!-- b-competitions -->
+<div class="spec"><div class="w"><b>Natjecanja</b><code>b-competitions</code><span>varijante: --list, --card</span><span class="src">SCM [competition_calendar] · iz smjera B</span></div></div>
+<section class="sec white">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 28px">
+<div style="flex: 999 1 560px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px"><h2 class="t2 h">Natjecanja</h2><a href="#" style="font-weight: 600">Cijela sezona →</a></div>
+<div style="margin-top: 16px">
+<sc-for list="{{meets}}" as="m" hint-placeholder-count="4">
+<a href="#" style="text-decoration: none; display: flex; flex-wrap: wrap; align-items: center; gap: 20px; padding: 18px 0; border-top: 1px solid #E2E8EE">
+<span style="width: 84px; text-align: center; background: var(--bg); border-radius: calc(12px * var(--r)); padding: 10px 0"><span class="h" style="display: block; font-size: 28px; line-height: 1">{{m.d}}</span><span style="font-size: 13px; color: #5A6B7B">{{m.mo}}</span></span>
+<span style="flex: 1 1 260px; min-width: 0"><span class="h" style="display: block; font-size: 24px">{{m.name}}</span><span style="font-size: 15px; color: #3D5063">{{m.place}}</span></span>
+<span class="pill" style="background: {{m.bg}}; color: {{m.fg}}">{{m.status}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+<!-- b-swimmer-month -->
+<div style="flex: 1 1 340px">
+<div class="card" style="overflow: hidden">
+<img src="img/kraul.jpg" alt="Najplivač mjeseca u kraulu" class="img" style="aspect-ratio: 4 / 3">
+<div style="padding: 22px">
+<p class="lbl" style="margin: 0">Najplivač mjeseca · [MJESEC]</p>
+<p class="h" style="margin: 6px 0 4px; font-size: 30px">[IME I PREZIME]</p>
+<p style="margin: 0; font-size: 15px; color: #3D5063">[KATEGORIJA] · [DISCIPLINA]</p>
+<div class="grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px">
+<div style="background: var(--bg); border-radius: calc(12px * var(--r)); padding: 12px"><span style="display: block; font-size: 13px; color: #5A6B7B">Osobni rekord</span><span class="h" style="font-size: 24px">[VRIJEME]</span></div>
+<div style="background: var(--bg); border-radius: calc(12px * var(--r)); padding: 12px"><span style="display: block; font-size: 13px; color: #5A6B7B">Dolasci</span><span class="h" style="font-size: 24px">[POSTOTAK]</span></div>
+</div>
+</div>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #5A6B7B"><b>b-swimmer-month</b> · SCM [member_results] · fotografija samo uz privolu roditelja</p>
+</div>
+</div>
+</section>
+
+<!-- b-parent-account -->
+<div class="spec"><div class="w"><b>Roditeljski račun</b><code>b-parent-account</code><span>varijante: --teaser, --dashboard</span><span class="src">SCM (članarine, dolasci, natjecanja) · iz smjera C</span></div></div>
+<section style="background: var(--ink); color: var(--ond)">
+<div class="w sec" style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 400px">
+<h2 class="t2 h" style="color: #FFFFFF">Vaš roditeljski račun</h2>
+<p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6">Prijavom vidite samo svoje dijete: članarine i uplatnice, dolaske, prijave na natjecanja i rezultate. Kontakt možete sami ispraviti.</p>
+<a href="#" class="btn" style="margin-top: 22px">Prijava u račun</a>
+</div>
+<div style="flex: 999 1 540px; min-width: 0; background: #FFFFFF; color: var(--ink); border-radius: calc(18px * var(--r)); padding: 24px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; color: #5A6B7B">Primjer prikaza · [IME DJETETA] · ŠP 2</p>
+<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 14px">
+<div style="background: #E5F4EA; border-radius: calc(12px * var(--r)); padding: 16px"><span style="display: block; font-size: 13px; color: #1E6B3A">Članarina · [MJESEC]</span><span class="h" style="font-size: 24px; color: #1E4A2C">Plaćeno</span></div>
+<div style="background: var(--bg); border-radius: calc(12px * var(--r)); padding: 16px"><span style="display: block; font-size: 13px; color: #5A6B7B">Dolasci ove sezone</span><span class="h" style="font-size: 24px">[BROJ] / [BROJ]</span></div>
+<div style="background: var(--acct); border-radius: calc(12px * var(--r)); padding: 16px"><span style="display: block; font-size: 13px; color: var(--accd)">Sljedeći trening</span><span class="h" style="font-size: 24px">Uto 17:45</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; font-size: 15px; font-weight: 600"><a href="#">Uplatnica s barkodom</a><span aria-hidden="true">·</span><a href="#">Prijave na natjecanja</a><span aria-hidden="true">·</span><a href="#">Narudžba opreme</a></div>
+</div>
+</div>
+</section>
+
+<!-- b-feature-cards -->
+<div class="spec"><div class="w"><b>Kartice s fotografijom</b><code>b-feature-cards</code><span>varijante: --photo, --tinted</span><span class="src">tema · iz smjera C</span></div></div>
+<section class="w sec">
+<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px">
+<sc-for list="{{features}}" as="f" hint-placeholder-count="3">
+<a href="#" class="card" style="text-decoration: none; overflow: hidden; display: flex; flex-direction: column">
+<img src="{{f.img}}" alt="" class="img" style="height: 210px">
+<span style="padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<span class="lbl">{{f.l}}</span>
+<span class="h" style="font-size: 28px">{{f.t}}</span>
+<span style="font-size: 16px; line-height: 1.55; color: #3D5063">{{f.d}}</span>
+<span style="font-weight: 600; color: var(--accd)">{{f.cta}} →</span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- b-news--list -->
+<div class="spec"><div class="w"><b>Novosti</b><code>b-news</code><span>varijante: --featured (početna), --list (ovdje)</span><span class="src">WordPress objave po kategorijama · iz smjera B</span></div></div>
+<section class="sec white">
+<div class="w" style="display: flex; flex-wrap: wrap; gap: 36px">
+<div style="flex: 999 1 560px; min-width: 0">
+<h2 class="t2 h">Novosti</h2>
+<div style="margin-top: 12px">
+<sc-for list="{{news}}" as="n" hint-placeholder-count="4">
+<a href="#" style="text-decoration: none; display: flex; gap: 20px; align-items: center; padding: 16px 0; border-top: 1px solid #E2E8EE">
+<img src="{{n.img}}" alt="" style="width: 170px; height: 110px; object-fit: cover; border-radius: calc(12px * var(--r)); flex-shrink: 0">
+<span style="display: flex; flex-direction: column; gap: 6px"><span class="lbl">{{n.cat}} · [DATUM]</span><span class="h" style="font-size: 23px; line-height: 1.15">{{n.t}}</span></span>
+</a>
+</sc-for>
+</div>
+</div>
+<!-- b-doc-links -->
+<div style="flex: 1 1 340px">
+<div class="card" style="padding: 26px">
+<p class="h" style="margin: 0; font-size: 26px">Kutak za natjecatelje</p>
+<ul style="margin: 12px 0 0; padding: 0; list-style: none">
+<sc-for list="{{docs}}" as="d" hint-placeholder-count="5">
+<li style="border-top: 1px solid #E2E8EE"><a href="#" style="display: flex; justify-content: space-between; gap: 12px; padding: 13px 0; text-decoration: none; font-size: 16px"><span>{{d.t}}</span><span style="font-size: 13px; color: #5A6B7B">{{d.f}}</span></a></li>
+</sc-for>
+</ul>
+</div>
+<p style="margin: 10px 0 0; font-size: 13px; color: #5A6B7B"><b>b-doc-links</b> · WordPress mediji, samo zadnja verzija · iz smjera B</p>
+</div>
+</div>
+</section>
+
+<!-- b-faq -->
+<div class="spec"><div class="w"><b>Česta pitanja</b><code>b-faq</code><span>varijante: --accordion</span><span class="src">tema (core Details blok) · iz smjera C</span></div></div>
+<section class="w sec" style="display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 1 1 320px">
+<h2 class="t2 h">Česta pitanja roditelja</h2>
+<p class="lead">Ne nalazite odgovor? Pišite na [E-MAIL] ili nazovite [TELEFON].</p>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; border-top: 1px solid #E2E8EE">
+<details open><summary>Što dijete treba ponijeti?</summary><p>Kupaći kostim, kapicu, naočale, ručnik, papuče i bočicu vode. Klupsku kapicu možete naručiti u roditeljskom računu.</p></details>
+<details><summary>Ima li popusta za drugo dijete?</summary><p>Da, prema odluci o članarini za tekuću sezonu.</p></details>
+<details><summary>Što ako dijete propusti trening?</summary><p>Javite treneru. Propušteni trening može se nadoknaditi u drugoj grupi istog programa ako ima mjesta.</p></details>
+<details><summary>Kako dobivam uplatnicu?</summary><p>Početkom mjeseca e-poštom i u roditeljskom računu, s barkodom za plaćanje mobilnim bankarstvom.</p></details>
+</div>
+</section>
+
+<!-- varijante -->
+<div class="spec"><div class="w"><b>Varijante jednog bloka</b><code>b-programs--outline · --filled · --photo</code><span>isti sadržaj, drugi stil</span><span class="src">urednik bira varijantu u bočnoj traci bloka</span></div></div>
+<section class="w sec">
+<h2 class="t2 h">Isti blok, tri stila</h2>
+<p class="lead">Svaki blok ima nekoliko varijanti. Boje i font dolaze iz palete kluba, pa svaka varijanta odmah prati klupske boje.</p>
+<div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-top: 28px">
+<div><p class="lbl" style="margin: 0 0 10px">--outline</p>
+<a href="#" class="card" style="text-decoration: none; padding: 24px; display: flex; flex-direction: column; gap: 10px; min-height: 230px"><span class="lbl">6–10 godina</span><span class="h" style="font-size: 30px">Škola plivanja</span><span style="font-size: 15px; line-height: 1.5; color: #3D5063; flex-grow: 1">Četiri tehnike kroz sezonu, u malim grupama.</span><span style="font-weight: 600; color: var(--accd)">Grupe i cijena →</span></a></div>
+<div><p class="lbl" style="margin: 0 0 10px">--filled</p>
+<a href="#" style="text-decoration: none; padding: 24px; display: flex; flex-direction: column; gap: 10px; min-height: 230px; background: var(--ink); color: #FFFFFF; border-radius: calc(16px * var(--r))"><span style="font-size: 13px; font-weight: 600; color: var(--lite)">6–10 godina</span><span class="h" style="font-size: 30px">Škola plivanja</span><span style="font-size: 15px; line-height: 1.5; color: var(--ond); flex-grow: 1">Četiri tehnike kroz sezonu, u malim grupama.</span><span style="align-self: flex-start; font-weight: 600; padding: 10px 16px; border-radius: calc(10px * var(--r)); background: var(--acc); color: var(--onacc)">Grupe i cijena</span></a></div>
+<div><p class="lbl" style="margin: 0 0 10px">--photo</p>
+<a href="#" style="text-decoration: none; position: relative; overflow: hidden; display: flex; align-items: flex-end; min-height: 278px; color: #FFFFFF; border-radius: calc(16px * var(--r))"><img src="img/kraul.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, color-mix(in srgb, var(--ink) 92%, transparent) 100%)"></span><span style="position: relative; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 600; color: var(--lite)">6–10 godina</span><span class="h" style="font-size: 30px">Škola plivanja</span><span style="font-weight: 600">Grupe i cijena →</span></span></a></div>
+</div>
+</section>
+
+<!-- b-cta -->
+<div class="spec"><div class="w"><b>Poziv na upis</b><code>b-cta</code><span>varijante: --accent, --photo</span><span class="src">tema · već u smjeru A</span></div></div>
+<section style="position: relative; overflow: hidden; color: var(--onacc)">
+<img src="img/blokovi.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--acc) 95%, transparent) 0%, color-mix(in srgb, var(--acc) 80%, transparent) 50%, color-mix(in srgb, var(--acc) 30%, transparent) 100%)"></div>
+<div class="w" style="position: relative; padding-top: 80px; padding-bottom: 80px">
+<h2 class="h" style="margin: 0; font-size: 56px; line-height: 1">Upisi za sezonu [SEZONA]<br>su otvoreni.</h2>
+<p style="margin: 14px 0 0; font-size: 18px; max-width: 520px">Prijava traje dvije minute. Klub vas kontaktira kad potvrdi mjesto u grupi.</p>
+<a href="#" class="btn ghost" style="margin-top: 24px; border: 0; color: var(--accd) !important">Prijava za upis</a>
+</div>
+</section>
+
+<footer style="background: var(--ink); color: var(--ond)">
+<p class="w" style="margin: 0; padding-top: 24px; padding-bottom: 24px; font-size: 12px; opacity: 0.75">Fotografije: Wikimedia Commons preko Openversea, CC BY i CC BY-SA. Autori: Yanjipy, Tyuvc, Rico Shen, Schwimmschule Steiner, U.S. Army, JD Lasica, Georgios Liakopoulos, KeepActive Australia, Elekes Andor.</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8950}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const open = { bg: '#E5F4EA', fg: '#1E6B3A' };
+    const soon = { bg: 'var(--tint)', fg: 'var(--inkl)' };
+    return {
+      index: [
+        { n: 'Zaglavlje', c: 'c-header', v: '--default', d: 'tema', w: 'sve stranice' },
+        { n: 'Slajder', c: 'b-hero', v: '--slider, --page', d: 'objave i stranice', w: 'Početna A, Program' },
+        { n: 'Brzi ulazi', c: 'b-quick-links', v: '--icons, --photo', d: 'tema', w: 'ovdje (iz C)' },
+        { n: 'Prednosti kluba', c: 'b-perks', v: '--light, --dark', d: 'tema', w: 'ovdje (iz D)' },
+        { n: 'Programi', c: 'b-programs', v: '--cards', d: 'stranice programa', w: 'Početna A' },
+        { n: 'Program po uzrastu', c: 'b-program-finder', v: '--tabs', d: 'stranice programa + SCM', w: 'ovdje (iz C)' },
+        { n: 'Cijene', c: 'b-pricing', v: '--cards, --table', d: 'SCM ili ručno', w: 'ovdje (iz D), Program' },
+        { n: 'Raspored', c: 'b-schedule', v: '--table, --today', d: 'SCM [groups_schedule]', w: 'Početna A, mobitel' },
+        { n: 'Grupe', c: 'b-groups', v: '--cards', d: 'SCM [groups_schedule] + [member_list]', w: 'Program' },
+        { n: 'Četiri tehnike', c: 'b-strokes', v: '--photo, --plain', d: 'tema', w: 'ovdje (iz D)' },
+        { n: 'Put plivača', c: 'b-pathway', v: '--steps', d: 'tema', w: 'ovdje (iz B)' },
+        { n: 'Natjecanja', c: 'b-competitions', v: '--list, --card', d: 'SCM [competition_calendar]', w: 'ovdje (iz B), Početna A' },
+        { n: 'Najplivač mjeseca', c: 'b-swimmer-month', v: '--card', d: 'SCM [member_results]', w: 'ovdje (iz B)' },
+        { n: 'Roditeljski račun', c: 'b-parent-account', v: '--teaser, --dashboard', d: 'SCM', w: 'ovdje (iz C), Početna A' },
+        { n: 'Kartice s fotografijom', c: 'b-feature-cards', v: '--photo, --tinted', d: 'tema', w: 'ovdje (iz C)' },
+        { n: 'Novosti', c: 'b-news', v: '--featured, --list', d: 'objave po kategorijama', w: 'Početna A, ovdje (iz B)' },
+        { n: 'Događanja', c: 'b-events', v: '--cards', d: 'stranice događanja', w: 'Početna A' },
+        { n: 'Dokumenti', c: 'b-doc-links', v: '--list', d: 'mediji, zadnja verzija', w: 'ovdje (iz B), mobitel' },
+        { n: 'Česta pitanja', c: 'b-faq', v: '--accordion', d: 'core Details', w: 'ovdje (iz C)' },
+        { n: 'Upis u koracima', c: 'b-steps', v: '--numbered', d: 'tema', w: 'Program' },
+        { n: 'Galerija', c: 'b-gallery', v: '--mosaic', d: 'core Gallery', w: 'Program' },
+        { n: 'Poziv na upis', c: 'b-cta', v: '--accent, --photo', d: 'tema + SCM [registration]', w: 'Početna A, ovdje' }
+      ],
+      quick: [
+        { t: 'Kada je trening?', d: 'Raspored svih grupa', bg: 'var(--tint)', fg: 'var(--ink)', icon: 'M3 6h18v15H3zM3 11h18M8 3v4M16 3v4' },
+        { t: 'Upis djeteta', d: 'Programi po uzrastu', bg: 'var(--acct)', fg: 'var(--accd)', icon: 'M12 5v14M5 12h14' },
+        { t: 'Članarina i uplatnica', d: 'Plaćanje barkodom', bg: '#E5F4EA', fg: '#1E4A2C', icon: 'M3 7h18v11H3zM7 11v3M10 11v3M13 11v3M16 11v3' },
+        { t: 'Natjecanja', d: 'Kalendar i prijave', bg: 'var(--tint)', fg: 'var(--ink)', icon: 'M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4' }
+      ],
+      perks: [
+        { n: '[BROJ]', t: 'licenciranih trenera', d: 'Svaka grupa ima svog trenera.' },
+        { n: '[BROJ]', t: 'djece najviše u grupi', d: 'Male grupe u školi plivanja.' },
+        { n: '2', t: 'bazena', d: '25 m za školu, 50 m za natjecatelje.' },
+        { n: '[GODINA]', t: 'godina osnutka', d: 'Klub s tradicijom u gradu.' }
+      ],
+      plans: [
+        { age: '4–6 godina', name: 'Obuka neplivača', per: '/ tečaj', a: 'Dva tjedna, 10 susreta', b: 'Plitki bazen', c: 'Prilagodba na vodu', border: '#E2E8EE', btn: 'var(--ink)' },
+        { age: '6–10 godina', name: 'Škola plivanja', per: '/ mjesečno', a: '3 treninga tjedno', b: 'Četiri tehnike', c: 'Male grupe', border: 'var(--acc)', btn: 'var(--acc)' },
+        { age: '8–14 godina', name: 'Usavršavanje', per: '/ mjesečno', a: '3–4 treninga tjedno', b: 'Bazen 50 m', c: 'Bez obveze natjecanja', border: '#E2E8EE', btn: 'var(--ink)' },
+        { age: 'Odrasli', name: 'Rekreacija', per: '/ mjesečno', a: '2 večernja termina', b: 'Svaka razina', c: 'Korekcija tehnike', border: '#E2E8EE', btn: 'var(--ink)' }
+      ],
+      strokes: [
+        { name: 'Kraul', when: 'Jesen', d: 'Disanje u stranu i rad nogu.', img: 'img/kraul.jpg' },
+        { name: 'Leđno', when: 'Zima', d: 'Ravnoteža na leđima i ritam ruku.', img: 'img/ledno.jpg' },
+        { name: 'Prsno', when: 'Proljeće', d: 'Koordinacija ruku i nogu, klizanje.', img: 'img/prsno.jpg' },
+        { name: 'Leptir', when: 'Lipanj', d: 'Valovit pokret tijela, osnove.', img: 'img/leptir.jpg' }
+      ],
+      steps: [
+        { n: '1', name: 'Obuka neplivača', text: 'Prvi susret s vodom, 4–6 godina.', bg: 'var(--link)' },
+        { n: '2', name: 'Škola plivanja', text: 'Četiri tehnike, 6–10 godina.', bg: 'var(--link)' },
+        { n: '3', name: 'Usavršavanje', text: 'Više treninga, bez obveze natjecanja.', bg: 'var(--inkl)' },
+        { n: '4', name: 'Natjecatelji', text: 'Po pozivu trenera, prema normama HPS-a.', bg: 'var(--ink)' },
+        { n: '5', name: 'Odrasli', text: 'Večernji termini, svaka razina.', bg: 'var(--accd)' }
+      ],
+      meets: [
+        { d: '[DD]', mo: '[MJESEC]', name: 'Miting rekorda', place: '[GRAD] · 25 m · mlađi kadeti – seniori', status: 'Prijave otvorene', ...open },
+        { d: '[DD]', mo: '[MJESEC]', name: 'Prvenstvo regije', place: '[GRAD] · 50 m · dobne kategorije', status: 'Prijave otvorene', ...open },
+        { d: '[DD]', mo: '[MJESEC]', name: 'Zimsko prvenstvo Hrvatske', place: '[GRAD] · 25 m · po normama', status: 'Uskoro', ...soon },
+        { d: '[DD]', mo: '[MJESEC]', name: 'Miting kluba', place: 'Domaći bazen · svi uzrasti', status: 'Uskoro', ...soon }
+      ],
+      features: [
+        { l: 'Rezultati · [DATUM]', t: 'Iz kluba', d: 'Medalje, osobni rekordi i najplivač mjeseca.', cta: 'Sve novosti', img: 'img/start.jpg' },
+        { l: 'Srpanj – kolovoz', t: 'Ljeto u klubu', d: 'Ljetna škola plivanja, dječji kamp i maraton na otvorenom.', cta: 'Događanja', img: 'img/maraton-2.jpg' },
+        { l: 'Za roditelje', t: 'Prvi dan na bazenu', d: 'Što ponijeti, gdje je svlačionica i kako izgleda prvi trening.', cta: 'Pročitaj', img: 'img/bazen.jpg' }
+      ],
+      news: [
+        { cat: 'Rezultati', t: 'Medalje na državnom prvenstvu za kadete', img: 'img/start-ledno.jpg' },
+        { cat: 'Rezultati', t: 'Uspješan vikend na međunarodnom mitingu', img: 'img/leptir.jpg' },
+        { cat: 'Najplivač mjeseca', t: 'Najplivač mjeseca – [MJESEC]', img: 'img/kraul.jpg' },
+        { cat: 'Obavijesti', t: 'Skupština kluba – [DATUM]', img: 'img/blokovi.jpg' }
+      ],
+      docs: [
+        { t: 'Norme za prvenstva Hrvatske', f: 'PDF · [SEZONA]' },
+        { t: 'FINA bodovi i kategorizacija', f: 'PDF' },
+        { t: 'Pravilnik o odlasku na natjecanja', f: 'PDF' },
+        { t: 'Sufinanciranje priprema', f: 'PDF' },
+        { t: 'Privola za fotografiranje', f: 'obrazac' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

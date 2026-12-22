@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"title": "Rounded corners",
+	"settings": {
+		"custom": {
+			"radius": {
+				"small": "10px",
+				"medium": "20px",
+				"large": "28px",
+				"button": "999px"
+			}
+		}
+	}
+}
