@@ -54,6 +54,7 @@ Yes, with the Polylang plugin. Translate the pages in Polylang, then make the he
 
 = 1.0.1 =
 * New: with Swim Club Manager 1.6.0 or later, the patterns "Competitors page" and "Swimmer page" show the club's competitors and each swimmer's page with results and norms.
+* New: Facebook and Instagram links in the footer, and a band below the latest news that points to the club's social networks.
 
 = 1.0.0 =
 * First release.
