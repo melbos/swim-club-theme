@@ -22,7 +22,11 @@ Make it your club's own in Appearance → Editor → Styles:
 
 Appearance → Swim Club shows the six steps to set up the theme.
 
-The theme works on its own. With the Swim Club Manager plugin active, it adds patterns for the plugin's training schedule, competition calendar, equipment catalogue, member results and online registration, and shows them in the club colours.
+Sections appear with a gentle animation as you scroll, and the key figures count up. Both are off for visitors who prefer reduced motion.
+
+The theme works on its own. With the Swim Club Manager plugin active, it adds patterns and page layouts for the plugin's weekly training schedule, competition calendar, equipment catalogue, member results, online registration, contact form and parent account, and shows them in the club colours.
+
+For a site in two languages, the theme works with the Polylang plugin: the header gets a language switcher, each language can have its own menu, and links in the header and footer lead to the translated page.
 
 The theme is translated into Croatian.
 
@@ -41,6 +45,10 @@ Add a new page, choose the template "Page without title" and pick the "Home page
 = Does the slider play by itself? =
 
 Yes, every seven seconds, with a pause button. It stops while the pointer or the keyboard focus is inside it, and it does not play at all for visitors who prefer reduced motion.
+
+= Can the site be in two languages? =
+
+Yes, with the Polylang plugin. Translate the pages in Polylang, then make the header menu once per language: translate it in Polylang, or copy it and add the language code in brackets to its name, such as "Header (hr)". The language switcher appears next to the menu.
 
 == Changelog ==
 

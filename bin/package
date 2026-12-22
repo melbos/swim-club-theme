@@ -7,6 +7,6 @@ cd "$(dirname "$0")/.."
 bin/build
 OUT=../swim-club-theme-dist
 mkdir -p "$OUT" && rm -rf "$OUT/swim-club" "$OUT/swim-club.zip" && mkdir -p "$OUT/swim-club"
-rsync -a --exclude '.git' --exclude '.gitignore' --exclude '.DS_Store' --exclude 'README.md' --exclude 'tools' --exclude 'docs' ./ "$OUT/swim-club/"
+rsync -a --exclude '.git' --exclude '.gitignore' --exclude '.DS_Store' --exclude 'README.md' --exclude 'tools' --exclude 'docs' --exclude 'node_modules' --exclude 'package-lock.json' ./ "$OUT/swim-club/"
 (cd "$OUT" && zip -qr swim-club.zip swim-club && rm -rf swim-club)
 ls -la "$OUT/swim-club.zip"
