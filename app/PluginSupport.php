@@ -59,8 +59,14 @@ final class PluginSupport implements Registrable {
 			'page-competitions' => array( __( 'Competitions page (Swim Club Manager)', 'swim-club' ), __( 'Season figures, the calendar from Swim Club Manager, the competitors\' corner, latest results and reports.', 'swim-club' ), 'swim-club-pages' ),
 			'page-about'   => array( __( 'About the club page (Swim Club Manager)', 'swim-club' ), __( 'The about page with the Swim Club Manager contact form.', 'swim-club' ), 'swim-club-pages' ),
 			'page-contact' => array( __( 'Contact page (Swim Club Manager)', 'swim-club' ), __( 'Contact details and the Swim Club Manager contact form.', 'swim-club' ), 'swim-club-pages' ),
+			'page-competitors' => array( __( 'Competitors page (Swim Club Manager)', 'swim-club' ), __( 'The club\'s competitors by group from Swim Club Manager, each linking to their own page with results and norms.', 'swim-club' ), 'swim-club-pages' ),
+			'page-swimmer' => array( __( 'Swimmer page (Swim Club Manager)', 'swim-club' ), __( 'One competitor from Swim Club Manager: figures, personal bests with World Aquatics points and the gap to the norms, progress and recent competitions.', 'swim-club' ), 'swim-club-pages' ),
 			'page-event'   => array( __( 'Event page (Swim Club Manager)', 'swim-club' ), __( 'The event page with the Swim Club Manager entry form.', 'swim-club' ), 'swim-club-pages' ),
 		);
+		// These need shortcodes added in Swim Club Manager 1.6.0.
+		if ( version_compare( SWIM_CLUB_MANAGER_VERSION, '1.6.0', '<' ) ) {
+			unset( $patterns['page-competitors'], $patterns['page-swimmer'] );
+		}
 		foreach ( $patterns as $name => $texts ) {
 			$file = get_theme_file_path( "plugin-patterns/{$name}.php" );
 			if ( ! is_readable( $file ) ) {

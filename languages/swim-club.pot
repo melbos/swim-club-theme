@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T17:00:52+00:00\n"
+"POT-Creation-Date: 2026-12-22T18:14:34+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: swim-club\n"
@@ -187,7 +187,7 @@ msgstr ""
 msgid "Six steps to make the theme your club’s own. Everything is set in the Site Editor, so you can change it any time."
 msgstr ""
 
-#: app/Languages.php:103
+#: app/Languages.php:132
 msgid "Language"
 msgstr ""
 
@@ -328,10 +328,26 @@ msgid "Contact details and the Swim Club Manager contact form."
 msgstr ""
 
 #: app/PluginSupport.php:62
-msgid "Event page (Swim Club Manager)"
+msgid "Competitors page (Swim Club Manager)"
 msgstr ""
 
 #: app/PluginSupport.php:62
+msgid "The club's competitors by group from Swim Club Manager, each linking to their own page with results and norms."
+msgstr ""
+
+#: app/PluginSupport.php:63
+msgid "Swimmer page (Swim Club Manager)"
+msgstr ""
+
+#: app/PluginSupport.php:63
+msgid "One competitor from Swim Club Manager: figures, personal bests with World Aquatics points and the gap to the norms, progress and recent competitions."
+msgstr ""
+
+#: app/PluginSupport.php:64
+msgid "Event page (Swim Club Manager)"
+msgstr ""
+
+#: app/PluginSupport.php:64
 msgid "The event page with the Swim Club Manager entry form."
 msgstr ""
 
@@ -575,6 +591,8 @@ msgstr ""
 #: patterns/quick-links.php:50
 #: plugin-patterns/page-competitions.php:19
 #: plugin-patterns/page-competitions.php:23
+#: plugin-patterns/page-competitors.php:19
+#: plugin-patterns/page-swimmer.php:18
 msgid "Competitions"
 msgstr ""
 
@@ -2260,10 +2278,14 @@ msgstr ""
 #: patterns/page-competitors.php:23
 #: patterns/page-results.php:199
 #: patterns/page-swimmer.php:18
+#: plugin-patterns/page-competitors.php:19
+#: plugin-patterns/page-competitors.php:23
+#: plugin-patterns/page-swimmer.php:18
 msgid "Our competitors"
 msgstr ""
 
 #: patterns/page-competitors.php:27
+#: plugin-patterns/page-competitors.php:27
 msgid "Swimmers of the competitive groups by category. Personal bests come from the national federation's database."
 msgstr ""
 
