@@ -21,7 +21,7 @@ PAGES = [
     ("home", "/", 2600), ("programmes", "/programmes/", 1700), ("programme", "/programmes/swimming-school/", 2000),
     ("schedule", "/schedule/", 1700), ("competitions", "/competitions/", 1500), ("results", "/results/", 1500),
     ("competitors", "/competitors/", 1400), ("swimmer", "/competitors/swimmer/", 1500), ("events", "/events/", 1200),
-    ("event", "/events/mini-marathon/", 1800), ("news", "/news/", 1500), ("article", "/upisi-za-novu-sezonu-su-otvoreni/", 1500),
+    ("event", "/events/mini-marathon/", 1800), ("news", "/news/", 1500), ("article", "/registration-for-the-new-season-is-open/", 1500),
     ("gallery", "/gallery/", 1200), ("album", "/gallery/mini-marathon/", 1300), ("about", "/about/", 2200),
     ("parents", "/parents/", 1800), ("join", "/join/", 1100), ("documents", "/documents/", 1300),
     ("sponsors", "/sponsors/", 1200), ("links", "/links/", 1200), ("contact", "/contact/", 1300),
@@ -41,7 +41,7 @@ def wp(code):
 
 def chrome(url, png, width, height):
     run(CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--force-prefers-reduced-motion",
-        "--force-device-scale-factor=2", f"--window-size={width},{height}", "--virtual-time-budget=6000",
+        "--force-device-scale-factor=2", f"--window-size={width},{height}", "--virtual-time-budget=12000",
         f"--screenshot={png}", url)
 
 
@@ -52,7 +52,7 @@ def jpeg(png, jpg, max_width):
 def page_file(name, path, cookie=""):
     """The page as a local file with every image loaded at once (no lazy loading)."""
     html = run("curl", "-s", *(["-b", cookie] if cookie else []), SITE + path)
-    html = html.replace(' loading="lazy"', "").replace("<head>", f'<head><base href="{SITE}{path}">', 1)
+    html = html.replace(' loading="lazy"', "").replace(' decoding="async"', "").replace("<head>", f'<head><base href="{SITE}{path}">', 1)
     file = os.path.join(TMP, name + ".html")
     open(file, "w").write(html)
     return file
