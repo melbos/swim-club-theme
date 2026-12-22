@@ -23,3 +23,13 @@
 .c-footer .wp-block-separator { border-color: color-mix(in srgb, c(on-primary) 20%, transparent); opacity: 1; }
 
 .c-footer__bottom p { margin: 0; }
+
+// Social networks: the club's Facebook and Instagram, in the footer and below the news.
+.c-social.wp-block-social-links { gap: space(20); margin-top: space(30); }
+.c-social .wp-social-link { color: c(on-primary); }
+.c-social .wp-social-link svg { width: 1.5rem; height: 1.5rem; }
+.c-social .wp-social-link a:hover { color: c(highlight); }
+.c-social--light .wp-social-link { color: c(primary); }
+.c-social--light.wp-block-social-links { margin-top: 0; }
+.c-follow { gap: space(30); margin-top: space(50); padding: space(30) space(40); border-radius: $radius-medium; background: c(tint); }
+.c-follow__text { margin: 0; font-weight: 600; }

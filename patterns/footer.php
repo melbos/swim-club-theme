@@ -21,7 +21,13 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:paragraph {"className":"c-footer__text"} -->
 <p class="c-footer__text"><?php echo esc_html__( 'Pool address, street and number', 'swim-club' ); ?><br><?php echo esc_html__( 'Postcode and town', 'swim-club' ); ?></p>
-<!-- /wp:paragraph --></div>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"className":"is-style-logos-only c-social","layout":{"type":"flex"}} -->
+<ul class="wp-block-social-links is-style-logos-only c-social"><!-- wp:social-link {"url":"https://www.facebook.com/","service":"facebook","label":"Facebook"} /-->
+
+<!-- wp:social-link {"url":"https://www.instagram.com/","service":"instagram","label":"Instagram"} /--></ul>
+<!-- /wp:social-links --></div>
 <!-- /wp:column -->
 
 <!-- wp:column -->

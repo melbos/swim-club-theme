@@ -45,5 +45,17 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:post-template -->
 
 <!-- wp:query-no-results /--></div>
-<!-- /wp:query --></section>
+<!-- /wp:query -->
+
+<!-- wp:group {"className":"c-follow","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
+<div class="wp-block-group c-follow"><!-- wp:paragraph {"className":"c-follow__text"} -->
+<p class="c-follow__text"><?php echo esc_html__( 'News, photos from competitions and notices are also on our social networks.', 'swim-club' ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:social-links {"className":"is-style-logos-only c-social c-social--light","layout":{"type":"flex"}} -->
+<ul class="wp-block-social-links is-style-logos-only c-social c-social--light"><!-- wp:social-link {"url":"https://www.facebook.com/","service":"facebook","label":"Facebook"} /-->
+
+<!-- wp:social-link {"url":"https://www.instagram.com/","service":"instagram","label":"Instagram"} /--></ul>
+<!-- /wp:social-links --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->

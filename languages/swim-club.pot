@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Swim Club 1.0.0\n"
+"Project-Id-Version: Swim Club 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/swim-club\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T18:14:34+00:00\n"
+"POT-Creation-Date: 2026-12-22T18:38:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: swim-club\n"
@@ -408,7 +408,7 @@ msgid "Fill in the online form and a coach will contact you to arrange a free fi
 msgstr ""
 
 #: patterns/call-to-join.php:33
-#: patterns/footer.php:80
+#: patterns/footer.php:86
 #: patterns/header.php:28
 #: patterns/hero-slider.php:58
 #: patterns/hero.php:31
@@ -722,7 +722,7 @@ msgid "Address, office hours, email and phone next to a photo."
 msgstr ""
 
 #: patterns/contact.php:19
-#: patterns/footer.php:29
+#: patterns/footer.php:35
 #: patterns/page-about.php:222
 #: patterns/page-contact.php:19
 #: patterns/page-contact.php:23
@@ -787,7 +787,7 @@ msgid "A list of documents with file type and size."
 msgstr ""
 
 #: patterns/documents.php:19
-#: patterns/footer.php:48
+#: patterns/footer.php:54
 #: patterns/page-documents.php:19
 #: patterns/page-documents.php:23
 #: patterns/page-links.php:19
@@ -1104,25 +1104,25 @@ msgctxt "Pattern description"
 msgid "Club name, contact, links for the club, swimmers and parents."
 msgstr ""
 
-#: patterns/footer.php:33
+#: patterns/footer.php:39
 msgid "club@example.com"
 msgstr ""
 
-#: patterns/footer.php:33
+#: patterns/footer.php:39
 msgid "+00 00 000 0000"
 msgstr ""
 
-#: patterns/footer.php:33
+#: patterns/footer.php:39
 msgid "Office: Mon–Fri, 17:00–19:00"
 msgstr ""
 
-#: patterns/footer.php:39
+#: patterns/footer.php:45
 #: patterns/page-documents.php:38
 #: patterns/page-header.php:18
 msgid "Club"
 msgstr ""
 
-#: patterns/footer.php:44
+#: patterns/footer.php:50
 #: patterns/page-about.php:19
 #: patterns/page-about.php:23
 #: patterns/page-contact.php:19
@@ -1135,25 +1135,25 @@ msgstr ""
 msgid "About the club"
 msgstr ""
 
-#: patterns/footer.php:52
+#: patterns/footer.php:58
 #: patterns/page-sponsors.php:19
 #: patterns/page-sponsors.php:23
 #: patterns/page-text.php:94
 msgid "Sponsors and donations"
 msgstr ""
 
-#: patterns/footer.php:56
+#: patterns/footer.php:62
 #: patterns/page-links.php:19
 #: patterns/page-links.php:23
 #: patterns/useful-links.php:23
 msgid "Useful links"
 msgstr ""
 
-#: patterns/footer.php:63
+#: patterns/footer.php:69
 msgid "Swimmers and parents"
 msgstr ""
 
-#: patterns/footer.php:68
+#: patterns/footer.php:74
 #: patterns/hero-slider.php:32
 #: patterns/page-programme.php:19
 #: patterns/page-programmes.php:19
@@ -1163,7 +1163,7 @@ msgstr ""
 msgid "Programmes"
 msgstr ""
 
-#: patterns/footer.php:72
+#: patterns/footer.php:78
 #: patterns/hero-slider.php:36
 #: patterns/hero.php:35
 #: patterns/page-schedule.php:23
@@ -1174,7 +1174,7 @@ msgstr ""
 msgid "Training schedule"
 msgstr ""
 
-#: patterns/footer.php:76
+#: patterns/footer.php:82
 #: patterns/for-parents.php:25
 #: patterns/for-parents.php:60
 #: patterns/page-documents.php:66
@@ -1186,13 +1186,13 @@ msgid "For parents"
 msgstr ""
 
 #. translators: %s: WordPress
-#: patterns/footer.php:96
+#: patterns/footer.php:102
 #, php-format
 msgid "Built with %s"
 msgstr ""
 
 #. translators: %s: WordPress
-#: patterns/footer.php:96
+#: patterns/footer.php:102
 msgid "https://wordpress.org/"
 msgstr ""
 
@@ -1560,6 +1560,10 @@ msgstr ""
 
 #: patterns/latest-news.php:28
 msgid "All news"
+msgstr ""
+
+#: patterns/latest-news.php:52
+msgid "News, photos from competitions and notices are also on our social networks."
 msgstr ""
 
 #: patterns/page-about.php
