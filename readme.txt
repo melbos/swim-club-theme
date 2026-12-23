@@ -3,7 +3,7 @@ Contributors: mebo
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ Yes, every seven seconds, with a pause button. It stops while the pointer or the
 Yes, with the Polylang plugin. Translate the pages in Polylang, then make the header menu once per language: translate it in Polylang, or copy it and add the language code in brackets to its name, such as "Header (hr)". The language switcher appears next to the menu.
 
 == Changelog ==
+
+= 1.0.2 =
+* Submitted again for review. No changes to the theme since 1.0.1.
 
 = 1.0.1 =
 * New: with Swim Club Manager 1.6.0 or later, the patterns "Competitors page" and "Swimmer page" show the club's competitors and each swimmer's page with results and norms.
